@@ -1,5 +1,7 @@
 # Lost in Tarkov
 
+**Русский** | [English](README.en.md)
+
 Бесплатная программа для игроков в Escape from Tarkov. Карты, квесты и предметы в одном месте, без интернета, на русском и английском.
 
 https://github.com/user-attachments/assets/5b461f34-3fbf-48d7-aaac-ef3f723a8268
@@ -35,12 +37,8 @@ npm run tauri build
 
 Собрать данные заново (`npm run data:update`, `npm run release`) отсюда нельзя: для этого нужны исходные базы, их здесь нет.
 
-## Авторы и лицензии
+## Лицензия
 
-- Карты: [Shebuka и другие авторы tarkov-dev-svg-maps](https://github.com/the-hideout/tarkov-dev-svg-maps), лицензия [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Рисунки изменены: дорисованы этажи домов. Автор карт запрещает использовать их в читах, радарах и ESP.
-- Лаборатория, Лабиринт и Ледокол нарисованы по картам [tarkov.dev](https://tarkov.dev).
-- Выходы, переходы и точки на картах: [tarkov.dev](https://tarkov.dev).
-- Условия выходов и английские прохождения: [Escape from Tarkov Wiki](https://escapefromtarkov.fandom.com/), лицензия CC BY-NC-SA.
-- Шрифт Inter: SIL Open Font License 1.1. Библиотеки `tao` и `muda` в `app/src-tauri/vendor` лежат со своими лицензиями.
+Код можно использовать как угодно: менять, копировать, раздавать, спрашивать не нужно ([LICENSE](LICENSE)). У карт и части данных свои условия, они [здесь](THIRD-PARTY.md).
 
-Программа некоммерческая, сделана фанатами и не связана с Battlestate Games.
+Программа сделана фанатами и не связана с Battlestate Games.

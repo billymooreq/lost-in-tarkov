@@ -2,7 +2,7 @@ svg/, mapset.json, mapconfig.json
   Maps by Shebuka and contributors, https://github.com/the-hideout/tarkov-dev-svg-maps/
   License: Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
   https://creativecommons.org/licenses/by-nc-sa/4.0/
-  Files are unmodified copies. The app shows floor layers one at a time.
+  Changed: building floors were added. The app shows floor layers one at a time.
   Use in cheats, radars and ESP is explicitly prohibited by the author.
 
 compact.json
