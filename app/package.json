@@ -1,0 +1,38 @@
+{
+  "name": "tarkov-info",
+  "private": true,
+  "version": "0.10.1",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "check": "svelte-check --tsconfig ./tsconfig.json",
+    "test": "vitest run --testTimeout 30000",
+    "tauri": "tauri",
+    "conditions:check": "node scripts/conditions-check.mjs",
+    "photos:update": "node scripts/photos-update.mjs",
+    "data:check": "vitest run tests/marks.test.ts tests/stages.test.ts tests/floors.test.ts tests/items.test.ts tests/quests.test.ts",
+    "data:update": "node scripts/data-update.mjs",
+    "photos:pack": "node scripts/photos-pack.mjs",
+    "maps:draw": "node scripts/maps-draw.mjs",
+    "maps:pack": "node scripts/pack.mjs",
+    "release": "node scripts/release.mjs",
+    "safety": "node scripts/safety.mjs"
+  },
+  "devDependencies": {
+    "@fontsource-variable/inter": "^5.3.2",
+    "@sveltejs/ts-content-mapper": "^0.2.2",
+    "@sveltejs/vite-plugin-svelte": "^7.4.0",
+    "@tauri-apps/cli": "^2.13.1",
+    "@types/node": "^26.6.12",
+    "sharp": "^0.35.6",
+    "svelte": "^5.63.0",
+    "svelte-check": "^4.8.2",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.5",
+    "vitest": "^5.1.2"
+  },
+  "dependencies": {
+    "@tauri-apps/api": "^2.13.0"
+  }
+}

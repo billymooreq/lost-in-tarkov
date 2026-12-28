@@ -1,0 +1,86 @@
+[
+ {
+  "map": "customs",
+  "faction": "pmc",
+  "name": "RUAF Roadblock",
+  "reason": "Нет в игре, подтвердил пользователь 2026-12-25"
+ },
+ {
+  "map": "customs",
+  "faction": "scav",
+  "name": "RUAF Roadblock",
+  "reason": "Нет в игре, подтвердил пользователь 2026-12-25"
+ },
+ {
+  "map": "customs",
+  "faction": "scav",
+  "name": "Sniper Roadblock",
+  "reason": "Похоже, этого выхода уже нет в игре (решение пользователя, 2026-12-25)"
+ },
+ {
+  "map": "customs",
+  "faction": "scav",
+  "name": "Factory Shacks",
+  "reason": "Похоже, этого выхода уже нет в игре (решение пользователя, 2026-12-25)"
+ },
+ {
+  "map": "customs",
+  "faction": "scav",
+  "name": "Warehouse 4",
+  "reason": "Похоже, этого выхода уже нет в игре (решение пользователя, 2026-12-25)"
+ },
+ {
+  "map": "customs",
+  "faction": "scav",
+  "name": "Passage Between Rocks",
+  "reason": "Похоже, этого выхода уже нет в игре (решение пользователя, 2026-12-25)"
+ },
+ {
+  "map": "shoreline",
+  "faction": "pmc",
+  "name": "CCP Temporary",
+  "reason": "Похоже, этого выхода уже нет в игре (решение пользователя, 2026-12-25)"
+ },
+ {
+  "map": "shoreline",
+  "faction": "pmc",
+  "name": "Rock Passage",
+  "reason": "Похоже, этого выхода уже нет в игре (решение пользователя, 2026-12-25)"
+ },
+ {
+  "map": "shoreline",
+  "faction": "pmc",
+  "name": "Cliff Descent",
+  "reason": "Похоже, этого выхода уже нет в игре (решение пользователя, 2026-12-25)"
+ },
+ {
+  "map": "shoreline",
+  "faction": "scav",
+  "name": "Svetliy Dead End",
+  "reason": "Похоже, этого выхода уже нет в игре (решение пользователя, 2026-12-25)"
+ },
+ {
+  "map": "shoreline",
+  "faction": "scav",
+  "name": "Ruined House Fence",
+  "reason": "Похоже, этого выхода уже нет в игре (решение пользователя, 2026-12-25)"
+ },
+ {
+  "map": "factory",
+  "faction": "pmc",
+  "name": "Gate 2",
+  "reason": "Похоже, этого выхода уже нет в игре (решение пользователя, 2026-12-25)"
+ },
+ {
+  "map": "interchange",
+  "faction": "pmc",
+  "name": "Hole in the Fence",
+  "reason": "Похоже, этого выхода уже нет в игре (решение пользователя, 2026-12-25)"
+ },
+ {
+  "map": "streets-of-tarkov",
+  "faction": "pmc",
+  "name": "Scav Checkpoint",
+  "reason": "Похоже, этого выхода уже нет в игре (решение пользователя, 2026-12-25)"
+ }
+]

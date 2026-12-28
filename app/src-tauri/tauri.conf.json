@@ -1,0 +1,41 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "Lost in Tarkov",
+  "mainBinaryName": "Lost in Tarkov",
+  "version": "0.10.1",
+  "identifier": "com.tarkovinfo.desktop",
+  "build": {
+    "beforeDevCommand": "npm run dev",
+    "devUrl": "http://localhost:1420",
+    "beforeBuildCommand": "npm run build",
+    "frontendDist": "../dist"
+  },
+  "app": {
+    "windows": [
+      {
+        "title": "Lost in Tarkov",
+        "width": 1280,
+        "height": 800,
+        "minWidth": 1000,
+        "minHeight": 650,
+        "center": true,
+        "decorations": false,
+        "shadow": true,
+        "backgroundColor": "#1c1c1c",
+        "theme": "Dark",
+        "additionalBrowserArgs": "--disable-features=msWebOOUI,msPdfOOUI,msSmartScreenProtection --disable-background-networking --disable-component-update --disable-domain-reliability --no-pings --host-resolver-rules=\"MAP * ~NOTFOUND, EXCLUDE localhost\""
+      }
+    ],
+    "security": {
+      "csp": "default-src 'self'; img-src 'self' data: blob: http://tile.localhost http://photo.localhost; style-src 'self' 'unsafe-inline'; connect-src 'self' ipc: http://ipc.localhost"
+    }
+  },
+  "bundle": {
+    "active": true,
+    "publisher": "Lost in Tarkov",
+    "targets": ["nsis"],
+    "icon": ["icons/32x32.png", "icons/128x128.png", "icons/128x128@2x.png", "icons/icon.ico"],
+    "resources": { "data/": "data/" },
+    "windows": { "nsis": { "languages": ["English", "Russian"], "installMode": "currentUser", "installerHooks": "installer.nsh" } }
+  }
+}

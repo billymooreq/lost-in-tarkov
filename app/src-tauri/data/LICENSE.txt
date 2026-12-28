@@ -1,0 +1,16 @@
+svg/, mapset.json, mapconfig.json
+  Maps by Shebuka and contributors, https://github.com/the-hideout/tarkov-dev-svg-maps/
+  License: Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
+  https://creativecommons.org/licenses/by-nc-sa/4.0/
+  Files are unmodified copies. The app shows floor layers one at a time.
+  Use in cheats, radars and ESP is explicitly prohibited by the author.
+
+compact.json
+  Extracts and transits from https://tarkov.dev
+
+conditions.json
+  Written from the tables of the Escape from Tarkov Wiki, https://escapefromtarkov.fandom.com/
+  License: Creative Commons Attribution-NonCommercial-ShareAlike
+
+photos/
+  In-game screenshots by the author of Lost in Tarkov

@@ -1,0 +1,1537 @@
+{
+ "photos": [
+  {
+   "map": "shoreline",
+   "kind": "extract",
+   "name": "East Wing Gym Entrance",
+   "factions": [
+    "scav"
+   ],
+   "file": "652f3d448f03",
+   "source": "1/extarction-image/Берег/Дикий - Вход в спортзал П.Крыло.jpg"
+  },
+  {
+   "map": "shoreline",
+   "kind": "extract",
+   "name": "Road to Customs",
+   "factions": [
+    "scav"
+   ],
+   "file": "aac425100a3b",
+   "source": "1/extarction-image/Берег/Дикий - Дорога на Таможню.jpg"
+  },
+  {
+   "map": "shoreline",
+   "kind": "extract",
+   "name": "Lighthouse",
+   "factions": [
+    "scav"
+   ],
+   "file": "778cda485106",
+   "source": "1/extarction-image/Берег/Дикий - Маяк.jpg"
+  },
+  {
+   "map": "shoreline",
+   "kind": "extract",
+   "name": "Admin Basement",
+   "factions": [
+    "scav"
+   ],
+   "file": "4f607324f885",
+   "source": "1/extarction-image/Берег/Дикий - Подвал в адм. корпусе.jpg"
+  },
+  {
+   "map": "shoreline",
+   "kind": "extract",
+   "name": "Ruined Road",
+   "factions": [
+    "scav"
+   ],
+   "file": "c010a0473603",
+   "source": "1/extarction-image/Берег/Дикий - Разрушенная дорога.jpg"
+  },
+  {
+   "map": "shoreline",
+   "kind": "transit",
+   "name": "lighthouse",
+   "file": "aaa4e4274f53",
+   "source": "1/extarction-image/Берег/Переход - На Маяк.png"
+  },
+  {
+   "map": "shoreline",
+   "kind": "extract",
+   "name": "Path to Lighthouse",
+   "factions": [
+    "pmc"
+   ],
+   "file": "aaa4e4274f53",
+   "source": "1/extarction-image/Берег/Переход - На Маяк.png",
+   "near": true
+  },
+  {
+   "map": "shoreline",
+   "kind": "extract",
+   "name": "Mountain Bunker",
+   "factions": [
+    "pmc"
+   ],
+   "file": "a210291065b3",
+   "source": "1/extarction-image/Берег/Секретный - Бункер в горе.jpg"
+  },
+  {
+   "map": "shoreline",
+   "kind": "extract",
+   "name": "Smugglers' Path (Co-op)",
+   "factions": [
+    "shared"
+   ],
+   "file": "247902d63c0e",
+   "source": "1/extarction-image/Берег/Совместный - Путь контрабандиста.png"
+  },
+  {
+   "map": "shoreline",
+   "kind": "extract",
+   "name": "Road to North V-Ex",
+   "factions": [
+    "pmc"
+   ],
+   "file": "b79e697e0095",
+   "source": "1/extarction-image/Берег/ЧВК - А-Выход дорога на север.png"
+  },
+  {
+   "map": "shoreline",
+   "kind": "extract",
+   "name": "UN Checkpoint",
+   "factions": [
+    "pmc"
+   ],
+   "file": "aac425100a3b",
+   "source": "1/extarction-image/Берег/ЧВК - Дорога на Таможню.jpg"
+  },
+  {
+   "map": "shoreline",
+   "kind": "extract",
+   "name": "Railway Bridge",
+   "factions": [
+    "pmc"
+   ],
+   "file": "5fa326897cde",
+   "source": "1/extarction-image/Берег/ЧВК - ЖД-мост.jpg"
+  },
+  {
+   "map": "shoreline",
+   "kind": "extract",
+   "name": "Pier Boat",
+   "factions": [
+    "pmc"
+   ],
+   "file": "e2196da50832",
+   "source": "1/extarction-image/Берег/ЧВК - Лодка на причале.jpg"
+  },
+  {
+   "map": "shoreline",
+   "kind": "extract",
+   "name": "Tunnel",
+   "factions": [
+    "pmc"
+   ],
+   "file": "ccc585ff6fee",
+   "source": "1/extarction-image/Берег/ЧВК - Тоннель.jpg"
+  },
+  {
+   "map": "shoreline",
+   "kind": "extract",
+   "name": "Climber's Trail",
+   "factions": [
+    "pmc"
+   ],
+   "file": "8305dcf8e5bc",
+   "source": "1/extarction-image/Берег/ЧВК - Тропа альпиниста.png"
+  },
+  {
+   "map": "factory",
+   "kind": "extract",
+   "name": "Camera Bunker Door",
+   "factions": [
+    "scav"
+   ],
+   "file": "21dd622d3924",
+   "source": "1/extarction-image/Завод/Дикий - Бункерная дверь с камерой.jpg"
+  },
+  {
+   "map": "factory",
+   "kind": "extract",
+   "name": "Gate 3",
+   "factions": [
+    "scav"
+   ],
+   "file": "1cab741b7837",
+   "source": "1/extarction-image/Завод/Дикий - Ворота 3.webp"
+  },
+  {
+   "map": "factory",
+   "kind": "extract",
+   "name": "Office Window",
+   "factions": [
+    "scav"
+   ],
+   "file": "15a027e8514f",
+   "source": "1/extarction-image/Завод/Дикий - Офисное окно.jpg"
+  },
+  {
+   "map": "factory",
+   "kind": "transit",
+   "name": "the-lab",
+   "file": "a065d992b204",
+   "source": "1/extarction-image/Завод/Переход - На Лабораторию.png"
+  },
+  {
+   "map": "factory",
+   "kind": "transit",
+   "name": "woods",
+   "file": "7d56a3e96f6b",
+   "source": "1/extarction-image/Завод/Переход - На Лес.webp"
+  },
+  {
+   "map": "factory",
+   "kind": "transit",
+   "name": "customs",
+   "file": "a034ffc8b2e2",
+   "source": "1/extarction-image/Завод/Переход - На Таможню.png"
+  },
+  {
+   "map": "factory",
+   "kind": "extract",
+   "name": "Smugglers' Passage",
+   "factions": [
+    "pmc"
+   ],
+   "file": "1baf8d28ff59",
+   "source": "1/extarction-image/Завод/Секретный - Проход контрабандистов.png"
+  },
+  {
+   "map": "factory",
+   "kind": "extract",
+   "name": "Gate 0",
+   "factions": [
+    "pmc"
+   ],
+   "file": "e71eaf24430d",
+   "source": "1/extarction-image/Завод/ЧВК - Ворота 0.webp"
+  },
+  {
+   "map": "factory",
+   "kind": "extract",
+   "name": "Gate 3",
+   "factions": [
+    "pmc"
+   ],
+   "file": "1cab741b7837",
+   "source": "1/extarction-image/Завод/ЧВК - Ворота 3.webp"
+  },
+  {
+   "map": "factory",
+   "kind": "extract",
+   "name": "Courtyard Gate",
+   "factions": [
+    "pmc"
+   ],
+   "file": "7d56a3e96f6b",
+   "source": "1/extarction-image/Завод/ЧВК - Ворота во дворе.webp"
+  },
+  {
+   "map": "factory",
+   "kind": "extract",
+   "name": "Med Tent Gate",
+   "factions": [
+    "pmc"
+   ],
+   "file": "6a06125bf600",
+   "source": "1/extarction-image/Завод/ЧВК - Ворота у медицинской палатки.jpg"
+  },
+  {
+   "map": "factory",
+   "kind": "extract",
+   "name": "Cellars",
+   "factions": [
+    "pmc"
+   ],
+   "file": "024448cd3e44",
+   "source": "1/extarction-image/Завод/ЧВК - Подвалы.webp"
+  },
+  {
+   "map": "the-lab",
+   "kind": "transit",
+   "name": "streets-of-tarkov",
+   "file": "d5157c80f9f7",
+   "source": "1/extarction-image/Лаборатория/Переход - На Улицы Таркова.png"
+  },
+  {
+   "map": "the-lab",
+   "kind": "extract",
+   "name": "Hangar Gate",
+   "factions": [
+    "pmc"
+   ],
+   "file": "ba310a6f7ace",
+   "source": "1/extarction-image/Лаборатория/ЧВК - Ангар.jpg"
+  },
+  {
+   "map": "the-lab",
+   "kind": "extract",
+   "name": "Ventilation Shaft",
+   "factions": [
+    "pmc"
+   ],
+   "file": "b117fa518a30",
+   "source": "1/extarction-image/Лаборатория/ЧВК - Вентиляционная шахта.jpg"
+  },
+  {
+   "map": "the-lab",
+   "kind": "extract",
+   "name": "Cargo Elevator",
+   "factions": [
+    "shared"
+   ],
+   "file": "38bc9674b248",
+   "source": "1/extarction-image/Лаборатория/ЧВК - Грузовой лифт.jpg"
+  },
+  {
+   "map": "the-lab",
+   "kind": "extract",
+   "name": "Medical Block Elevator",
+   "factions": [
+    "shared"
+   ],
+   "file": "cfd8455c623c",
+   "source": "1/extarction-image/Лаборатория/ЧВК - Лифт медблока.jpg"
+  },
+  {
+   "map": "the-lab",
+   "kind": "extract",
+   "name": "Sewage Conduit",
+   "factions": [
+    "pmc"
+   ],
+   "file": "ab2af66c4ebb",
+   "source": "1/extarction-image/Лаборатория/ЧВК - Накопительный коллектор.jpg"
+  },
+  {
+   "map": "the-lab",
+   "kind": "extract",
+   "name": "Parking Gate",
+   "factions": [
+    "pmc"
+   ],
+   "file": "86cd4faf3aa2",
+   "source": "1/extarction-image/Лаборатория/ЧВК - Парковка.jpg"
+  },
+  {
+   "map": "the-lab",
+   "kind": "extract",
+   "name": "Main Elevator",
+   "factions": [
+    "shared"
+   ],
+   "file": "1bf7b035c76b",
+   "source": "1/extarction-image/Лаборатория/ЧВК - Центральный лифт.jpg"
+  },
+  {
+   "map": "woods",
+   "kind": "extract",
+   "name": "RUAF Roadblock",
+   "factions": [
+    "scav"
+   ],
+   "file": "2deb1291331b",
+   "source": "1/extarction-image/Лес/Дикий - Блокпост ВС РФ.jpg"
+  },
+  {
+   "map": "woods",
+   "kind": "extract",
+   "name": "Scav Bunker",
+   "factions": [
+    "scav"
+   ],
+   "file": "cc8518c78b53",
+   "source": "1/extarction-image/Лес/Дикий - Бункер диких.jpg"
+  },
+  {
+   "map": "woods",
+   "kind": "extract",
+   "name": "Eastern Rocks",
+   "factions": [
+    "scav"
+   ],
+   "file": "6e38f8521305",
+   "source": "1/extarction-image/Лес/Дикий - Восточные скалы.jpg"
+  },
+  {
+   "map": "woods",
+   "kind": "extract",
+   "name": "Mountain Stash",
+   "factions": [
+    "scav"
+   ],
+   "file": "a35b51d83f76",
+   "source": "1/extarction-image/Лес/Дикий - Горный тайник.jpg"
+  },
+  {
+   "map": "woods",
+   "kind": "extract",
+   "name": "Scav House",
+   "factions": [
+    "scav"
+   ],
+   "file": "5bdbc84894f2",
+   "source": "1/extarction-image/Лес/Дикий - Изба диких.jpg"
+  },
+  {
+   "map": "woods",
+   "kind": "extract",
+   "name": "Boat",
+   "factions": [
+    "scav"
+   ],
+   "file": "5d66e656e506",
+   "source": "1/extarction-image/Лес/Дикий - Лодка.jpg"
+  },
+  {
+   "map": "woods",
+   "kind": "extract",
+   "name": "Outskirts",
+   "factions": [
+    "scav"
+   ],
+   "file": "1fc7e4156a63",
+   "source": "1/extarction-image/Лес/Дикий - Окраины.jpg"
+  },
+  {
+   "map": "woods",
+   "kind": "extract",
+   "name": "Old Railway Depot",
+   "factions": [
+    "scav"
+   ],
+   "file": "f82b7a1a9965",
+   "source": "1/extarction-image/Лес/Дикий - Старое депо.jpg"
+  },
+  {
+   "map": "woods",
+   "kind": "extract",
+   "name": "Dead Man's Place",
+   "factions": [
+    "scav"
+   ],
+   "file": "712a32f51415",
+   "source": "1/extarction-image/Лес/Дикий - Убежище Мертвеца.jpg"
+  },
+  {
+   "map": "woods",
+   "kind": "extract",
+   "name": "UN Roadblock South",
+   "factions": [
+    "scav"
+   ],
+   "file": "aee1d0b38a75",
+   "source": "1/extarction-image/Лес/Дикий - Южный пост ООН.jpg"
+  },
+  {
+   "map": "woods",
+   "kind": "transit",
+   "name": "factory",
+   "file": "a7ed9b71c6b8",
+   "source": "1/extarction-image/Лес/Переход - На Завод.png"
+  },
+  {
+   "map": "woods",
+   "kind": "transit",
+   "name": "lighthouse",
+   "file": "fa7b7e6040e5",
+   "source": "1/extarction-image/Лес/Переход - На Маяк.png"
+  },
+  {
+   "map": "woods",
+   "kind": "transit",
+   "name": "reserve",
+   "file": "eaf029fbaf2a",
+   "source": "1/extarction-image/Лес/Переход - На Резерв.png"
+  },
+  {
+   "map": "woods",
+   "kind": "transit",
+   "name": "customs",
+   "file": "55d4749e8ed8",
+   "source": "1/extarction-image/Лес/Переход - На Таможню.png"
+  },
+  {
+   "map": "woods",
+   "kind": "extract",
+   "name": "Railway Bridge to Tarkov",
+   "factions": [
+    "pmc"
+   ],
+   "file": "5af468e7c9f6",
+   "source": "1/extarction-image/Лес/Секретный - ЖД-мост к Таркову.png"
+  },
+  {
+   "map": "woods",
+   "kind": "extract",
+   "name": "Friendship Bridge (Co-Op)",
+   "factions": [
+    "shared"
+   ],
+   "file": "d8316b1be76f",
+   "source": "1/extarction-image/Лес/Совместный - Мост Дружбы.jpg"
+  },
+  {
+   "map": "woods",
+   "kind": "extract",
+   "name": "Bridge V-Ex",
+   "factions": [
+    "pmc"
+   ],
+   "file": "d448c4a6c2d2",
+   "source": "1/extarction-image/Лес/ЧВК - А-Выход на мосту.jpg"
+  },
+  {
+   "map": "woods",
+   "kind": "extract",
+   "name": "RUAF Gate",
+   "factions": [
+    "pmc"
+   ],
+   "file": "2deb1291331b",
+   "source": "1/extarction-image/Лес/ЧВК - Ворота ВС РФ.jpg"
+  },
+  {
+   "map": "woods",
+   "kind": "extract",
+   "name": "ZB-014",
+   "factions": [
+    "pmc"
+   ],
+   "file": "2ecefa37fc77",
+   "source": "1/extarction-image/Лес/ЧВК - ЗБ-014.jpg"
+  },
+  {
+   "map": "woods",
+   "kind": "extract",
+   "name": "ZB-016",
+   "factions": [
+    "pmc"
+   ],
+   "file": "aecca664ac13",
+   "source": "1/extarction-image/Лес/ЧВК - ЗБ-016.jpg"
+  },
+  {
+   "map": "woods",
+   "kind": "extract",
+   "name": "Outskirts",
+   "factions": [
+    "pmc"
+   ],
+   "file": "1fc7e4156a63",
+   "source": "1/extarction-image/Лес/ЧВК - Окраины.jpg"
+  },
+  {
+   "map": "woods",
+   "kind": "extract",
+   "name": "Power Line Passage (Flare)",
+   "factions": [
+    "pmc"
+   ],
+   "file": "f74a6643e751",
+   "source": "1/extarction-image/Лес/ЧВК - Проход у ЛЭП.png"
+  },
+  {
+   "map": "woods",
+   "kind": "extract",
+   "name": "UN Roadblock North",
+   "factions": [
+    "pmc"
+   ],
+   "file": "adffe6041a03",
+   "source": "1/extarction-image/Лес/ЧВК - Северный пост ООН.jpg"
+  },
+  {
+   "map": "woods",
+   "kind": "extract",
+   "name": "UN Roadblock South",
+   "factions": [
+    "pmc"
+   ],
+   "file": "aee1d0b38a75",
+   "source": "1/extarction-image/Лес/ЧВК - Южный пост ООН.jpg"
+  },
+  {
+   "map": "lighthouse",
+   "kind": "extract",
+   "name": "Armored Train",
+   "factions": [
+    "shared"
+   ],
+   "file": "09073f11792d",
+   "source": "1/extarction-image/Маяк/Дикий - Бронепоезд.jpg"
+  },
+  {
+   "map": "lighthouse",
+   "kind": "extract",
+   "name": "Industrial Zone Gates",
+   "factions": [
+    "scav"
+   ],
+   "file": "ac31fb3f939a",
+   "source": "1/extarction-image/Маяк/Дикий - Ворота промзоны.jpg"
+  },
+  {
+   "map": "lighthouse",
+   "kind": "extract",
+   "name": "Southern Road Landslide",
+   "factions": [
+    "scav"
+   ],
+   "file": "2a2124095b9f",
+   "source": "1/extarction-image/Маяк/Дикий - Обвал на шоссе.jpg"
+  },
+  {
+   "map": "lighthouse",
+   "kind": "extract",
+   "name": "Path to Shoreline",
+   "factions": [
+    "scav"
+   ],
+   "file": "33b3d4fffcb8",
+   "source": "1/extarction-image/Маяк/Дикий - Переход на Берег.jpg"
+  },
+  {
+   "map": "lighthouse",
+   "kind": "extract",
+   "name": "Path to Shoreline",
+   "factions": [
+    "pmc"
+   ],
+   "file": "33b3d4fffcb8",
+   "source": "1/extarction-image/Маяк/Дикий - Переход на Берег.jpg",
+   "near": true
+  },
+  {
+   "map": "lighthouse",
+   "kind": "extract",
+   "name": "Hideout Under the Landing Stage",
+   "factions": [
+    "scav"
+   ],
+   "file": "f96d3af3eef1",
+   "source": "1/extarction-image/Маяк/Дикий - Схрон под дебаркадером.jpg"
+  },
+  {
+   "map": "lighthouse",
+   "kind": "extract",
+   "name": "Scav Hideout at the Grotto",
+   "factions": [
+    "scav"
+   ],
+   "file": "38f8b530f3f8",
+   "source": "1/extarction-image/Маяк/Дикий - Укрытие в гроте.jpg"
+  },
+  {
+   "map": "lighthouse",
+   "kind": "transit",
+   "name": "woods",
+   "file": "d1cb1c2e19f4",
+   "source": "1/extarction-image/Маяк/Переход - В Лес.png"
+  },
+  {
+   "map": "lighthouse",
+   "kind": "transit",
+   "name": "reserve",
+   "file": "03cff8f9d429",
+   "source": "1/extarction-image/Маяк/Переход - На Резерв.png"
+  },
+  {
+   "map": "lighthouse",
+   "kind": "extract",
+   "name": "Passage by the Lake",
+   "factions": [
+    "pmc"
+   ],
+   "file": "1458744c30e8",
+   "source": "1/extarction-image/Маяк/Секретный - Проход у озера.jpg"
+  },
+  {
+   "map": "lighthouse",
+   "kind": "extract",
+   "name": "Side Tunnel (Co-Op)",
+   "factions": [
+    "shared"
+   ],
+   "file": "bb308a7c4c94",
+   "source": "1/extarction-image/Маяк/Совместный - Боковой тоннель.jpg"
+  },
+  {
+   "map": "lighthouse",
+   "kind": "extract",
+   "name": "Armored Train",
+   "factions": [
+    "shared"
+   ],
+   "file": "09073f11792d",
+   "source": "1/extarction-image/Маяк/ЧВК - Бронепоезд.jpg"
+  },
+  {
+   "map": "lighthouse",
+   "kind": "extract",
+   "name": "UN Checkpoint North",
+   "factions": [
+    "pmc"
+   ],
+   "file": "d424c3541a05",
+   "source": "1/extarction-image/Маяк/ЧВК - Северный блокпост.jpg"
+  },
+  {
+   "map": "lighthouse",
+   "kind": "extract",
+   "name": "Mountain Pass",
+   "factions": [
+    "pmc"
+   ],
+   "file": "3a7de96c11ed",
+   "source": "1/extarction-image/Маяк/ЧВК - Тропа через перевал.jpg"
+  },
+  {
+   "map": "lighthouse",
+   "kind": "extract",
+   "name": "Southern Road",
+   "factions": [
+    "pmc"
+   ],
+   "file": "2a2124095b9f",
+   "source": "1/extarction-image/Маяк/ЧВК - Южная дорога.jpg"
+  },
+  {
+   "map": "interchange",
+   "kind": "extract",
+   "name": "Railway Exfil",
+   "factions": [
+    "scav"
+   ],
+   "file": "08828005c1e3",
+   "source": "1/extarction-image/Развязка/Дикий - Железная дорога.jpg"
+  },
+  {
+   "map": "interchange",
+   "kind": "extract",
+   "name": "Emercom Checkpoint",
+   "factions": [
+    "scav"
+   ],
+   "file": "61dcf7b69720",
+   "source": "1/extarction-image/Развязка/Дикий - КПП МЧС.jpg"
+  },
+  {
+   "map": "interchange",
+   "kind": "transit",
+   "name": "customs",
+   "file": "a8eb3d52ef4d",
+   "source": "1/extarction-image/Развязка/Переход - На Таможню.png"
+  },
+  {
+   "map": "interchange",
+   "kind": "transit",
+   "name": "streets-of-tarkov",
+   "file": "ff2c41fa0733",
+   "source": "1/extarction-image/Развязка/Переход - На Улицы Таркова.png"
+  },
+  {
+   "map": "interchange",
+   "kind": "extract",
+   "name": "Scav Camp (Co-Op)",
+   "factions": [
+    "shared"
+   ],
+   "file": "3e08eff8f79f",
+   "source": "1/extarction-image/Развязка/Совместный - Лагерь диких.jpg"
+  },
+  {
+   "map": "interchange",
+   "kind": "extract",
+   "name": "Power Station V-Ex",
+   "factions": [
+    "pmc"
+   ],
+   "file": "528fc7d19938",
+   "source": "1/extarction-image/Развязка/ЧВК - А-Выход ТЭЦ.jpg"
+  },
+  {
+   "map": "interchange",
+   "kind": "extract",
+   "name": "Saferoom Exfil",
+   "factions": [
+    "pmc"
+   ],
+   "file": "0f4ca99073ca",
+   "source": "1/extarction-image/Развязка/ЧВК - Безопасная комната.jpg"
+  },
+  {
+   "map": "interchange",
+   "kind": "extract",
+   "name": "Railway Exfil",
+   "factions": [
+    "pmc"
+   ],
+   "file": "08828005c1e3",
+   "source": "1/extarction-image/Развязка/ЧВК - Железная дорога.jpg"
+  },
+  {
+   "map": "interchange",
+   "kind": "extract",
+   "name": "UN Checkpoint",
+   "factions": [
+    "pmc"
+   ],
+   "file": "61dcf7b69720",
+   "source": "1/extarction-image/Развязка/ЧВК - КПП МЧС.jpg"
+  },
+  {
+   "map": "interchange",
+   "kind": "extract",
+   "name": "Path to River (Flare)",
+   "factions": [
+    "pmc"
+   ],
+   "file": "55d373ee9acc",
+   "source": "1/extarction-image/Развязка/ЧВК - Тропа к реке.jpeg"
+  },
+  {
+   "map": "reserve",
+   "kind": "extract",
+   "name": "Armored Train",
+   "factions": [
+    "shared"
+   ],
+   "file": "43512ec614df",
+   "source": "1/extarction-image/Резерв/Дикий - Бронепоезд.jpg"
+  },
+  {
+   "map": "reserve",
+   "kind": "extract",
+   "name": "Depot Hermetic Door",
+   "factions": [
+    "scav"
+   ],
+   "file": "f3f12d29e37d",
+   "source": "1/extarction-image/Резерв/Дикий - Гермодверь к депо.jpg"
+  },
+  {
+   "map": "reserve",
+   "kind": "extract",
+   "name": "Bunker Hermetic Door",
+   "factions": [
+    "shared"
+   ],
+   "file": "7d73f1513bdd",
+   "source": "1/extarction-image/Резерв/Дикий - Гермозатвор бункера.jpg"
+  },
+  {
+   "map": "reserve",
+   "kind": "extract",
+   "name": "Hole in the Wall by the Mountains",
+   "factions": [
+    "scav"
+   ],
+   "file": "d3c7c6787ce6",
+   "source": "1/extarction-image/Резерв/Дикий - Дыра в заборе у скал.webp"
+  },
+  {
+   "map": "reserve",
+   "kind": "extract",
+   "name": "Checkpoint Fence",
+   "factions": [
+    "scav"
+   ],
+   "file": "d3e18eeeb13c",
+   "source": "1/extarction-image/Резерв/Дикий - Забор у КПП.jpg"
+  },
+  {
+   "map": "reserve",
+   "kind": "extract",
+   "name": "Sewer Manhole",
+   "factions": [
+    "shared"
+   ],
+   "file": "d8de09b58b57",
+   "source": "1/extarction-image/Резерв/Дикий - Канализационный люк.jpg"
+  },
+  {
+   "map": "reserve",
+   "kind": "extract",
+   "name": "Heating Pipe",
+   "factions": [
+    "scav"
+   ],
+   "file": "6bbb1ce1f424",
+   "source": "1/extarction-image/Резерв/Дикий - Трубопровод отопления.jpg"
+  },
+  {
+   "map": "reserve",
+   "kind": "transit",
+   "name": "woods",
+   "file": "30bc047a5459",
+   "source": "1/extarction-image/Резерв/Переход - В Лес.png"
+  },
+  {
+   "map": "reserve",
+   "kind": "transit",
+   "name": "lighthouse",
+   "file": "d22c9796de38",
+   "source": "1/extarction-image/Резерв/Переход - На Маяк.png"
+  },
+  {
+   "map": "reserve",
+   "kind": "transit",
+   "name": "customs",
+   "file": "8374f58289cf",
+   "source": "1/extarction-image/Резерв/Переход - На Таможню.png"
+  },
+  {
+   "map": "reserve",
+   "kind": "extract",
+   "name": "Exit to Woods",
+   "factions": [
+    "pmc"
+   ],
+   "file": "376f7328d8f1",
+   "source": "1/extarction-image/Резерв/Секретный - Выход в сторону Леса.png"
+  },
+  {
+   "map": "reserve",
+   "kind": "extract",
+   "name": "Scav Lands (Co-Op)",
+   "factions": [
+    "shared"
+   ],
+   "file": "8a8e8fb1611a",
+   "source": "1/extarction-image/Резерв/Совместный - Дикие места.jpg"
+  },
+  {
+   "map": "reserve",
+   "kind": "extract",
+   "name": "Armored Train",
+   "factions": [
+    "shared"
+   ],
+   "file": "43512ec614df",
+   "source": "1/extarction-image/Резерв/ЧВК - Бронепоезд.jpg"
+  },
+  {
+   "map": "reserve",
+   "kind": "extract",
+   "name": "Bunker Hermetic Door",
+   "factions": [
+    "shared"
+   ],
+   "file": "7d73f1513bdd",
+   "source": "1/extarction-image/Резерв/ЧВК - Гермозатвор бункера.jpg"
+  },
+  {
+   "map": "reserve",
+   "kind": "extract",
+   "name": "D-2",
+   "factions": [
+    "pmc"
+   ],
+   "file": "8dd43aa38340",
+   "source": "1/extarction-image/Резерв/ЧВК - Д-2.jpg"
+  },
+  {
+   "map": "reserve",
+   "kind": "extract",
+   "name": "Sewer Manhole",
+   "factions": [
+    "shared"
+   ],
+   "file": "d8de09b58b57",
+   "source": "1/extarction-image/Резерв/ЧВК - Канализационный люк.jpg"
+  },
+  {
+   "map": "reserve",
+   "kind": "extract",
+   "name": "Cliff Descent",
+   "factions": [
+    "pmc"
+   ],
+   "file": "d76480a0fd07",
+   "source": "1/extarction-image/Резерв/ЧВК - Спуск со скалы.webp"
+  },
+  {
+   "map": "customs",
+   "kind": "extract",
+   "name": "Administration Gate",
+   "factions": [
+    "scav"
+   ],
+   "file": "dc82bbea5b22",
+   "source": "1/extarction-image/Таможня/Дикий - Административные ворота.jpg"
+  },
+  {
+   "map": "customs",
+   "kind": "extract",
+   "name": "Old Road Gate",
+   "factions": [
+    "scav"
+   ],
+   "file": "a88bcdb6cb4d",
+   "source": "1/extarction-image/Таможня/Дикий - Ворота на старой дороге.jpg"
+  },
+  {
+   "map": "customs",
+   "kind": "extract",
+   "name": "Gate Near Medblock",
+   "factions": [
+    "scav"
+   ],
+   "file": "829b2ce49a0b",
+   "source": "1/extarction-image/Таможня/Дикий - Ворота у медблока.jpg"
+  },
+  {
+   "map": "customs",
+   "kind": "extract",
+   "name": "Railroad to Tarkov",
+   "factions": [
+    "scav"
+   ],
+   "file": "09ca7f27c2dc",
+   "source": "1/extarction-image/Таможня/Дикий - ЖД до Таркова.jpg"
+  },
+  {
+   "map": "customs",
+   "kind": "extract",
+   "name": "Railroad to Reserve",
+   "factions": [
+    "scav"
+   ],
+   "file": "68007b42d5e7",
+   "source": "1/extarction-image/Таможня/Дикий - ЖД к Резерву.jpg"
+  },
+  {
+   "map": "customs",
+   "kind": "extract",
+   "name": "Railroad to Port",
+   "factions": [
+    "scav"
+   ],
+   "file": "4f156fc8e7f2",
+   "source": "1/extarction-image/Таможня/Дикий - ЖД к порту.jpg"
+  },
+  {
+   "map": "customs",
+   "kind": "extract",
+   "name": "ZB-1011",
+   "factions": [
+    "scav"
+   ],
+   "file": "3412b18cfdf1",
+   "source": "1/extarction-image/Таможня/Дикий - ЗБ-1011.jpg"
+  },
+  {
+   "map": "customs",
+   "kind": "extract",
+   "name": "Reserve Checkpoint",
+   "factions": [
+    "scav"
+   ],
+   "file": "2bdede328630",
+   "source": "1/extarction-image/Таможня/Дикий - КПП к Резерву.jpg"
+  },
+  {
+   "map": "customs",
+   "kind": "extract",
+   "name": "Crossroads",
+   "factions": [
+    "scav"
+   ],
+   "file": "10d33b8a15d6",
+   "source": "1/extarction-image/Таможня/Дикий - Перекрёсток.jpg"
+  },
+  {
+   "map": "customs",
+   "kind": "extract",
+   "name": "Old Gas Station",
+   "factions": [
+    "scav"
+   ],
+   "file": "7ff2463dc2d6",
+   "source": "1/extarction-image/Таможня/Дикий - Старая заправка.jpg"
+  },
+  {
+   "map": "customs",
+   "kind": "extract",
+   "name": "Trailer Park",
+   "factions": [
+    "scav"
+   ],
+   "file": "06bd50cee81a",
+   "source": "1/extarction-image/Таможня/Дикий - Трейлерный парк.jpg"
+  },
+  {
+   "map": "customs",
+   "kind": "transit",
+   "name": "shoreline",
+   "file": "f95f6e2bb50a",
+   "source": "1/extarction-image/Таможня/Переход - На Берег.webp"
+  },
+  {
+   "map": "customs",
+   "kind": "transit",
+   "name": "factory",
+   "file": "86a4d4a75efe",
+   "source": "1/extarction-image/Таможня/Переход - На Завод.png"
+  },
+  {
+   "map": "customs",
+   "kind": "transit",
+   "name": "interchange",
+   "file": "c6b0badd9573",
+   "source": "1/extarction-image/Таможня/Переход - На Развязку.png"
+  },
+  {
+   "map": "customs",
+   "kind": "transit",
+   "name": "reserve",
+   "file": "e7705644eb07",
+   "source": "1/extarction-image/Таможня/Переход - На Резерв.png"
+  },
+  {
+   "map": "customs",
+   "kind": "extract",
+   "name": "Smugglers' Bunker (ZB-1012)",
+   "factions": [
+    "pmc"
+   ],
+   "file": "9e71217aca4a",
+   "source": "1/extarction-image/Таможня/Секретный - Бункер контрабандистов (ЗБ-1012).jpg"
+  },
+  {
+   "map": "customs",
+   "kind": "extract",
+   "name": "Smugglers' Boat",
+   "factions": [
+    "pmc"
+   ],
+   "file": "539b22d2dd82",
+   "source": "1/extarction-image/Таможня/Секретный - Лодка контрабандистов.jpg"
+  },
+  {
+   "map": "customs",
+   "kind": "extract",
+   "name": "Boiler Room Basement (Co-op)",
+   "factions": [
+    "shared"
+   ],
+   "file": "0d491c651898",
+   "source": "1/extarction-image/Таможня/Совместный - Подвал котельной.png"
+  },
+  {
+   "map": "customs",
+   "kind": "extract",
+   "name": "Dorms V-Ex",
+   "factions": [
+    "pmc"
+   ],
+   "file": "67dc6045288f",
+   "source": "1/extarction-image/Таможня/ЧВК - А-Выход у общаги.jpg"
+  },
+  {
+   "map": "customs",
+   "kind": "extract",
+   "name": "Railroad to Reserve",
+   "factions": [
+    "pmc"
+   ],
+   "file": "68007b42d5e7",
+   "source": "1/extarction-image/Таможня/ЧВК - ЖД к Резерву.jpg"
+  },
+  {
+   "map": "customs",
+   "kind": "extract",
+   "name": "ZB-1013",
+   "factions": [
+    "pmc"
+   ],
+   "file": "0709f8b20f6f",
+   "source": "1/extarction-image/Таможня/ЧВК - ЗБ-013.jpg"
+  },
+  {
+   "map": "customs",
+   "kind": "extract",
+   "name": "ZB-1011",
+   "factions": [
+    "pmc"
+   ],
+   "file": "3412b18cfdf1",
+   "source": "1/extarction-image/Таможня/ЧВК - ЗБ-1011.jpg"
+  },
+  {
+   "map": "customs",
+   "kind": "extract",
+   "name": "UN Checkpoint",
+   "factions": [
+    "pmc"
+   ],
+   "file": "10d33b8a15d6",
+   "source": "1/extarction-image/Таможня/ЧВК - Перекрёсток.jpg"
+  },
+  {
+   "map": "customs",
+   "kind": "extract",
+   "name": "Railroad Passage (Flare)",
+   "factions": [
+    "pmc"
+   ],
+   "file": "948925f494e1",
+   "source": "1/extarction-image/Таможня/ЧВК - Проход через ЖД пути.jpg"
+  },
+  {
+   "map": "customs",
+   "kind": "extract",
+   "name": "Old Gas Station",
+   "factions": [
+    "pmc"
+   ],
+   "file": "7ff2463dc2d6",
+   "source": "1/extarction-image/Таможня/ЧВК - Старая заправка.jpg"
+  },
+  {
+   "map": "customs",
+   "kind": "extract",
+   "name": "Trailer Park",
+   "factions": [
+    "pmc"
+   ],
+   "file": "06bd50cee81a",
+   "source": "1/extarction-image/Таможня/ЧВК - Трейлерный парк.jpg"
+  },
+  {
+   "map": "streets-of-tarkov",
+   "kind": "extract",
+   "name": "Ventilation Shaft",
+   "factions": [
+    "scav"
+   ],
+   "file": "71c7f8028483",
+   "source": "1/extarction-image/Улицы/Дикий - Вентиляционная шахта.jpg"
+  },
+  {
+   "map": "streets-of-tarkov",
+   "kind": "extract",
+   "name": "Entrance to Catacombs",
+   "factions": [
+    "scav"
+   ],
+   "file": "1278fc5d778c",
+   "source": "1/extarction-image/Улицы/Дикий - Вход в катакомбы.jpg"
+  },
+  {
+   "map": "streets-of-tarkov",
+   "kind": "extract",
+   "name": "Basement Entrance",
+   "factions": [
+    "scav"
+   ],
+   "file": "1278fc5d778c",
+   "source": "1/extarction-image/Улицы/Дикий - Вход в катакомбы.jpg"
+  },
+  {
+   "map": "streets-of-tarkov",
+   "kind": "extract",
+   "name": "Near Kamchatskaya Arch",
+   "factions": [
+    "scav"
+   ],
+   "file": "ee6b16d01617",
+   "source": "1/extarction-image/Улицы/Дикий - Вход у арки на Камчатской.webp"
+  },
+  {
+   "map": "streets-of-tarkov",
+   "kind": "extract",
+   "name": "Sewer Manhole",
+   "factions": [
+    "scav"
+   ],
+   "file": "587f1fc0fb4d",
+   "source": "1/extarction-image/Улицы/Дикий - Канализация.webp"
+  },
+  {
+   "map": "streets-of-tarkov",
+   "kind": "extract",
+   "name": "Cardinal Parking",
+   "factions": [
+    "scav"
+   ],
+   "file": "d8e0f7a6068d",
+   "source": "1/extarction-image/Улицы/Дикий - Паркинг ЖК Кардинал.png"
+  },
+  {
+   "map": "streets-of-tarkov",
+   "kind": "extract",
+   "name": "Klimov Shopping Mall Exfil",
+   "factions": [
+    "scav"
+   ],
+   "file": "763d5153f89e",
+   "source": "1/extarction-image/Улицы/Дикий - ТЦ на Климова.jpg"
+  },
+  {
+   "map": "streets-of-tarkov",
+   "kind": "transit",
+   "name": "the-lab",
+   "file": "76b210da37d9",
+   "source": "1/extarction-image/Улицы/Переход - В Лабораторию.png"
+  },
+  {
+   "map": "streets-of-tarkov",
+   "kind": "transit",
+   "name": "interchange",
+   "file": "c89b6ced240d",
+   "source": "1/extarction-image/Улицы/Переход - На Развязку.png"
+  },
+  {
+   "map": "streets-of-tarkov",
+   "kind": "transit",
+   "name": "ground-zero-21",
+   "file": "c743ed4f8038",
+   "source": "1/extarction-image/Улицы/Переход - На Эпицентр.png"
+  },
+  {
+   "map": "streets-of-tarkov",
+   "kind": "extract",
+   "name": "Smugglers' Basement",
+   "factions": [
+    "pmc"
+   ],
+   "file": "de049f65eccc",
+   "source": "1/extarction-image/Улицы/Секретный - Подвал контрабандистов.png"
+  },
+  {
+   "map": "streets-of-tarkov",
+   "kind": "extract",
+   "name": "Pinewood Basement (Co-Op)",
+   "factions": [
+    "shared"
+   ],
+   "file": "871668eb276c",
+   "source": "1/extarction-image/Улицы/Совместный - Подвал в Pinewood.png"
+  },
+  {
+   "map": "streets-of-tarkov",
+   "kind": "extract",
+   "name": "Primorsky Ave Taxi V-Ex",
+   "factions": [
+    "pmc"
+   ],
+   "file": "e16c473a2cf6",
+   "source": "1/extarction-image/Улицы/ЧВК - А-выход Такси на Приморском.webp"
+  },
+  {
+   "map": "streets-of-tarkov",
+   "kind": "extract",
+   "name": "Courtyard",
+   "factions": [
+    "pmc"
+   ],
+   "file": "d8dab433a28c",
+   "source": "1/extarction-image/Улицы/ЧВК - Двор-колодец.webp"
+  },
+  {
+   "map": "streets-of-tarkov",
+   "kind": "extract",
+   "name": "UN Expo Checkpoint",
+   "factions": [
+    "pmc"
+   ],
+   "file": "597c56c58dd8",
+   "source": "1/extarction-image/Улицы/ЧВК - КПП у выставочного центра.png"
+  },
+  {
+   "map": "streets-of-tarkov",
+   "kind": "extract",
+   "name": "Stylobate Building Elevator",
+   "factions": [
+    "pmc"
+   ],
+   "file": "0bf696720a34",
+   "source": "1/extarction-image/Улицы/ЧВК - Лифт в стилобате.png"
+  },
+  {
+   "map": "streets-of-tarkov",
+   "kind": "extract",
+   "name": "Crash Site",
+   "factions": [
+    "pmc"
+   ],
+   "file": "00ed68dbe806",
+   "source": "1/extarction-image/Улицы/ЧВК - Место крушения.png"
+  },
+  {
+   "map": "streets-of-tarkov",
+   "kind": "extract",
+   "name": "Damaged House",
+   "factions": [
+    "pmc"
+   ],
+   "file": "752f1b00961e",
+   "source": "1/extarction-image/Улицы/ЧВК - Разрушенный дом.jpg"
+  },
+  {
+   "map": "streets-of-tarkov",
+   "kind": "extract",
+   "name": "Sewer River",
+   "factions": [
+    "shared",
+    "pmc"
+   ],
+   "file": "69ffcb655bd2",
+   "source": "1/extarction-image/Улицы/ЧВК - Река в коллекторе.jpg"
+  },
+  {
+   "map": "streets-of-tarkov",
+   "kind": "extract",
+   "name": "Klimov Street (Flare)",
+   "factions": [
+    "pmc"
+   ],
+   "file": "64e976ff85c8",
+   "source": "1/extarction-image/Улицы/ЧВК - Улица Климова (сигнал).png"
+  },
+  {
+   "map": "streets-of-tarkov",
+   "kind": "extract",
+   "name": "Collapsed Crane",
+   "factions": [
+    "pmc"
+   ],
+   "file": "ab5a4bd90850",
+   "source": "1/extarction-image/Улицы/ЧВК - Упавший кран.jpg"
+  },
+  {
+   "map": "ground-zero",
+   "kind": "extract",
+   "name": "Emercom Checkpoint",
+   "factions": [
+    "shared"
+   ],
+   "file": "f99aa1d32395",
+   "source": "1/extarction-image/Эпицентр/Дикий - Пункт МЧС.jpg"
+  },
+  {
+   "map": "ground-zero",
+   "kind": "extract",
+   "name": "Nakatani Basement Stairs",
+   "factions": [
+    "shared"
+   ],
+   "file": "ea59bc13ae8a",
+   "source": "1/extarction-image/Эпицентр/Дикий - Спуск в подвал в Nakatani.jpg"
+  },
+  {
+   "map": "ground-zero",
+   "kind": "transit",
+   "name": "streets-of-tarkov",
+   "file": "f1498ad92139",
+   "source": "1/extarction-image/Эпицентр/Переход - На Улицы Таркова.webp"
+  },
+  {
+   "map": "ground-zero",
+   "kind": "extract",
+   "name": "Tartowers Sales Office",
+   "factions": [
+    "pmc"
+   ],
+   "file": "f83a708afe8c",
+   "source": "1/extarction-image/Эпицентр/Секретный - Офис продаж Tartowers.png"
+  },
+  {
+   "map": "ground-zero",
+   "kind": "extract",
+   "name": "Scav Checkpoint (Co-op)",
+   "factions": [
+    "shared"
+   ],
+   "file": "c6af5646ebd6",
+   "source": "1/extarction-image/Эпицентр/Совместный - Блокпост Диких.png"
+  },
+  {
+   "map": "ground-zero",
+   "kind": "extract",
+   "name": "Police Cordon V-Ex",
+   "factions": [
+    "pmc"
+   ],
+   "file": "12af2aed4d0e",
+   "source": "1/extarction-image/Эпицентр/ЧВК - А-Выход полицейский кордон.png"
+  },
+  {
+   "map": "ground-zero",
+   "kind": "extract",
+   "name": "Mira Ave (Flare)",
+   "factions": [
+    "pmc"
+   ],
+   "file": "1507eaaff0b3",
+   "source": "1/extarction-image/Эпицентр/ЧВК - Проспект Мира (сигнал).jpg"
+  },
+  {
+   "map": "ground-zero",
+   "kind": "extract",
+   "name": "Emercom Checkpoint",
+   "factions": [
+    "shared"
+   ],
+   "file": "f99aa1d32395",
+   "source": "1/extarction-image/Эпицентр/ЧВК - Пункт МЧС.jpg"
+  },
+  {
+   "map": "ground-zero",
+   "kind": "extract",
+   "name": "Nakatani Basement Stairs",
+   "factions": [
+    "shared"
+   ],
+   "file": "ea59bc13ae8a",
+   "source": "1/extarction-image/Эпицентр/ЧВК - Спуск в подвал в Nakatani.jpg"
+  },
+  {
+   "map": "icebreaker",
+   "kind": "extract",
+   "name": "Helicopter",
+   "factions": [
+    "pmc"
+   ],
+   "file": "820703afe95d",
+   "source": "2/фото/выходы и переходы/Ледокол - ЧВК - Вертолет.png"
+  }
+ ],
+ "rejected": [
+  {
+   "source": "1/extarction-image/Берег/ЧВК - Переход на Маяк.jpg",
+   "reason": "один и тот же снимок лежит у двух разных мест (Берег и Маяк), вместо него показываем снимок рядом с выходом"
+  },
+  {
+   "source": "1/extarction-image/Маяк/ЧВК - А-Выход дорога к военной базе.jpg",
+   "reason": "этого выхода нет в данных tarkov.dev, на карте его некуда поставить"
+  },
+  {
+   "source": "1/extarction-image/Маяк/ЧВК - Переход на Берег.jpg",
+   "reason": "один и тот же снимок лежит у двух разных мест (Берег и Маяк), вместо него показываем снимок рядом с выходом"
+  },
+  {
+   "source": "1/extarction-image/Развязка/ЧВК - Тропа контрабандистов.png",
+   "reason": "этого выхода нет в данных tarkov.dev, а вики пишет, что сейчас он не работает"
+  },
+  {
+   "source": "1/extarction-image/Улицы/ЧВК - ЖК Кардинал.png",
+   "reason": "этого выхода нет ни в данных tarkov.dev, ни в вики"
+  }
+ ]
+}

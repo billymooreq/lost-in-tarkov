@@ -1,0 +1,82 @@
+[
+ {
+  "map": "terminal",
+  "id": "own-zubr",
+  "name": {
+   "ru": "Побег из Таркова (катер «Зубр»)",
+   "en": "Escape from Tarkov (Zubr Boat)"
+  },
+  "faction": "pmc",
+  "pos": [
+   -298.5,
+   -60,
+   71.9
+  ],
+  "top": -60,
+  "bottom": -60,
+  "outline": [],
+  "item": null,
+  "error": 5,
+  "note": {
+   "steps": [
+    {
+     "icon": "boat",
+     "ru": "Катер «Зубр» стоит в конце пирса",
+     "en": "The Zubr boat is at the end of the pier"
+    },
+    {
+     "icon": "key",
+     "ru": "Откройте дверь к пирсу ключом от двери к пирсу",
+     "en": "Open the door to the pier with the Pier door key",
+     "at": [
+      -258.8,
+      -59.2,
+      340.9
+     ]
+    },
+    {
+     "icon": "clock",
+     "ru": "После открытия двери есть 3 минуты, потом выход закрывается",
+     "en": "After the door opens you have 3 minutes, then the exit closes"
+    }
+   ],
+   "facts": []
+  }
+ },
+ {
+  "map": "interchange",
+  "id": "own-smugglers-tunnel",
+  "name": {
+   "ru": "Тропа Контрабандистов",
+   "en": "Smugglers' Tunnel"
+  },
+  "faction": "pmc",
+  "pos": [
+   -142.6,
+   21.8,
+   -178.5
+  ],
+  "top": 21.8,
+  "bottom": 21.8,
+  "outline": [],
+  "item": null,
+  "error": 5,
+  "secret": true,
+  "photo": "4/ceea48cf4aa4",
+  "note": {
+   "steps": [
+    {
+     "icon": "note",
+     "ru": "Отдайте у двери «План подземных коммуникаций развязки»",
+     "en": "Hand over the Interchange underground utility plan at the door"
+    }
+   ],
+   "facts": [
+    {
+     "ru": "План бывает у Диких и боссов, ещё его продают на барахолке.",
+     "en": "Scavs and bosses can carry the plan, and it is sold on the flea market."
+    }
+   ]
+  }
+ }
+]

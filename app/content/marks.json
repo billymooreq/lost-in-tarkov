@@ -1,0 +1,729 @@
+{
+ "roles": {
+  "6376": "put",
+  "9214": {"ru":"Вход в лабораторию под автосалоном Lexos","en":"Entrance to the lab under the Lexos dealership"},
+  "9216": {"ru":"Дом по адресу Змейский, 3а","en":"The house at 3a Zmeisky"},
+  "9288": {"ru":"Вход в отель Pinewood","en":"Pinewood hotel entrance"},
+  "10394": {"ru":"Музей на улице Климова","en":"Museum on Klimov Street"},
+  "11841": {"ru":"Труп с ключом","en":"Corpse with the key"},
+  "12176": {"ru":"Дом с квартирой","en":"The building with the apartment"},
+  "12736": {"ru":"Вход в здание «Финанс»","en":"Entrance to the Finance building"},
+  "14024": {"ru":"Вход в винный магазин","en":"Wine store entrance"},
+  "14254": {"ru":"Вход на парковку","en":"Parking entrance"},
+  "14436": "put",
+  "14440": {"ru":"Жетон Богатыря: на сумке у могилы","en":"Bogatyr dog tag: on the bag by the grave"},
+  "14455": {"ru":"Одно из мест, где бывает устройство","en":"One of the places where the device can be"},
+  "14609": {"ru":"Труп с ключом от Арсенала","en":"Corpse with the Arsenal key"},
+  "14621": {"ru":"Здесь применяют пропуск","en":"Use the pass here"},
+  "16055": {"ru":"Таможенный терминал","en":"Customs terminal"},
+  "16059": {"ru":"Ресторан «Белуга» в ТД «Климова»","en":"Beluga restaurant in the Klimov shopping mall"}
+ },
+ "badPhotos": [511,513,6543,10397,12521,12690,15837],
+ "fix": {
+  "strelba-po-banochkam": [
+   {"op":"drop","at":["6a54a310b22ea41cf1c54a20","ground-zero",119.9,null,291.7],"why":"это вход в Capital Insight, а не место убийств: убивать можно где угодно на карте"}
+  ],
+  "belka-i-strelka": [
+   {"op":"name","g":"belka-i-strelka.m13778","ru":"Место, откуда стрелять сигнальным патроном","en":"Where to fire the flare"}
+  ],
+  "slava-kpss2": [
+   {"op":"link","t":"квестовый журнал","from":[{"point":["64f5b876a2a5bb727b61c5ad","streets-of-tarkov",235.5,-0.1,62.1]},{"point":["64f5b876a2a5bb727b61c5ad","streets-of-tarkov",245.6,-0.3,58]},{"point":["64f5b876a2a5bb727b61c5ad","streets-of-tarkov",247.2,-0.5,51.1]}]}
+  ],
+  "zemelniy-vopros": [
+   {"op":"link","t":"документ","from":[{"goal":"6581676e7a18ff402fd23e68"}]},
+   {"op":"link","t":"Найти места появления базы данных","from":[{"goal":"6581676e7a18ff402fd23e68"}]}
+  ],
+  "dokumenty": [
+   {"op":"goal","at":["60ae0dfe2d6a8320983d19ba","reserve",-121.9,-14.3,38.7],"to":"60ae0e2c79e83a2cf96f35ce"}
+  ],
+  "razvedka": [
+   {"op":"drop","at":["63ac1b741b5c95746621ddb4","lighthouse",-63.6,31,-673.2],"why":"общая зона на всю станцию: вместо неё три крыши с меток базы 4"},
+   {"op":"goal","at":["razvedka.m6563","lighthouse",-197.6,14.8,-635.9],"to":"63ac1b741b5c95746621ddb4"},
+   {"op":"add","g":"63ac1b741b5c95746621ddb4","from":[{"mark":6561}]},
+   {"op":"add","g":"63ac1b741b5c95746621ddb4","from":[{"mark":6562}]},
+   {"op":"photo","at":["razvedka.m6563","lighthouse",-197.6,14.8,-635.9]},
+   {"op":"link","t":"крышу любого водоочистного здания","from":[{"goal":"63ac1b741b5c95746621ddb4"}]}
+  ],
+  "zaderjka-otpravleniya-1": [
+   {"op":"add","g":"673f34c674ec5bf80ea69eee","from":[{"xyz":["woods",-618.7,9.2,127.9]}]}
+  ],
+  "pochtalon-pechkin-chast-2": [
+   {"op":"new","id":"pochtalon-pechkin-chast-2.n1","ru":"Найти запечатанное письмо","en":"Find the sealed letter","from":[{"spot":["591093bb86f7747caa7bb2ee","find","factory",-20,0,21.9]}]}
+  ],
+  "vrachebnaya-tajna-chast-3": [
+   {"op":"photo","at":["5a68776786f774759f1f55f6","woods",-94.3,-15.7,219],"shots":["3/vrachebnaya-tajna-chast-3/02"]}
+  ],
+  "standart-kachestva": [
+   {"op":"link","t":"особый LEDX","from":[{"goal":"6672e47f25ab92726912c3e5"}]}
+  ],
+  "zdorovaya-alternativa": [
+   {"op":"hunts","from":"podchistit-hvosti","id":"zdorovaya-alternativa.n1","ru":"Найти лабораторный журнал","en":"Find the lab journal"}
+  ],
+  "perepis-naselenia": [
+   {"op":"link","t":"журнал с информацией о жильцах","from":[{"goal":"639135d89444fb141f4e6eeb"}]},
+   {"op":"link","t":"Найдите журнал в здании.","from":[{"goal":"639135d89444fb141f4e6eeb"}]}
+  ],
+  "gorodskaya-medicina": [
+   {"op":"link","t":"Найдите все места появления контейнеров.","from":[{"goal":"639135e0fa894f0a866afde7"}]}
+  ],
+  "feldsher": [
+   {"op":"same","at":["64f3176921045e77405d63ba","streets-of-tarkov",223.7,3.5,369.4],"into":["64f3176921045e77405d63ba","streets-of-tarkov",221,3.5,373.4]},
+   {"op":"link","t":"смартфон фельдшера скорой помощи","from":[{"goal":"64f3176921045e77405d63ba"}]}
+  ],
+  "tarkovskij-myasnik": [
+   {"op":"spot","spot":["679b98e429acd1f2f60985a3","put","streets-of-tarkov",-209.2,null,98.5],"to":{"point":["6a57565d0c4e021f681b32f0","streets-of-tarkov",-209.7,4.9,135.3]}}
+  ],
+  "ya-vsegda-s-soboy-beru-videokameru": [
+   {"op":"same","at":["67a0de84e8e35296a13500c8","the-labyrinth",16.3,null,13.6],"into":["67a0de84e8e35296a13500c8","the-labyrinth",12.6,0.1,11.8]}
+  ],
+  "svoego-roda-sabotazh": [
+   {"op":"hunts","from":"plany-snabzheniya","id":"svoego-roda-sabotazh.n1","ru":"Найти защищённую папку 0052","en":"Find Secure Folder 0052"}
+  ],
+  "reagent-chast-1": [
+   {"op":"link","t":"папку 0013","from":[{"goal":"5979fc2686f77426d702a0f2"}]}
+  ],
+  "reagent-chast-2": [
+   {"op":"goal","at":["597a0be986f774273b74f673","customs",194.8,4.4,173.1],"to":"597a0bb486f77426d66c0634"}
+  ],
+  "legkiye-dengi-1": [
+   {"op":"same","at":["6606b709f7ce34bb26221cab","customs",206.8,2.1,-120.2],"into":["6606b709f7ce34bb26221cab","customs",203.2,2,-116.6]},
+   {"op":"same","at":["6606b709f7ce34bb26221cab","customs",206.9,2,-124.6],"into":["6606b709f7ce34bb26221cab","customs",203.2,2,-116.6]},
+   {"op":"drop","at":["6606b709f7ce34bb26221cab","customs",192.3,2.2,-103.7],"why":"место закладки одно: комната между кроватями, точка 1"},
+   {"op":"drop","at":["6606b709f7ce34bb26221cab","customs",187.2,2.2,-102],"why":"место закладки одно: комната между кроватями, точка 1"}
+  ],
+  "chestnaya-cena-chast-2": [
+   {"op":"drop","at":["6841814c20c9a6c68800ab79","woods",-544.4,19.2,-204],"why":"меток цевья три: на лесопилке, в шкафчике, у антенны (точки 2, 3, 4)"},
+   {"op":"drop","at":["6841814c20c9a6c68800ab79","woods",-549.1,19,-200.8],"why":"меток цевья три: на лесопилке, в шкафчике, у антенны (точки 2, 3, 4)"},
+   {"op":"drop","at":["6841814c20c9a6c68800ab79","woods",-547.7,15.7,-198.3],"why":"меток цевья три: на лесопилке, в шкафчике, у антенны (точки 2, 3, 4)"}
+  ],
+  "zolotye-ponty": [
+   {"op":"drop","at":["zolotye-ponty.m3091","customs",-194.6,2.4,-207.4],"why":"времянка на другом конце карты, к квесту отношения не имеет"}
+  ],
+  "chuzhoe-dobro": [
+   {"op":"move","at":["65802779963422318339533c","shoreline",-591.8,-20.3,-117.7],"xyz":[-643,-29,-195]}
+  ],
+  "zakrytyj-klub": [
+   {"op":"link","t":"бумажник","from":[{"goal":"675c37d2da4b531ba8daaadd"}]}
+  ],
+  "vitaminy": [
+   {"op":"drop","at":["5b478f6886f774464201225a","shoreline",-186.1,-2.7,-86.1],"why":"цель говорит о Заводе, точка в санатории Берега: база 3 о ней не пишет"}
+  ],
+  "doljnik": [
+   {"op":"drop","at":["doljnik.m16057","streets-of-tarkov",-36.9,null,67.6],"why":"это сам отель, должник внутри него уже показан точкой"},
+   {"op":"link","t":"Местоположение отеля","from":[{"mark":16057}]}
+  ],
+  "domashniy-arest-1": [
+   {"op":"link","t":"Местоположение дома","from":[{"mark":16058}]}
+  ],
+  "sekrety-idealnogo-vkusa-chast-1": [
+   {"op":"link","t":"дневник с рецептами","from":[{"goal":"64f6a9e6dd44b6417729b535"}]}
+  ],
+  "dolgaya-doroga": [
+   {"op":"move","at":["6193dabd5f6468204470571f","shoreline",-143.4,-22,451.2],"xyz":[116,-22,327]}
+  ],
+  "finansovaya-piramida": [
+   {"op":"drop","at":["6572e876dc0d635f633a5718","streets-of-tarkov",97.4,1.2,-22.2],"why":"нужен один банкомат в Unity Bank, остальные найти необязательно, базы 3 и 4 их не дают"},
+   {"op":"drop","at":["6573058d6a542c099ce5d92b","streets-of-tarkov",-148.6,6.1,-62.7],"why":"то же"},
+   {"op":"drop","at":["657305989d1d1fe81237e9e7","streets-of-tarkov",8.3,-2.8,5.2],"why":"то же"},
+   {"op":"drop","at":["657305913186869491d7f5fd","streets-of-tarkov",-113.9,1.6,-12.5],"why":"то же"},
+   {"op":"drop","at":["65730593d4b1bd9359203a74","streets-of-tarkov",-166.5,1.6,-3.4],"why":"то же"},
+   {"op":"drop","at":["6573058b4e3f646b0e364add","streets-of-tarkov",-160.2,1.6,-47.8],"why":"то же"},
+   {"op":"drop","at":["65730597d64537696cc661c6","streets-of-tarkov",0.5,-2.7,-18.8],"why":"то же"},
+   {"op":"drop","at":["6573058f5c2ba64444301c25","streets-of-tarkov",-35.2,1.6,-70],"why":"то же"},
+   {"op":"drop","at":["65730595fd5ec1426ebd5484","streets-of-tarkov",-53.6,1.6,-69.3],"why":"то же"}
+  ],
+  "podchistit-hvosti": [
+   {"op":"same","at":["669faeb6a6e02d00c47ad812","factory",18.1,null,-4.5],"into":["669faeb6a6e02d00c47ad812","factory",25.8,4.4,-19.1]}
+  ],
+  "novye-marshruty": [
+   {"op":"drop","at":["novye-marshruty.m13825","streets-of-tarkov",10.6,null,428.3],"why":"база 3 просит только выжить и выйти, заезд к такси из старой версии квеста"},
+   {"op":"drop","at":["novye-marshruty.m13826","streets-of-tarkov",-132.5,null,363.6],"why":"то же, кинотеатр из старой версии квеста"}
+  ],
+  "himicheskie-elementi": [
+   {"op":"drop","at":["6a5c10e883a51e292d11b976","customs",90.6,5.7,-156.6],"why":"место закладки одно: лаборатория на втором этаже, где лежит кейс"}
+  ],
+  "hayking": [
+   {"op":"add","g":"6a667849c90044ddde3e7c26","from":[{"link":"Найти нужные зоны на карте Лес"}]},
+   {"op":"drop","at":["6a667849c90044ddde3e7c26","woods",125,25,-378],"why":"середина между четырьмя зонами, там ничего нет: вместо неё сами зоны из базы 3"}
+  ],
+  "gumanitarka": [
+   {"op":"photo","at":["5a2801f986f774531b679875","shoreline",-596.3,-58.5,475.5],"from":{"point":["5cb5fd3d86f7746ef64ca33c","shoreline",-513.1,-21.4,226.9]}},
+   {"op":"drop","at":["5cb5fd3d86f7746ef64ca33c","shoreline",-513.1,-21.4,226.9],"why":"это вторая машина, а не сухпаёк; метка базы 4 стоит мимо пляжа, точка игры верная"}
+  ],
+  "isheika": [
+   {"op":"link","t":"дыру в стене в бассейне","from":[{"point":["6a5cd1942858d1ede4317068","shoreline",-149.9,-6.1,-77]}]}
+  ],
+  "mirniy-atom": [
+   {"op":"drop","at":["69ce1f84ebbdbf36a200627e","icebreaker",8,11.3,-18],"why":"прохождение и метки знают только два места журнала: стол и кабинку с паролем"},
+   {"op":"drop","at":["69ce1f84ebbdbf36a200627e","icebreaker",4.8,8.6,-17.6],"why":"прохождение и метки знают только два места журнала: стол и кабинку с паролем"}
+  ],
+  "konfidencialnaya-informaciya": [
+   {"op":"drop","at":["67a0dd7a2519959b187db47f","the-labyrinth",-8,0.8,30.3],"why":"на метках только два места (решение пользователя 2026-12-28: главнее метки)"},
+   {"op":"drop","at":["67a0dd7a2519959b187db47f","the-labyrinth",-4.7,0.8,36.1],"why":"на метках только два места (решение пользователя 2026-12-28: главнее метки)"},
+   {"op":"drop","at":["67a0dd7a2519959b187db47f","the-labyrinth",-5.4,1.1,27],"why":"на метках только два места (решение пользователя 2026-12-28: главнее метки)"}
+  ],
+  "klub-po-interesam": [
+   {"op":"new","id":"klub-po-interesam.n1","ru":"Найти цевье AK-50 на локации Лес","en":"Find the AK-50 handguard on Woods","from":[{"spot":["683ed6ccd9a096739b0c9228","find","woods",-544.9,17.6,-216.6]},{"spot":["683ed6ccd9a096739b0c9228","find","woods",-544,19,-198.7]},{"spot":["683ed6ccd9a096739b0c9228","find","woods",-548.9,19,-213]}]},
+   {"op":"link","t":"Цевье от АК-50","from":[{"spot":["683ed6ccd9a096739b0c9228","find","woods",-544.9,17.6,-216.6]},{"spot":["683ed6ccd9a096739b0c9228","find","woods",-544,19,-198.7]},{"spot":["683ed6ccd9a096739b0c9228","find","woods",-548.9,19,-213]}]}
+  ],
+  "spasenie-krota": [
+   {"op":"link","t":"Вход на парковку в здании Terragroup","from":[{"mark":14254}]}
+  ],
+  "ustoichiviy-signal": [
+   {"op":"same","at":["ustoichiviy-signal.m11729","woods",257.4,null,359.3],"into":["6578ec473dbd035d04531a92","woods",247.3,-9.1,291.5]}
+  ],
+  "nabludenie": [
+   {"op":"link","t":"HDD диск","from":[{"goal":"639135e8c115f907b14700ab"}]}
+  ],
+  "sekreti-zavodskih-sten": [
+   {"op":"add","g":"66aa74571e5e199ecd094f1b","from":[{"link":"Найти переход на другую карту"}]}
+  ],
+  "dver": [
+   {"op":"name","g":"dver.m10424","ru":"Найти Ржавый окровавленный ключ в Торговом доме Климова","en":"Find the Rusted bloody key in the Klimov mall"}
+  ],
+  "konstruktor-lubitel": [
+   {"op":"goal","at":["konstruktor-lubitel.m12850","factory",18,0.4,-14.5],"to":"konstruktor-lubitel.9"},
+   {"op":"goal","at":["konstruktor-lubitel.m12850","factory",22.5,1.2,-23.3],"to":"konstruktor-lubitel.10"},
+   {"op":"goal","at":["konstruktor-lubitel.m12850","factory",21.7,0.4,-31.3],"to":"konstruktor-lubitel.11"},
+   {"op":"goal","at":["konstruktor-lubitel.m12850","factory",13.7,-1.2,-29.5],"to":"konstruktor-lubitel.12"}
+  ],
+  "na-svet-doveryay-no-proveryay": [
+   {"op":"goal","at":["na-svet-doveryay-no-proveryay.m15786","the-lab",-183.1,0.3,-327.6],"to":"na-svet-doveryay-no-proveryay.1"},
+   {"op":"add","g":"na-svet-doveryay-no-proveryay.2","from":[{"link":"Найти выход на карте Лаборатория"}]}
+  ],
+  "zagladit-vinu-nablyudenie": [
+   {"op":"goal","at":["zagladit-vinu-nablyudenie.m15910","lighthouse",-199.3,5.7,-430.3],"to":"zagladit-vinu-nablyudenie.2"},
+   {"op":"goal","at":["zagladit-vinu-nablyudenie.m15912","lighthouse",-77.7,null,-788.6],"to":"zagladit-vinu-nablyudenie.4"}
+  ],
+  "igolka-v-stoge-sena": [
+   {"op":"same","at":["igolka-v-stoge-sena.m14104","shoreline",-514.2,-21.4,227.9],"into":["67a0bc8848d9d2cbd274ffd9","shoreline",-625.8,-54.7,482.2]}
+  ],
+  "na-svet-podrezat-krylya": [
+   {"op":"add","g":"na-svet-podrezat-krylya.3","from":[{"link":"Найти переход на карту Таможня"}]},
+   {"op":"add","g":"na-svet-podrezat-krylya.5","from":[{"link":"Найти переход на карту Берег"}]}
+  ],
+  "vtoroe-dno": [
+   {"op":"add","g":"67dbdd819d8208bb2082480e","from":[{"mark":14195}]}
+  ],
+  "vinyjdennyi-souz": [
+   {"op":"add","g":"67dbe0f532ff08bfa13237a8","from":[{"link":"Совершите переход в Лабиринт"}]},
+   {"op":"drop","at":["67dbe0f532ff08bfa13237a8","the-labyrinth",0,0,0],"why":"середина рисунка Лабиринта, а квест про дверь в Санатории: вход из базы 3"}
+  ],
+  "novoe-znakomstvo": [
+   {"op":"drop","at":["novoe-znakomstvo.1","lighthouse",411.5,null,473.9],"why":"это Смотритель, а не флешка"},
+   {"op":"add","g":"novoe-znakomstvo.4","from":[{"link":"Найти смотрителя маяка"}]},
+   {"op":"add","g":"novoe-znakomstvo.1","from":[{"mark":11494,"at":[30.7,8.2,-647.5]}]}
+  ],
+  "na-svet-novoe-znakomstvo": [
+   {"op":"drop","at":["na-svet-novoe-znakomstvo.1","lighthouse",411.4,null,473.8],"why":"это Смотритель, а не флешка"},
+   {"op":"add","g":"na-svet-novoe-znakomstvo.4","from":[{"link":"Найти смотрителя маяка"}]}
+  ],
+  "sorvat-sdelku": [
+   {"op":"photo","at":["675c14f54662a2fae349dbb9","customs",248.6,12.7,-36.5],"from":{"mark":14265}},
+   {"op":"photo","at":["675c152299549b5b62094f06","customs",251.2,9.4,-21],"from":{"mark":14264}},
+   {"op":"photo","at":["675c153ae96d38136d02f670","customs",248.9,5.9,-36.7],"from":{"mark":14263}},
+   {"op":"photo","at":["67604476b1ae3717835ccaed","customs",255.7,12.2,-3.7],"from":{"mark":14266}}
+  ],
+  "znatok-rezerva": [
+   {"op":"add","g":"6a6d0ec764f81ad96ce823eb","from":[{"mark":15725}]}
+  ],
+  "meloman": [
+   {"op":"say","item":"638df4cc7b560b03794a18d2","t":"Квартира в доме на Приморском 46-48, туда же ведёт квест «Любитель балета». Нужен ключ от перехода. Медиатор лежит в одном из трёх мест, отдельная точка показывает сам дом."}
+  ],
+  "put-ohotnika-pereuchyot": [
+   {"op":"area","points":[["5d2719b186f7740701348573","interchange",6.2,37.3,-8.8],["5d2719b186f7740701348573","interchange",-11.9,null,11.8],["5d2719b186f7740701348573","interchange",5,null,20.9],["5d2719b186f7740701348573","interchange",25.2,36.6,-11.6]]},
+   {"op":"area","points":[["5d2719b186f7740701348573","interchange",61.1,null,-37.5],["5d2719b186f7740701348573","interchange",73.9,null,-29],["5d2719b186f7740701348573","interchange",76,null,-13.3],["5d2719b186f7740701348573","interchange",96.5,null,1.1],["5d2719b186f7740701348573","interchange",75,null,1.6],["5d2719b186f7740701348573","interchange",96.5,null,-29.8]]},
+   {"op":"area","points":[["5d2719b186f7740701348573","interchange",66.3,37.5,-67.9],["5d2719b186f7740701348573","interchange",34,null,-68.2]]},
+   {"op":"area","points":[["5d2719b186f7740701348573","interchange",17.1,null,73.7],["5d2719b186f7740701348573","interchange",36.2,27.9,111.6]]},
+   {"op":"area","points":[["5d2719b186f7740701348573","interchange",21.1,null,-264],["5d2719b186f7740701348573","interchange",64.2,null,-268]]}
+  ],
+  "put-okhotnika-krupnaya-dich": [
+   {"op":"move","at":["64e7ba17220ee966bf425ecb","streets-of-tarkov",64.5,null,370],"xyz":[63.5,2.7,305.7]}
+  ],
+  "klaustrofobiya": [
+   {"op":"move","at":["669fb1ffe34e78d618792b41","factory",19.8,-2.6,3.3],"to":{"mark":14278}},
+   {"op":"move","at":["669fb1ffe34e78d618792b41","factory",19.8,-2.6,46.8],"to":{"mark":14277}},
+   {"op":"drop","at":["669fb1ffe34e78d618792b41","factory",-51.1,-3,13.6],"why":"середина прямоугольника за рисунком: область 1 уже накрывает весь подвал"},
+   {"op":"drop","at":["669fb1ffe34e78d618792b41","factory",19.8,-3,-28.6],"why":"то же"},
+   {"op":"drop","at":["669fb1ffe34e78d618792b41","factory",65,-3,13.6],"why":"то же"}
+  ],
+  "put-ohotnika-ohranka": [
+   {"op":"zone","at":["5d26143c86f77469ef0f894c","factory",22.6,1.7,38.6],"mark":14272,"y":[-3,10]}
+  ],
+  "put-ohotnika-stiratel": [
+   {"op":"area","points":[["5d27369586f774457411b264","reserve",60.9,null,-121.5],["5d27369586f774457411b264","reserve",54.9,null,-107]]},
+   {"op":"move","at":["5d27369586f774457411b264","reserve",-167.3,-7.4,58],"xyz":[-167.3,-6.4,58]}
+  ],
+  "chto-to-mne-eto-napominaet": [
+   {"op":"photo","at":["66d9cbb67b491f9d5304f6ea","streets-of-tarkov",182.8,2.5,111.7],"from":{"mark":13618}},
+   {"op":"photo","at":["66dad1e21e7ef28d17a69a93","lighthouse",97,24.4,115.7],"from":{"mark":13606}},
+   {"op":"photo","at":["66debf2b9e4ce2ef233ee5b7","woods",-116.9,22.5,-464.1],"from":{"mark":13607}}
+  ],
+  "maloe-predprinimatelstvo-3": [
+   {"op":"goal","at":["666733e565831d5bafa18bbb","woods",196,1,-7.2],"to":"666733e7430c8972d6a5f438"},
+   {"op":"goal","at":["666733e7430c8972d6a5f438","woods",-88.7,12.6,-717.6],"to":"666733e565831d5bafa18bbb"}
+  ],
+  "sdelka-sovestiu-1": [
+   {"op":"add","g":"67e6b531ca71d03c35350b31","from":[{"link":"Найти возможные места спавна ключа на Берегу"}]}
+  ],
+  "istochnik-informacii": [
+   {"op":"drop","at":["istochnik-informacii.m9487","streets-of-tarkov",170.7,null,415.2],"why":"это стоящий броневик «Патруль-А», а квест про выезды на машине: ни в целях, ни в тексте базы 3 его нет"},
+   {"op":"drop","at":["istochnik-informacii.m9488","streets-of-tarkov",-67.2,3.1,353.7],"why":"то же"}
+  ],
+  "kontr-kompromat": [
+   {"op":"same","at":["6399b45d98e4ed53fa4632db","lighthouse",34.2,5.4,-458.7],"into":["6399b45d98e4ed53fa4632db","lighthouse",32,4.9,-454.5]}
+  ],
+  "provokaciya": [
+   {"op":"drop","at":["639a76e3e4aa7349085cb6e3","interchange",-19.4,33.2,-239.9],"why":"засчитывается у магазина Kiba, в главном зале, а эти прямоугольники в стороне от него"},
+   {"op":"drop","at":["639a76e3e4aa7349085cb6e3","interchange",-19.4,33.2,129.3],"why":"засчитывается у магазина Kiba, в главном зале, а эти прямоугольники в стороне от него"},
+   {"op":"move","at":["639a76e3e4aa7349085cb6e3","interchange",-40.7,33.2,-54.6],"xyz":[-9.6,27.9,-33.4]},
+   {"op":"zone","at":["639a76e3e4aa7349085cb6e3","interchange",-40.7,33.2,-54.6],"mark":12693},
+   {"op":"photo","at":["639a76e3e4aa7349085cb6e3","interchange",-40.7,33.2,-54.6]},
+   {"op":"photo","at":["639a77b97cb1a8023d49f683","interchange",-19.5,27.6,-22.4],"from":{"mark":9504}}
+  ],
+  "sled-iz-khlebnykh-kroshek": [
+   {"op":"link","t":"магнитную кассету","from":[{"goal":"639ae49a5e3c9b787264d675"}]},
+   {"op":"link","t":"Найти кассету в комнате управляющего","from":[{"goal":"639ae49a5e3c9b787264d675"}]}
+  ],
+  "navodchik": [
+   {"op":"drop","at":["63a7d2acee7b4d0d5507baf2","streets-of-tarkov",219.4,10.3,397.5],"why":"позиция одна, у красного стола (точка 3)"},
+   {"op":"drop","at":["63a7d2acee7b4d0d5507baf2","streets-of-tarkov",225,10.3,396.7],"why":"позиция одна, у красного стола (точка 3)"},
+   {"op":"drop","at":["639c359f0a20a7001f00c7a8","streets-of-tarkov",228.2,9.9,396.7],"why":"стол один, точка 5"},
+   {"op":"drop","at":["63a7d315f32fa1316250c3d2","streets-of-tarkov",37,11.1,88.2],"why":"позиция в квартире Приморский 48, точка 7; это место в 68 м от неё"},
+   {"op":"photo","at":["639c359f0a20a7001f00c7a8","streets-of-tarkov",218.2,9.9,396.3],"from":{"mark":10388}},
+   {"op":"photo","at":["639c39807c1532d85b0162a9","streets-of-tarkov",38,12.2,156.2],"from":{"mark":10387}}
+  ],
+  "proizvesti-vpechatlenie": [
+   {"op":"add","g":"6397ac912e519e69d2139b26","from":[{"mark":12704}]},
+   {"op":"add","g":"6397ac912e519e69d2139b26","from":[{"mark":12705}]}
+  ],
+  "gorodskie-razborki": [
+   {"op":"add","g":"gorodskie-razborki.4","from":[{"point":["639aea2228d8a21b593a3491","streets-of-tarkov",10.5,4.8,217.6]}]}
+  ],
+  "shinomontajka": [
+   {"op":"drop","at":["673f5065cdfe082966842575","customs",377.3,0.8,20.9],"why":"колёса на Таможне из данных игры: цель «как можно скорее» о тех же колёсах на Резерве, базы 3 и 4 Таможню не упоминают"},
+   {"op":"drop","at":["673f5065cdfe082966842575","customs",117.6,1.8,-85.6],"why":"колёса на Таможне из данных игры: цель «как можно скорее» о тех же колёсах на Резерве, базы 3 и 4 Таможню не упоминают"},
+   {"op":"drop","at":["673f5065cdfe082966842575","customs",317.8,1.9,-191.2],"why":"колёса на Таможне из данных игры: цель «как можно скорее» о тех же колёсах на Резерве, базы 3 и 4 Таможню не упоминают"},
+   {"op":"drop","at":["673f5065cdfe082966842575","customs",573.1,2,-89.9],"why":"колёса на Таможне из данных игры: цель «как можно скорее» о тех же колёсах на Резерве, базы 3 и 4 Таможню не упоминают"},
+   {"op":"drop","at":["673f5065cdfe082966842575","customs",6,1.7,-98.7],"why":"колёса на Таможне из данных игры: цель «как можно скорее» о тех же колёсах на Резерве, базы 3 и 4 Таможню не упоминают"},
+   {"op":"drop","at":["673f5065cdfe082966842575","customs",343.1,1.9,-158.9],"why":"колёса на Таможне из данных игры: цель «как можно скорее» о тех же колёсах на Резерве, базы 3 и 4 Таможню не упоминают"},
+   {"op":"drop","at":["673f5065cdfe082966842575","customs",557.5,-0.1,-0.9],"why":"колёса на Таможне из данных игры: цель «как можно скорее» о тех же колёсах на Резерве, базы 3 и 4 Таможню не упоминают"},
+   {"op":"drop","at":["673f5065cdfe082966842575","customs",-176.7,1.9,-209],"why":"колёса на Таможне из данных игры: цель «как можно скорее» о тех же колёсах на Резерве, базы 3 и 4 Таможню не упоминают"},
+   {"op":"drop","at":["673f5065cdfe082966842575","customs",-279.1,1.5,-141.9],"why":"колёса на Таможне из данных игры: цель «как можно скорее» о тех же колёсах на Резерве, базы 3 и 4 Таможню не упоминают"},
+   {"op":"drop","at":["673f5065cdfe082966842575","customs",43.8,1.7,-157.2],"why":"колёса на Таможне из данных игры: цель «как можно скорее» о тех же колёсах на Резерве, базы 3 и 4 Таможню не упоминают"},
+   {"op":"drop","at":["673f5065cdfe082966842575","customs",113.2,2.5,-94.7],"why":"колёса на Таможне из данных игры: цель «как можно скорее» о тех же колёсах на Резерве, базы 3 и 4 Таможню не упоминают"},
+   {"op":"drop","at":["673f5065cdfe082966842575","customs",21.9,-0.5,96.8],"why":"колёса на Таможне из данных игры: цель «как можно скорее» о тех же колёсах на Резерве, базы 3 и 4 Таможню не упоминают"},
+   {"op":"drop","at":["673f5065cdfe082966842575","customs",96.4,1.8,-86.8],"why":"колёса на Таможне из данных игры: цель «как можно скорее» о тех же колёсах на Резерве, базы 3 и 4 Таможню не упоминают"},
+   {"op":"drop","at":["673f5065cdfe082966842575","customs",-226.7,1.5,-89],"why":"колёса на Таможне из данных игры: цель «как можно скорее» о тех же колёсах на Резерве, базы 3 и 4 Таможню не упоминают"},
+   {"op":"drop","at":["673f5065cdfe082966842575","customs",92.3,1.7,-152],"why":"колёса на Таможне из данных игры: цель «как можно скорее» о тех же колёсах на Резерве, базы 3 и 4 Таможню не упоминают"},
+   {"op":"drop","at":["673f5065cdfe082966842575","customs",67.3,1.8,-142.8],"why":"колёса на Таможне из данных игры: цель «как можно скорее» о тех же колёсах на Резерве, базы 3 и 4 Таможню не упоминают"},
+   {"op":"drop","at":["673f5065cdfe082966842575","customs",-203.2,1.5,-188.3],"why":"колёса на Таможне из данных игры: цель «как можно скорее» о тех же колёсах на Резерве, базы 3 и 4 Таможню не упоминают"},
+   {"op":"drop","at":["673f5065cdfe082966842575","customs",-254.8,1.6,-91.3],"why":"колёса на Таможне из данных игры: цель «как можно скорее» о тех же колёсах на Резерве, базы 3 и 4 Таможню не упоминают"}
+  ],
+  "sprosit-dorogu": [
+   {"op":"move","at":["674492ebf6f84f7d09ef1abb","lighthouse",-171,31.2,-54.7],"to":{"mark":13930}},
+   {"op":"move","at":["674492f0636d0661476732f2","lighthouse",-181.1,36.6,-115.7],"to":{"mark":13931}},
+   {"op":"drop","at":["sprosit-dorogu.m13931","lighthouse",-178,null,-148.8],"why":"это и есть третий участок"},
+   {"op":"photo","at":["674492ebf6f84f7d09ef1abb","lighthouse",-171,31.2,-54.7],"from":{"mark":13930}},
+   {"op":"photo","at":["674492f0636d0661476732f2","lighthouse",-181.1,36.6,-115.7],"from":{"mark":13931}}
+  ],
+  "cena-nezavisimosti": [
+   {"op":"add","g":"6745c8ee54d6972417ad7bad","from":[{"link":"Переход с Таможни на Резерв"}]},
+   {"op":"add","g":"6745c90842db81af412eae97","from":[{"link":"Переход с Резерва в Лес"}]},
+   {"op":"add","g":"6745c9623d362cd373b1de93","from":[{"link":"Переход из Леса на Маяк"}]}
+  ],
+  "tur": [
+   {"op":"add","g":"tur.14","from":[{"mark":14427}]},
+   {"op":"add","g":"tur.18","from":[{"link":"Найти вход в Лабораторию на Заводе"}]},
+   {"op":"add","g":"tur.18","from":[{"link":"Найти вход в Лабораторию на Улицах Таркова"}]},
+   {"op":"add","g":"tur.19","from":[{"point":["tour-b9aecb9c","the-lab",-175.5,5.1,-337.6]}]},
+   {"op":"drop","at":["tour-b9aecb9c","the-lab",-175.5,5.1,-337.6],"why":"место показывает другая цель"}
+  ],
+  "oni-uje-zdes": [
+   {"op":"drop","at":["here-7b85b96c","shoreline",252.4,-62.8,441.1],"why":"«Место для чёрного ящика» из другой главы («Небеса в огне»), круг сектантов это точка 4"},
+   {"op":"move","at":["here-55205fd4","woods",-132.5,10.8,-684.1],"to":{"mark":14482}},
+   {"op":"move","at":["here-44f6e6fc","interchange",-207.3,18.6,-357.7],"to":{"mark":14495}},
+   {"op":"name","g":"here-8e7b3bbd","ru":"Меченая комната 314, нужен ключ","en":"Marked room 314, key needed"},
+   {"op":"name","g":"here-7b85b96c","ru":"Меченый круг в доме на острове","en":"Marked circle in the island house"},
+   {"op":"new","id":"oni-uje-zdes.n1","ru":"Рычаг питания на подстанции","en":"Power lever at the substation","from":[{"mark":14495}]},
+   {"op":"move","at":["here-d59af919","interchange",-207.3,18.6,-357.7],"xyz":[-207.3,18.6,-357.7]}
+  ],
+  "batya": [
+   {"op":"same","at":["batya.2","woods",33.4,null,-326.9],"into":["batya-a6d1c489","woods",35.5,36,-324.8]},
+   {"op":"same","at":["batya.6","customs",500.1,16.5,90.4],"into":["batya-b171b4ba","customs",499.5,16.3,90.6]},
+   {"op":"add","g":"batya.2","from":[{"point":["batya-a6d1c489","woods",35.5,36,-324.8]}]},
+   {"op":"add","g":"batya.6","from":[{"point":["batya-b171b4ba","customs",499.5,16.3,90.6]}]},
+   {"op":"drop","at":["batya-b171b4ba","customs",499.5,16.3,90.6],"why":"место показывает другая цель"},
+   {"op":"drop","at":["batya-a6d1c489","woods",35.5,36,-324.8],"why":"место показывает другая цель"},
+   {"op":"drop","at":["batya-7b85b96c","shoreline",252.4,-62.8,441.1],"why":"«Место для чёрного ящика» из другой главы («Небеса в огне»), круг сектантов это точка 10"},
+   {"op":"new","id":"batya.n1","ru":"Амулет Стрельца на ящике","en":"Strelets' amulet on a crate","from":[{"mark":14519}]},
+   {"op":"new","id":"batya.n2","ru":"«Гнездо»: личное дело Моремана","en":"Nest: Moreman's file","from":[{"mark":14522}]},
+   {"op":"new","id":"batya.n3","ru":"«Гнездо»: кассета с докладом","en":"Nest: tape with the report","from":[{"mark":14523}]},
+   {"op":"new","id":"batya.n4","ru":"«Гнездо»: отчёты об операциях","en":"Nest: operation reports","from":[{"mark":14526}]},
+   {"op":"new","id":"batya.n5","ru":"«Карусель»: открытка Тарана у койки","en":"Carousel: Taran's postcard by the cot","from":[{"mark":14520}]},
+   {"op":"new","id":"batya.n6","ru":"«Карусель»: диктофон Воеводы под лестницей","en":"Carousel: Voevoda's recorder under the stairs","from":[{"mark":14521}]},
+   {"op":"new","id":"batya.n7","ru":"«Карусель»: личное дело Тарана между коек","en":"Carousel: Taran's file between the cots","from":[{"mark":14524}]},
+   {"op":"new","id":"batya.n8","ru":"«Карусель»: личное дело Воеводы, 2 этаж бистро","en":"Carousel: Voevoda's file, bistro 2nd floor","from":[{"mark":14637}]},
+   {"op":"name","g":"batya.m14525","ru":"«Карусель»: личное дело Стрельца, 2 этаж бистро","en":"Carousel: Strelets' file, bistro 2nd floor"}
+  ],
+  "sluchainiy-svidetel": [
+   {"op":"same","at":["witness-ca4ec534","streets-of-tarkov",225.1,4.5,222],"into":["witness-fdcbc718","streets-of-tarkov",225.1,4.5,222]},
+   {"op":"name","g":"witness-fdcbc718","ru":"Чеканная, 13: дверь 7 на 2 этаже и почтовый ящик в подъезде","en":"13 Chekannaya: door 7 on the 2nd floor and the mailbox downstairs"}
+  ],
+  "siniy-ogon": [
+   {"op":"move","at":["fire-da0e8889","interchange",398,null,92.8],"to":{"mark":14458}},
+   {"op":"spot","spot":["qd0739c8730","info","streets-of-tarkov",188.2,0.6,225.1],"drop":true},
+   {"op":"same","at":["fire-fa0a0d41","streets-of-tarkov",186.2,0.8,227.4],"into":["fire-fa0a0d41","streets-of-tarkov",189.2,0.7,224]},
+   {"op":"drop","at":["fire-0b0906e9","interchange",34.1,28.5,-108.3],"why":"медцентра МЧС нет ни на картах, ни в прохождении этой главы (сверено дополнительно)"},
+   {"op":"drop","at":["fire-0b0906e9","interchange",24.1,28.5,-112.9],"why":"медцентра МЧС нет ни на картах, ни в прохождении этой главы (сверено дополнительно)"},
+   {"op":"drop","at":["fire-0b0906e9","interchange",6.7,28.5,-107.3],"why":"медцентра МЧС нет ни на картах, ни в прохождении этой главы (сверено дополнительно)"},
+   {"op":"drop","at":["fire-b92bd7cf","ground-zero",-18,30.7,58.5],"why":"офиса учёных нет ни на картах, ни в прохождении этой главы (сверено дополнительно)"},
+   {"op":"drop","at":["fire-8e452bd4","the-labyrinth",-10.5,1,22.5],"why":"записка у изделия 1156 из главы «Лабиринт», там она и осталась"}
+  ],
+  "neizvestnye": [
+   {"op":"same","at":["unheard-26428f5c","streets-of-tarkov",144.5,4.8,-38.4],"into":["unheard-26428f5c","streets-of-tarkov",132,4.1,-24.7]},
+   {"op":"same","at":["unheard-b92bd7cf","ground-zero",-18,30.7,58.5],"into":["unheard-31b7589c","ground-zero",-12,30.7,49.8]}
+  ],
+  "labirint": [
+   {"op":"new","id":"labirint.n1","ru":"Вход в Лабиринт","en":"Labyrinth entrance","from":[{"link":"вот здесь"}]},
+   {"op":"new","id":"labirint.n2","ru":"Ключ от комнаты наблюдения, возможное место","en":"Observation room key, possible spot","from":[{"mark":14812}]},
+   {"op":"add","g":"labirint.n2","from":[{"mark":14814}]}
+  ],
+  "borey": [
+   {"op":"say","item":"q313719252e","t":"Таможня, канава у базы Диких: папка лежит на бетонном блоке. Потом её сжигают в любой горящей бочке."},
+   {"op":"move","at":["boreas-44c88674","customs",122.9,1.3,-158.9],"to":{"mark":15109}},
+   {"op":"spot","spot":["q1036bc212e","find","reserve",-162.6,null,-22.6],"drop":true},
+   {"op":"name","g":"borey.m15103","ru":"Плакат, с которого начинается глава","en":"The poster that starts the chapter"},
+   {"op":"name","g":"boreas-c5566d8f","ru":"Масло АМГ-10: склады и подвал под учебкой","en":"AMG-10 fluid: storage and basement under the training building"},
+   {"op":"add","g":"boreas-c5566d8f","from":[{"spot":["q1036bc212e","find","reserve",-173.4,-13.7,-6.1]}]},
+   {"op":"name","g":"boreas-1c4a7b96","ru":"Мостик: тело капитана и ключ-карта C-1","en":"Bridge: the captain's body and the C-1 keycard"},
+   {"op":"name","g":"borey.m15163","ru":"Подъём на крышу за инженерным отсеком","en":"The way up to the roof behind the engine section"},
+   {"op":"name","g":"borey.m15165","ru":"Эвакуация: вызовите вертолёт зелёной ракетой","en":"Extraction: call the helicopter with a green flare"},
+   {"op":"name","g":"borey.m15166","ru":"Путь через нос корабля, от площадки налево","en":"The way across the bow, left from the helipad"},
+   {"op":"name","g":"borey.m15167","ru":"Путь через нос корабля, нижний уровень","en":"The way across the bow, lower level"},
+   {"op":"new","id":"borey.n1","ru":"Катер на Ледокол","en":"Boat to the Icebreaker","from":[{"link":"Найти катер для перехода на Ледокол"}]},
+   {"op":"new","id":"borey.n2","ru":"Документы матроса, нужна карта экипажа или C-1","en":"Sailor's documents, crew or C-1 card needed","from":[{"mark":15173}]},
+   {"op":"new","one":1,"id":"borey.n3","ru":"Три сюжетных диска в серверной","en":"Three story drives in the server room","from":[{"mark":15184}]},
+   {"op":"add","g":"borey.n3","from":[{"mark":15184}]},
+   {"op":"add","g":"borey.n3","from":[{"mark":15185}]},
+   {"op":"new","id":"borey.n4","ru":"Кассета «Борей» слева от входа","en":"Boreas tape left of the entrance","from":[{"mark":15186}]},
+   {"op":"new","id":"borey.n5","ru":"Шифровальное устройство в серверной, если попросит Механик","en":"Encryption device in the server room, if Mechanic asks","from":[{"link":"Найти нужное место на карте Лаборатория"}]},
+   {"op":"new","id":"borey.n6","ru":"Лестница на крышу","en":"Stairs to the roof","from":[{"mark":15179}]}
+  ],
+  "nebesa-v-ogne": [
+   {"op":"same","at":["nebesa-v-ogne.1","woods",-247.5,null,-22.4],"into":["skies-000caae7","woods",-246.5,12.4,-23.6]},
+   {"op":"add","g":"nebesa-v-ogne.1","from":[{"point":["skies-000caae7","woods",-246.5,12.4,-23.6]}]},
+   {"op":"drop","at":["skies-7b85b96c","shoreline",247.1,-62.8,439.4],"why":"«Меченый круг» из других глав, чёрный ящик закладывают в точке 6"},
+   {"op":"spot","spot":["q45487870e1","find","woods",-254.1,null,-35.6],"to":{"point":["skies-10f0bc29","woods",-253,11.5,-36.8]}},
+   {"op":"spot","spot":["q549bf42c13","find","shoreline",336.5,-64.1,316.5],"to":{"point":["skies-e5f25318","shoreline",333.9,-64.8,316.9]}}
+  ],
+  "bilet": [
+   {"op":"say","item":"q852673e5ac","t":"Резерв, бункер: новая комната за дверью РБ-ПКПТС. Ключ от неё бывает на барахолке."},
+   {"op":"same","at":["ticket-96db1e88","streets-of-tarkov",227.8,-3.2,56.1],"into":["ticket-68d2ce5e","streets-of-tarkov",227.8,-3.2,56.1]},
+   {"op":"spot","spot":["q852673e5ac","find","the-lab",-268.7,5.5,-372.6],"to":{"point":["ticket-1eddd492","reserve",-99.6,-13.5,16.6]}},
+   {"op":"spot","spot":["q19341917fe","put","lighthouse",-50.7,3.1,-646.6],"to":{"mark":15919}},
+   {"op":"move","at":["ticket-02bd063e","lighthouse",328.6,6,487.2],"to":{"mark":6376}},
+   {"op":"spot","spot":["q0000d52abd","find","lighthouse",-94.3,null,-67],"to":{"point":["ticket-bbb3b56b","lighthouse",-79.7,22.3,-54.6]}},
+   {"op":"add","g":"ticket-58430211","from":[{"mark":15240}]},
+   {"op":"name","g":"ticket-68d2ce5e","ru":"Устройство шифрования под столом, нужен ключ «Электроника»","en":"Encryption device under the desk, «Electronics» key needed"},
+   {"op":"name","g":"bilet.m14510","ru":"Сейф за картиной, нужна чёрная ключ-карта","en":"Safe behind the painting, black keycard needed"},
+   {"op":"name","g":"bilet.m14633","ru":"Взрывчатка для ворот, возможные места","en":"Explosives for the gate, possible spots"},
+   {"op":"add","g":"bilet.m14633","from":[{"mark":14660}]},
+   {"op":"add","g":"bilet.m14633","from":[{"mark":14672}]},
+   {"op":"add","g":"bilet.m14633","from":[{"mark":14692}]},
+   {"op":"add","g":"bilet.m14633","from":[{"mark":14791}]},
+   {"op":"add","g":"bilet.m14633","from":[{"mark":14659}]},
+   {"op":"name","g":"bilet.m14645","ru":"Проход: выбейте калитку","en":"Way through: breach the wicket"},
+   {"op":"drop","at":["bilet.m14660","terminal",211.7,-60.5,13.9],"why":"место показывает другая цель"},
+   {"op":"drop","at":["bilet.m14672","terminal",189.8,-60.4,-32.4],"why":"место показывает другая цель"},
+   {"op":"drop","at":["bilet.m14692","terminal",197,-60.5,31.8],"why":"место показывает другая цель"},
+   {"op":"drop","at":["bilet.m14791","terminal",195.8,-60.4,-34.6],"why":"место показывает другая цель"},
+   {"op":"new","id":"bilet.n1","ru":"Мастер-пропуск: сейф в комнате Круглова, нужна чёрная ключ-карта","en":"Master pass: safe in Kruglov's room, black keycard needed","from":[{"mark":14476}]},
+   {"op":"new","id":"bilet.n2","ru":"Меченая комната 314: бывает чистая RFID-карта","en":"Marked room 314: may hold a blank RFID card","from":[{"mark":3079}]},
+   {"op":"new","id":"bilet.n3","ru":"Меченые комнаты, где бывают амулеты","en":"Marked rooms that may hold amulets","from":[{"mark":3079}]},
+   {"op":"add","g":"bilet.n3","from":[{"mark":7786}]},
+   {"op":"add","g":"bilet.n3","from":[{"mark":7108}]},
+   {"op":"add","g":"bilet.n3","from":[{"mark":8884}]},
+   {"op":"add","g":"bilet.n3","from":[{"mark":9375}]},
+   {"op":"add","g":"bilet.n3","from":[{"mark":11800}]}
+  ],
+  "bilet-kerman": [
+   {"op":"link","t":"интеркому на карте Берег","from":[{"mark":14595}]}
+  ],
+  "bilet-prapor": [
+   {"op":"link","t":"интеркому на карте Берег","from":[{"mark":14595}]}
+  ],
+  "bilet-prapor-bistro": [
+   {"op":"link","t":"Найти интерком на карте Берег","from":[{"mark":14595}]}
+  ]
+ },
+ "stages": {
+  "posylka-iz-proshlogo": { "list": [
+   {"goals":["5968929e86f7740d121082d3"]},
+   {"goals":["59674fe586f7744f4e358aa2"]}
+  ] },
+  "spetzsvyaz": { "list": [
+   {"goals":["66ab9c5c60199cdb0902f8cc"]},
+   {"goals":["66ab970848ddbe9d4a0c49ab"]},
+   {"goals":["66ab9c7ea3a7219e87d4b75e"]}
+  ] },
+  "vrachebnaya-tajna-6": { "list": [
+   {"goals":["66a0f391676953651bd8b796"]},
+   {"goals":["6a6070549ba7daf0a3ca7ae9","6a60703aaa77a4b86e07aa3b"]}
+  ] },
+  "feldsher": { "list": [
+   {"goals":["64f3176921045e77405d63ba"]},
+   {"goals":["64f4fdfa67e11a7c6206de72","64f3176921045e77405d63bb"]}
+  ] },
+  "tarkovskij-myasnik": { "list": [
+   {"goals":["67a0d92a6cf4a5745d0bc94f"]},
+   {"goals":["6a57565d0c4e021f681b32f0"]}
+  ] },
+  "neparadny-tarkov": { "list": [
+   {"goals":["66aba85403e0ee3101042878","66aba85403e0ee310104287a"]},
+   {"goals":["66b090f5723e7bbe8b518ca8","66b0910951c5294b9d213918","66b10eef0951e90ec383850b","66aba97b1000025218c82ea8"]}
+  ] },
+  "vymogatel": { "list": [
+   {"goals":["5a3fbabc86f774231d75afbe"]},
+   {"goals":["596b44b686f77457cb50ecca","5a3fbab086f77421593d9bf0","596b450986f7745a7e510b54"]}
+  ] },
+  "podchistit-hvosti": { "list": [
+   {"goals":["669faeb6a6e02d00c47ad812"]},
+   {"goals":["669faecceb01bf6324de66c4"]}
+  ] },
+  "novye-marshruty": { "list": [
+   {"goals":["66aa5b2cecad9c067780924b","66aa5bb281dff8466b076894","66aa5be8035c6a410dc570b2"]},
+   {"goals":["novye-marshruty.4"]}
+  ] },
+  "sudovaya-electrika": { "list": [
+   {"goals":["69e5593e3f425636f1d762d9","69e5594c6dd4d9e12fa3de0d","69e559525afcf4e746e98e33"]},
+   {"goals":["69e559bf4b53b554a2779130"]}
+  ] },
+  "klub-po-interesam": { "list": [
+   {"goals":["68406fd3b614b3db64e6097d","684070a1a550c194cf2f833a","6840714469caa738cc1225c3","6840711071516aad97bd9156","klub-po-interesam.n1"]},
+   {"goals":["685e95c44b14e68996ad6590","685e95d28ba62d57a3235675","685e95def338135da83ff978","685e95f0ac5f975749f6c1f3","685e97f9892281cf7a89f39c"]}
+  ] },
+  "sekreti-zavodskih-sten": { "list": [
+   {"goals":["66ab97a5c74ce045d6c32578"]},
+   {"goals":["66aa74571e5e199ecd094f1b","66ab97d56cb6e3bfd7c79fbc"]}
+  ] },
+  "chyornyj-vyhod": { "list": [
+   {"goals":["6a4e6a3ee26b316718da2390"]},
+   {"goals":["608a94101a66564e74191fc3","608a94ae1a66564e74191fc6"]}
+  ] },
+  "dver": { "list": [
+   {"goals":["dver.m10424"]},
+   {"goals":["64ee9df4496db64f9b7a4433","64ee9df4496db64f9b7a4435","64eea6059878a0569d6ec98b"]}
+  ] },
+  "na-svet-doveryay-no-proveryay": { "list": [
+   {"goals":["na-svet-doveryay-no-proveryay.1"]},
+   {"goals":["na-svet-doveryay-no-proveryay.2","na-svet-doveryay-no-proveryay.3"]}
+  ] },
+  "na-svet-podrezat-krylya": { "list": [
+   {"goals":["na-svet-podrezat-krylya.1","na-svet-podrezat-krylya.2"]},
+   {"goals":["na-svet-podrezat-krylya.3","na-svet-podrezat-krylya.4"]},
+   {"goals":["na-svet-podrezat-krylya.5","na-svet-podrezat-krylya.6"]}
+  ] },
+  "vtoroe-dno": { "list": [
+   {"goals":["67dbdd819d8208bb2082480e"]},
+   {"goals":["67a0bf7103442ae640dba835","67dbdd4d6a2e4b8e002b647d"]}
+  ] },
+  "tuk-tuk-kto-tam": { "list": [
+   {"goals":["tuk-tuk-kto-tam.1"]},
+   {"goals":["tuk-tuk-kto-tam.2"]}
+  ] },
+  "novoe-znakomstvo": { "list": [
+   {"goals":["novoe-znakomstvo.1"]},
+   {"goals":["novoe-znakomstvo.2","novoe-znakomstvo.3"]},
+   {"goals":["novoe-znakomstvo.4"]}
+  ] },
+  "na-svet-novoe-znakomstvo": { "list": [
+   {"goals":["na-svet-novoe-znakomstvo.1"]},
+   {"goals":["na-svet-novoe-znakomstvo.2","na-svet-novoe-znakomstvo.3"]},
+   {"goals":["na-svet-novoe-znakomstvo.4"]}
+  ] },
+  "stilyagi": { "list": [
+   {"goals":["65734c186dc1e402c80dc1a2"]},
+   {"goals":["657356c410becd24bc776f55","657356d0a95a1e7e1a8d8d99"]}
+  ] },
+  "znay-svoe-mesto": { "list": [
+   {"goals":["66aa61663aa37705c5024278","66aa61663aa37705c502427c"]},
+   {"goals":["66aa61663aa37705c502427e"]}
+  ] },
+  "sizif": { "list": [
+   {"goals":["6a7b0e38c6bb6d4b1474bf8a","6a7b0e8a60e1bf7f0ccd78cf"]},
+   {"goals":["6a7b0e6d485bcb39de7288de","6a7b0ea2a83358328235f137"]},
+   {"goals":["6a7b0f2bd9debb2dc2a4841f"]}
+  ] },
+  "put-ohotnika-administrator": { "list": [
+   {"goals":["63aaccae87413d64ae079631"]},
+   {"goals":["639285879444fb141f4e6f25"]}
+  ] },
+  "sdelka-sovestiu-1": { "list": [
+   {"goals":["67e6b531ca71d03c35350b31"]},
+   {"goals":["664ef2e5c11296c444642040","664ef37c4c1e8a2e6c4b1e9a","664ef3c238dad5c6686a6d1e"]}
+  ] },
+  "nepilnaya-podrabotka": { "list": [
+   {"goals":["6745fe81eae30b9fb3bb6166"]},
+   {"goals":["6745fe8d48cd7aeda7152b24"]}
+  ] },
+  "zakaz-so-storoni": { "list": [
+   {"goals":["673f61d9c2bc3dc676297fde"]},
+   {"goals":["673f61ea87e01cfaf780a482"]}
+  ] },
+  "kontr-kompromat": { "list": [
+   {"goals":["63b33cd9862e1142130b610c"]},
+   {"goals":["6399b45d98e4ed53fa4632db"]},
+   {"goals":["6399c929d65735732c6ba766","6399ca5fe101160ce05706ac","6399cc30b5992f573c65782b"]}
+  ] },
+  "otvetnaya-usluga": { "list": [
+   {"goals":["639914b61c712b1e1d4dafcb"]},
+   {"goals":["639915f339cb4711771bedc6","63991601deadb12b2d7c6027"]}
+  ] },
+  "rasplata": { "list": [
+   {"goals":["6397ae22e301557ae24cbfe7"]},
+   {"goals":["63a9ad4cc31b00242d28a99d","6397af5cf376f0344e457120"]}
+  ] },
+  "provokaciya": { "list": [
+   {"goals":["639a76e3e4aa7349085cb6e3"]},
+   {"goals":["639a77b97cb1a8023d49f683","639a78046402c537c15d012f","639a78c27cb1a8023d49f684","provokaciya.5"]}
+  ] },
+  "sled-iz-khlebnykh-kroshek": { "list": [
+   {"goals":["639adf3edbf1d842d260cda6"]},
+   {"goals":["63a7cf9f04d3dc28a52a20fa","63a7cfe104d3dc28a52a20fc","639ae49a5e3c9b787264d675","639ae5445b201a534f436ef3"]}
+  ] },
+  "gorodskie-razborki": { "list": [
+   {"goals":["63bd64552803ffbfad0e3e48"]},
+   {"goals":["639ae7423174277743234bb7","6a8739e3690e17bca39a4664"]},
+   {"goals":["639aea2228d8a21b593a3491","gorodskie-razborki.4"]}
+  ] },
+  "spasti-ryadovogo-romana": { "list": [
+   {"goals":["69c2740bdbeade0b8e55eeea","69c27425f79e528d73ed4b2e"]},
+   {"goals":["69c2745137b8de0e367891c6"]}
+  ] },
+  "cena-nezavisimosti": { "list": [
+   {"ru":"Таможня","en":"Customs","goals":["6745c8ccb4adeab3910332cc","6745c8ee54d6972417ad7bad"]},
+   {"ru":"Резерв","en":"Reserve","goals":["6745c8de22c7ee46e3319c34","6745c90842db81af412eae97"]},
+   {"ru":"Лес","en":"Woods","goals":["6745c9482ac6bee79dca869a","6745c9623d362cd373b1de93"]},
+   {"ru":"Маяк","en":"Lighthouse","goals":["6745c986a3e10e0bf6472d8e","6745c992bf76b3aeaf6370e0","6745c9b89c84a273d4a2dc28","6745c9a86086867a2c723e9d"]}
+  ] },
+  "obespechit-prosmotry": { "list": [
+   {"goals":["675c1c87caddcfa893af10e9","676047054c9696a7d071bc08","6760470877d1b7790af5de11","6760470b7d65f702a6295820"]},
+   {"goals":["675c1c980fd114390c638b89"]}
+  ] },
+  "tur": { "list": [
+   {"ru":"Терапевт","en":"Therapist","goals":["tur.11","tur.9","tur.10"]},
+   {"ru":"Барахольщик","en":"Ragman","goals":["tur.7","tur.8"]},
+   {"ru":"Лыжник","en":"Skier","goals":["tur.3","tur.5","tur.4","tur.6"]},
+   {"ru":"Механик","en":"Mechanic","goals":["tur.1","tur.2"]},
+   {"ru":"Берег и Порт","en":"Shoreline and the Port","goals":["tur.14","tour-eda45241"]},
+   {"ru":"Как выбраться из Таркова","en":"How to get out of Tarkov","goals":["tur.12","tur.13","tur.15","tur.16","tur.17"]},
+   {"ru":"Лаборатория","en":"The Lab","goals":["tur.18","tur.19","tur.20","tur.21"]}
+  ] },
+  "oni-uje-zdes": { "list": [
+   {"ru":"Записка в меченом круге","en":"Note in a marked circle","goals":["here-8e7b3bbd","here-7b85b96c","here-4daeca58","here-8a959b8b","here-b24bf61d","here-6eae6662"]},
+   {"ru":"Маяк: дом сектантов","en":"Lighthouse: cultist house","goals":["here-77ecea9b"]},
+   {"ru":"Улицы Таркова: квартира жертвы","en":"Streets of Tarkov: the victim's apartment","goals":["here-92dd6ed5"]},
+   {"ru":"Жрец и записки в меченых комнатах","en":"The Priest and notes in marked rooms","goals":["here-8e7b3bbd","here-4daeca58","here-8a959b8b","here-b24bf61d","here-6eae6662"]},
+   {"ru":"Три Глаза Мира: Маяк","en":"Three Eyes of the World: Lighthouse","goals":["here-5c560186","here-2fd6b361"]},
+   {"ru":"Берег","en":"Shoreline","goals":["here-315ad0a2"]},
+   {"ru":"Лес","en":"Woods","goals":["here-55205fd4"]},
+   {"ru":"Пропуск","en":"The pass","goals":["here-2fd6b361"]},
+   {"ru":"Развязка, первый поход","en":"Interchange, first trip","goals":["oni-uje-zdes.n1","here-b0a06609","here-6e1ad4b4","here-d59af919"]},
+   {"ru":"Развязка, второй поход","en":"Interchange, second trip","goals":["oni-uje-zdes.n1","here-b0a06609","here-6e1ad4b4","here-44f6e6fc"]}
+  ] },
+  "batya": { "unsure": ["batya-8e7b3bbd"], "list": [
+   {"ru":"Начало","en":"The start","goals":["batya-597b477a","batya.6","batya.1"]},
+   {"ru":"Лес: лагерь «Рябина»","en":"Woods: Ryabina camp","goals":["batya.2","batya.n1"]},
+   {"ru":"Развязка: форпост «Гнездо»","en":"Interchange: Nest outpost","goals":["batya.3","batya-d52bf158","batya.n2","batya.n3","batya.n4"]},
+   {"ru":"Развязка: форпост «Карусель»","en":"Interchange: Carousel outpost","goals":["batya.4","batya-c09d83d5","batya.m14525","batya.n5","batya.n6","batya.n7","batya.n8"]},
+   {"ru":"Лес: место засады","en":"Woods: the ambush site","goals":["batya.5","batya-468c5fb0","batya.7","batya.8","batya.9"]},
+   {"ru":"Рация","en":"The radio","goals":["batya.10","batya.11","batya.12"]},
+   {"ru":"Смотритель","en":"Lightkeeper","goals":["batya.19","batya.20","batya.18","batya.13","batya.14","batya.15","batya.16","batya.17"]},
+   {"ru":"Проверка Воеводы","en":"Voevoda's test","goals":["batya.21","batya.26","batya.27","batya.22","batya.23","batya.24","batya.25"]},
+   {"ru":"Правда о Прапоре","en":"The truth about Prapor","goals":["batya.28","batya-257f44ef","batya.29","batya-7b85b96c","batya-c2d4b1d9","batya.30"]},
+   {"ru":"Конец сюжета","en":"The end","goals":["batya.31"]}
+  ] },
+  "sluchainiy-svidetel": { "list": [
+   {"ru":"Машина Козлова","en":"Kozlov's car","goals":["witness-1547dca2","sluchainiy-svidetel.1"]},
+   {"ru":"Комната 110","en":"Room 110","goals":["witness-5d0d0f2a","sluchainiy-svidetel.2","sluchainiy-svidetel.3","sluchainiy-svidetel.4"]},
+   {"ru":"Квартира сообщника","en":"The accomplice's apartment","goals":["witness-337b7b50","sluchainiy-svidetel.5","sluchainiy-svidetel.6","sluchainiy-svidetel.7","sluchainiy-svidetel.8","sluchainiy-svidetel.9"]},
+   {"ru":"Квартира Анастасии","en":"Anastasia's apartment","goals":["witness-fdcbc718","sluchainiy-svidetel.10","sluchainiy-svidetel.11","sluchainiy-svidetel.12"]},
+   {"ru":"Судьба Паши","en":"Pasha's fate","goals":["witness-40eae904","sluchainiy-svidetel.13","sluchainiy-svidetel.14","sluchainiy-svidetel.15"]},
+   {"ru":"Времянка Решалы","en":"Reshala's cabin","goals":["witness-4266e1da","sluchainiy-svidetel.16","sluchainiy-svidetel.17"]},
+   {"ru":"Берег","en":"Shoreline","goals":["witness-8ef10439","sluchainiy-svidetel.18","sluchainiy-svidetel.19"]}
+  ] },
+  "siniy-ogon": { "list": [
+   {"ru":"Листовка","en":"The leaflet","goals":["fire-a0cab0b4","fire-da0e8889"]},
+   {"ru":"Устройство","en":"The device","goals":["fire-fa0a0d41","fire-f2274fdd"]},
+   {"ru":"Закладка в Лаборатории","en":"Planting in The Lab","goals":["siniy-ogon.m14456"]},
+   {"ru":"Документ в Лаборатории","en":"The Lab document","goals":["fire-ec9b2715"]},
+   {"ru":"Почта Руси","en":"Russian Post","goals":["fire-a3bcab29","fire-c2bd5d31"]}
+  ] },
+  "neizvestnye": { "list": [
+   {"ru":"Записка TerraGroup","en":"The TerraGroup note","goals":["unheard-86f78a53","unheard-31b7589c"]},
+   {"ru":"Лаборатория: два документа","en":"The Lab: two documents","goals":["unheard-554d0255","unheard-0cdfcca2"]},
+   {"ru":"Завод: маршрутный лист","en":"Factory: the route sheet","goals":["unheard-dcc3156d"]},
+   {"ru":"Улицы Таркова: жёсткий диск","en":"Streets of Tarkov: the hard drive","goals":["unheard-24cbaf86"]},
+   {"ru":"Завод: склад TerraGroup","en":"Factory: TerraGroup storage","goals":["unheard-5c45f476"]},
+   {"ru":"Лаборатория: две кассеты","en":"The Lab: two tapes","goals":["unheard-267963cf","unheard-1a5dac61"]},
+   {"ru":"Берег: комната 305","en":"Shoreline: room 305","goals":["unheard-4ab6c715"]},
+   {"ru":"Корпоративная квартира","en":"The corporate apartment","goals":["unheard-26428f5c","unheard-74574e22"]}
+  ] },
+  "labirint": { "list": [
+   {"ru":"Вход","en":"The entrance","goals":["labirint.n1","labirint.1","labirint.3"]},
+   {"ru":"Ключ-карта","en":"The keycard","goals":["labirint.2","labirint.4"]},
+   {"ru":"В Лабиринте","en":"Inside the Labyrinth","goals":["labyrinth-30dd9f4d","labyrinth-8e452bd4","labyrinth-baf361fd","labyrinth-edfda791","labyrinth-da6e2ee6","labirint.n2","labirint.5","labirint.6","labirint.7","labirint.8","labirint.9","labirint.10","labirint.11"]},
+   {"ru":"Берег","en":"Shoreline","goals":["labyrinth-71cdc2e4","labirint.12"]}
+  ] },
+  "borey": { "ways": [
+   {"id":"btr","ru":"Через Водителя БТР","en":"With the BTR Driver"},
+   {"id":"skier","ru":"Через Лыжника","en":"With Skier"}
+  ], "list": [
+   {"ru":"Начало: Paradigm Shipping","en":"The start: Paradigm Shipping","goals":["borey.m15103"]},
+   {"ru":"Лес: вышка","en":"Woods: the tower","goals":["boreas-c897a6d8"]},
+   {"ru":"Маяк: депо","en":"Lighthouse: the depot","goals":["boreas-2f05a08b"]},
+   {"ru":"Прапор: масло","en":"Prapor: the oil","goals":["boreas-6d04b2b3","boreas-c5566d8f"]},
+   {"ru":"Водитель БТР","en":"BTR Driver","only":["btr"],"goals":["boreas-fbd5566e"]},
+   {"ru":"Папка Лыжника и лагерь контрабандистов","en":"Skier's folder and the smugglers' camp","only":["skier"],"goals":["boreas-44c88674","boreas-fbd5566e"]},
+   {"ru":"Как попасть на Ледокол","en":"Getting to the Icebreaker","goals":["borey.n1"]},
+   {"ru":"Первый рейд: ключ-карта","en":"First raid: the keycard","goals":["boreas-f055ea45","boreas-785b51ef","boreas-e90588cf","boreas-6d06a68d","borey.m15163","borey.m15165"]},
+   {"ru":"Дверь с цепью","en":"The chained door","goals":["borey.m15166","borey.m15167","boreas-0d85b553","borey.m15165"]},
+   {"ru":"Взрывчатка и The Wedge","en":"The charge and The Wedge","goals":["boreas-0d85b553","boreas-e286308e","borey.m15165"]},
+   {"ru":"4 и 5 ярус","en":"Tiers 4 and 5","goals":["borey.n2","boreas-71224eff","boreas-785b51ef","borey.n5","borey.m15165"]},
+   {"ru":"Рубка капитана","en":"The captain's bridge","goals":["boreas-71224eff","borey.n6","boreas-22126e40","boreas-1c4a7b96","boreas-785b51ef","borey.m15165"]},
+   {"ru":"Квесты Водителя БТР","en":"BTR Driver's quests","goals":[]},
+   {"ru":"Серверная","en":"The server room","goals":["boreas-0d85b553","boreas-71224eff","boreas-0cc89be2","borey.n3","borey.m15165"]},
+   {"ru":"Спасти учёного","en":"Save the scientist","goals":["boreas-785b51ef","borey.n4","borey.m15165"]}
+  ] },
+  "nebesa-v-ogne": { "list": [
+   {"ru":"Самолёт","en":"The plane","goals":["nebesa-v-ogne.1"]},
+   {"ru":"Терапевт: флешка","en":"Therapist: the flash drive","goals":["skies-e5f25318"]},
+   {"ru":"Чёрный ящик","en":"The black box","goals":["skies-10f0bc29","skies-7b85b96c"]},
+   {"ru":"Дом председателя","en":"The chairman's house","goals":["skies-80f0a280"]},
+   {"ru":"Кейс","en":"The case","goals":["skies-000caae7"]}
+  ] },
+  "bilet": { "ways": [
+   {"id":"kerman","ru":"«Спаситель»: с Керманом до конца","en":"Savior: with Kerman to the end"},
+   {"id":"bistro","ru":"«Выживший»: быстрая концовка Прапора","en":"Survivor: Prapor's quick ending"},
+   {"id":"lighthouse","ru":"«Должник»: со Смотрителем","en":"Debtor: with Lightkeeper"},
+   {"id":"prapor","ru":"«Падший»: с Прапором","en":"Fallen: with Prapor"}
+  ], "unsure": ["bilet.m14510"], "list": [
+   {"ru":"Знакомство с Керманом","en":"Meeting Kerman","only":["kerman","bistro","lighthouse"],"goals":["ticket-ce9a61dc"]},
+   {"ru":"Смотритель Маяка","en":"Lightkeeper","only":["kerman","bistro","lighthouse"],"goals":["ticket-7b3f840e"]},
+   {"ru":"Как вскрыть кейс","en":"Opening the case","goals":["ticket-5d303091"]},
+   {"ru":"Мастер-пропуск и чистая RFID-карта","en":"Master pass and blank RFID card","only":["kerman","lighthouse","prapor"],"goals":["bilet.n1","bilet.n2"]},
+   {"ru":"Устройство шифрования","en":"Encryption device","only":["kerman","lighthouse","prapor"],"goals":["ticket-68d2ce5e"]},
+   {"ru":"Карта у интеркома на Берегу","en":"The card at the Shoreline intercom","goals":["ticket-eda45241"]},
+   {"ru":"Четыре папки","en":"Four folders","only":["bistro"],"goals":["ticket-58430211"]},
+   {"ru":"Отказ и задания Прапора","en":"Refusal and Prapor's tasks","only":["prapor"],"goals":["ticket-1eddd492"]},
+   {"ru":"Компромат, Скупщик и Водитель БТР","en":"Evidence, Fence and BTR Driver","only":["kerman"],"goals":[]},
+   {"ru":"Разведданные","en":"Intelligence","only":["lighthouse"],"goals":["ticket-de85caf3","ticket-825ae89d","ticket-bbb3b56b","ticket-92fbefae","ticket-ac6842cd"]},
+   {"ru":"Флешка и амулеты","en":"Flash drive and amulets","only":["lighthouse"],"goals":["bilet.n3","ticket-02bd063e"]},
+   {"ru":"Терминал: от входа до порта","en":"Terminal: from the entrance to the port","goals":["ticket-eda45241","ticket-342912aa","ticket-2f2c7e3c","ticket-c96709c7"]},
+   {"ru":"Терминал: взорвать ворота","en":"Terminal: blow the gate","goals":["ticket-342912aa","bilet.m14633","ticket-d46f8f7b"]},
+   {"ru":"Терминал: к катеру","en":"Terminal: to the boat","goals":["ticket-342912aa","bilet.m14645","ticket-79fa7e1c","ticket-ac1581cf","ticket-5e35d511"]}
+  ] }
+ },
+ "mirror": {"bilet-kerman":["bilet","kerman"],"bilet-prapor":["bilet","prapor"],"bilet-smotritel-mayaka-ostatsya-v-tarkove":["bilet","lighthouse"],"bilet-prapor-bistro":["bilet","bistro"]}
+}

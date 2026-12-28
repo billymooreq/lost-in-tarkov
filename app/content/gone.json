@@ -1,0 +1,2998 @@
+[
+ {
+  "id": "596a204686f774576d4c95de",
+  "slug": "sanitary-standards-part-2",
+  "ru": "Санэпиднадзор. Часть 2",
+  "en": "Sanitary Standards - Part 2",
+  "trader": "therapist",
+  "gate": 8,
+  "level": 8,
+  "prev": [
+   [
+    "59689ee586f7740d1570bbd5",
+    [
+     "complete"
+    ]
+   ]
+  ],
+  "goals": [
+   {
+    "id": "5ec1398886f7561e047757a5",
+    "type": "findItem",
+    "ru": "Найти в рейде Газоанализаторы",
+    "en": "Find Gas analyzers in raid",
+    "n": 2,
+    "fir": true,
+    "any": true
+   },
+   {
+    "id": "596a20ac86f7741ddf17dbf4",
+    "type": "giveItem",
+    "ru": "Передать предметы",
+    "en": "Hand over the items",
+    "item": {
+     "ru": "Газоанализатор",
+     "en": "Gas analyzer"
+    },
+    "n": 2,
+    "fir": true
+   }
+  ],
+  "reward": {
+   "ru": [
+    "Опыт: 4 500",
+    "Репутация, Терапевт: +0,03",
+    "Рубли: 30 000",
+    "Регенеративный препарат Пропитал: 1"
+   ],
+   "en": [
+    "XP: 4,500",
+    "Reputation, Therapist: +0.03",
+    "Roubles: 30,000",
+    "Propital regenerative stimulant injector: 1"
+   ]
+  },
+  "wiki": {
+   "ru": "https://escapefromtarkov.fandom.com/ru/wiki/%D0%A1%D0%B0%D0%BD%D1%8D%D0%BF%D0%B8%D0%B4%D0%BD%D0%B0%D0%B4%D0%B7%D0%BE%D1%80._%D0%A7%D0%B0%D1%81%D1%82%D1%8C_2",
+   "en": "https://escapefromtarkov.fandom.com/wiki/Sanitary_Standards_-_Part_2"
+  }
+ },
+ {
+  "id": "5a27d2af86f7744e1115b323",
+  "slug": "friend-from-the-west-part-2",
+  "ru": "Друг с Запада. Часть 2",
+  "en": "Friend From the West - Part 2",
+  "trader": "skier",
+  "gate": 9,
+  "level": 9,
+  "prev": [
+   [
+    "5a27c99a86f7747d2c6bdd8e",
+    [
+     "complete"
+    ]
+   ]
+  ],
+  "goals": [
+   {
+    "id": "5a27d34586f7744e1115b327",
+    "type": "giveItem",
+    "ru": "Передать доллары",
+    "en": "Hand over USD",
+    "n": 5000
+   }
+  ],
+  "reward": {
+   "ru": [
+    "Опыт: 10 000",
+    "Репутация, Лыжник: +0,05",
+    "Открывается покупка у торговца Лыжник (уровень 3): Пистолет-пулемет TDI KRISS Vector Gen.2 .45 ACP"
+   ],
+   "en": [
+    "XP: 10,000",
+    "Reputation, Skier: +0.05",
+    "Unlocks purchase from Skier (level 3): TDI KRISS Vector Gen.2 .45 ACP submachine gun"
+   ]
+  },
+  "wiki": {
+   "ru": "https://escapefromtarkov.fandom.com/ru/wiki/%D0%94%D1%80%D1%83%D0%B3_%D1%81_%D0%97%D0%B0%D0%BF%D0%B0%D0%B4%D0%B0._%D0%A7%D0%B0%D1%81%D1%82%D1%8C_2",
+   "en": "https://escapefromtarkov.fandom.com/wiki/Friend_From_the_West_-_Part_2"
+  }
+ },
+ {
+  "id": "59c93e8e86f7742a406989c4",
+  "slug": "loyalty-buyout",
+  "ru": "Выкуп доверия",
+  "en": "Loyalty Buyout",
+  "trader": "skier",
+  "gate": 9,
+  "level": 9,
+  "prev": [
+   [
+    "597a0f5686f774273b74f676",
+    [
+     "failed"
+    ]
+   ]
+  ],
+  "goals": [
+   {
+    "id": "596a10d886f7741ddf11dbf0",
+    "type": "giveItem",
+    "ru": "Передать рубли",
+    "en": "Hand over RUB",
+    "n": 1000000
+   }
+  ],
+  "reward": {
+   "ru": [
+    "Репутация, Лыжник: +0,25"
+   ],
+   "en": [
+    "Reputation, Skier: +0.25"
+   ]
+  },
+  "wiki": {
+   "ru": "https://escapefromtarkov.fandom.com/ru/wiki/%D0%92%D1%8B%D0%BA%D1%83%D0%BF_%D0%B4%D0%BE%D0%B2%D0%B5%D1%80%D0%B8%D1%8F",
+   "en": "https://escapefromtarkov.fandom.com/wiki/Loyalty_Buyout"
+  }
+ },
+ {
+  "id": "697895b6c639962b2e0cf268",
+  "slug": "hold-the-lead-pvp-zone",
+  "ru": "Удержаться в лидерах",
+  "en": "Hold the Lead",
+  "trader": "ref",
+  "gate": 10,
+  "level": 10,
+  "arena": true,
+  "prev": [
+   [
+    "69789418b2187365e70bb947",
+    [
+     "complete"
+    ]
+   ]
+  ],
+  "goals": [
+   {
+    "id": "697895e700201d158bb28f22",
+    "type": "shoot",
+    "ru": "Устранить противников на Арене",
+    "en": "Eliminate enemies in Arena",
+    "n": 75
+   }
+  ],
+  "reward": {
+   "ru": [
+    "Опыт: 9 100",
+    "Монета GP: 75"
+   ],
+   "en": [
+    "XP: 9,100",
+    "GP coin: 75"
+   ]
+  },
+  "wiki": {
+   "en": "https://escapefromtarkov.fandom.com/wiki/Hold_the_Lead"
+  }
+ },
+ {
+  "id": "697877e0c639962b2e0cf24f",
+  "slug": "arena-business-pvp-zone",
+  "ru": "Дела на Арене",
+  "en": "Arena Business",
+  "trader": "ref",
+  "gate": 10,
+  "level": 10,
+  "arena": true,
+  "prev": [
+   [
+    "66058cb7c7f3584787181476",
+    [
+     "complete"
+    ]
+   ]
+  ],
+  "goals": [
+   {
+    "id": "69789727f9ef98d604a0a4eb",
+    "type": "taskStatus",
+    "ru": "Завершить задание \"Профпригодность. Часть 2\"",
+    "en": "Complete the task Professional Fitness - Part 2"
+   },
+   {
+    "id": "69789737271caeeb3db66e8d",
+    "type": "taskStatus",
+    "ru": "Завершить задание \"Вперёд, к вершинам! Часть 6\"",
+    "en": "Complete the task To Great Heights! - Part 6"
+   },
+   {
+    "id": "6978973c2834db5eb178fdc8",
+    "type": "taskStatus",
+    "ru": "Завершить задание \"Удержаться в лидерах\"",
+    "en": "Complete the task Hold the Lead"
+   }
+  ],
+  "reward": {
+   "ru": [
+    "Опыт: 19 500",
+    "Монета GP: 250",
+    "Медаль Lega: 1",
+    "Закрытый кейс с оружием (Редкий): 1",
+    "Закрытый кейс снабжения (Редкий): 1",
+    "Закрытый кейс с ценностями (Редкий): 2"
+   ],
+   "en": [
+    "XP: 19,500",
+    "GP coin: 250",
+    "Lega Medal: 1",
+    "Locked weapon crate (Rare): 1",
+    "Locked supply crate (Rare): 1",
+    "Locked valuables crate (Rare): 2"
+   ]
+  },
+  "wiki": {
+   "en": "https://escapefromtarkov.fandom.com/wiki/Arena_Business"
+  }
+ },
+ {
+  "id": "69788c2bac719606e40b4e77",
+  "slug": "professional-fitness-part-1-pvp-zone",
+  "ru": "Профпригодность - Часть 1",
+  "en": "Professional Fitness - Part 1",
+  "trader": "ref",
+  "gate": 10,
+  "level": 10,
+  "arena": true,
+  "prev": [
+   [
+    "697877e0c639962b2e0cf24f",
+    [
+     "active"
+    ]
+   ]
+  ],
+  "goals": [
+   {
+    "id": "69788c6d403c43a13a7ba7c2",
+    "type": "visit",
+    "ru": "Сыграть матч в режимах CheckPoint или Last Hero",
+    "en": "Play a match in CheckPoint or Last Hero mode"
+   }
+  ],
+  "reward": {
+   "ru": [
+    "Опыт: 1 800",
+    "Репутация, Реф: +0,01",
+    "Монета GP: 10"
+   ],
+   "en": [
+    "XP: 1,800",
+    "Reputation, Ref: +0.01",
+    "GP coin: 10"
+   ]
+  },
+  "wiki": {
+   "ru": "https://escapefromtarkov.fandom.com/ru/wiki/%D0%9F%D1%80%D0%BE%D1%84%D0%BF%D1%80%D0%B8%D0%B3%D0%BE%D0%B4%D0%BD%D0%BE%D1%81%D1%82%D1%8C_-_%D0%A7%D0%B0%D1%81%D1%82%D1%8C_1",
+   "en": "https://escapefromtarkov.fandom.com/wiki/Professional_Fitness_-_Part_1"
+  }
+ },
+ {
+  "id": "69788db3878a4385d10c0718",
+  "slug": "professional-fitness-part-2-pvp-zone",
+  "ru": "Профпригодность - Часть 2",
+  "en": "Professional Fitness - Part 2",
+  "trader": "ref",
+  "gate": 10,
+  "level": 10,
+  "arena": true,
+  "prev": [
+   [
+    "69788c2bac719606e40b4e77",
+    [
+     "complete"
+    ]
+   ]
+  ],
+  "goals": [
+   {
+    "id": "69788fc3dc3074ce1c851e20",
+    "type": "shoot",
+    "ru": "Устранить противников на Арене",
+    "en": "Eliminate enemies in Arena",
+    "n": 20
+   }
+  ],
+  "reward": {
+   "ru": [
+    "Опыт: 2 400",
+    "Репутация, Реф: +0,01",
+    "Монета GP: 15",
+    "Медаль Lega: 1"
+   ],
+   "en": [
+    "XP: 2,400",
+    "Reputation, Ref: +0.01",
+    "GP coin: 15",
+    "Lega Medal: 1"
+   ]
+  },
+  "wiki": {
+   "en": "https://escapefromtarkov.fandom.com/wiki/Professional_Fitness_-_Part_2"
+  }
+ },
+ {
+  "id": "69789418b2187365e70bb947",
+  "slug": "to-great-heights-part-6-pvp-zone",
+  "ru": "Вперёд, к вершинам! – Часть 6",
+  "en": "To Great Heights! - Part 6",
+  "trader": "ref",
+  "gate": 10,
+  "level": 10,
+  "arena": true,
+  "prev": [
+   [
+    "66058cc9ae4719735349b9ea",
+    [
+     "complete"
+    ]
+   ]
+  ],
+  "goals": [
+   {
+    "id": "6978a28fe2bee676ada49c79",
+    "type": "visit",
+    "ru": "Выиграть в двух матчах подряд в режимах TeamFight, BlastGang или Checkpoint на Арене",
+    "en": "Win two matches in a row in TeamFight, BlastGang, or CheckPoint mode"
+   }
+  ],
+  "reward": {
+   "ru": [
+    "Опыт: 7 700",
+    "Репутация, Реф: +0,04",
+    "Монета GP: 55",
+    "Открывается покупка у торговца Реф (уровень 2): APOK Tactical Wasteland Gladius"
+   ],
+   "en": [
+    "XP: 7,700",
+    "Reputation, Ref: +0.04",
+    "GP coin: 55",
+    "Unlocks purchase from Ref (level 2): APOK Tactical Wasteland Gladius"
+   ]
+  },
+  "wiki": {
+   "en": "https://escapefromtarkov.fandom.com/wiki/To_Great_Heights!_-_Part_6"
+  }
+ },
+ {
+  "id": "5a27ba9586f7741b543d8e85",
+  "slug": "spa-tour-part-6",
+  "ru": "Путевка в Санаторий. Часть 6",
+  "en": "Spa Tour - Part 6",
+  "trader": "peacekeeper",
+  "gate": 12,
+  "level": 12,
+  "prev": [
+   [
+    "5a0449d586f77474e66227b7",
+    [
+     "complete"
+    ]
+   ]
+  ],
+  "goals": [
+   {
+    "id": "5a28127b86f7743808504ecc",
+    "type": "giveItem",
+    "ru": "Передать доллары",
+    "en": "Hand over USD",
+    "n": 8000
+   }
+  ],
+  "reward": {
+   "ru": [
+    "Опыт: 9 500",
+    "Репутация, Миротворец: +0,04"
+   ],
+   "en": [
+    "XP: 9,500",
+    "Reputation, Peacekeeper: +0.04"
+   ]
+  },
+  "wiki": {
+   "ru": "https://escapefromtarkov.fandom.com/ru/wiki/%D0%9F%D1%83%D1%82%D0%B5%D0%B2%D0%BA%D0%B0_%D0%B2_%D0%A1%D0%B0%D0%BD%D0%B0%D1%82%D0%BE%D1%80%D0%B8%D0%B9._%D0%A7%D0%B0%D1%81%D1%82%D1%8C_6",
+   "en": "https://escapefromtarkov.fandom.com/wiki/Spa_Tour_-_Part_6"
+  }
+ },
+ {
+  "id": "5ac3460c86f7742880308185",
+  "slug": "farming-part-2",
+  "ru": "Садоводство. Часть 2",
+  "en": "Farming - Part 2",
+  "trader": "mechanic",
+  "gate": 12,
+  "level": 12,
+  "prev": [
+   [
+    "5ac345dc86f774288030817f",
+    [
+     "complete"
+    ]
+   ]
+  ],
+  "goals": [
+   {
+    "id": "5ac502a786f7740bde1b000c",
+    "type": "findItem",
+    "ru": "Найти в рейде Силовые кабели",
+    "en": "Find Power cords in raid",
+    "item": {
+     "ru": "Силовой кабель",
+     "en": "Power cord"
+    },
+    "n": 2,
+    "fir": true,
+    "any": true
+   },
+   {
+    "id": "5ac5055a86f7745cae22b582",
+    "type": "giveItem",
+    "ru": "Передать предметы",
+    "en": "Hand over the items",
+    "item": {
+     "ru": "Силовой кабель",
+     "en": "Power cord"
+    },
+    "n": 2,
+    "fir": true
+   },
+   {
+    "id": "5ac505c386f7740be0424d19",
+    "type": "findItem",
+    "ru": "Найти в рейде Тройники",
+    "en": "Find T-Shaped Plugs in raid",
+    "n": 4,
+    "fir": true,
+    "any": true
+   },
+   {
+    "id": "5ac505e186f7740bdf2ceabe",
+    "type": "giveItem",
+    "ru": "Передать предметы",
+    "en": "Hand over the items",
+    "item": {
+     "ru": "Тройник",
+     "en": "T-Shaped plug"
+    },
+    "n": 4,
+    "fir": true
+   },
+   {
+    "id": "5ac5061386f77417e429ce7a",
+    "type": "findItem",
+    "ru": "Найти в рейде Печатные платы",
+    "en": "Find Printed circuit boards in raid",
+    "item": {
+     "ru": "Печатная плата",
+     "en": "Printed circuit board"
+    },
+    "n": 2,
+    "fir": true,
+    "any": true
+   },
+   {
+    "id": "5ac5062586f774587c327395",
+    "type": "giveItem",
+    "ru": "Передать предметы",
+    "en": "Hand over the items",
+    "item": {
+     "ru": "Печатная плата",
+     "en": "Printed circuit board"
+    },
+    "n": 2,
+    "fir": true
+   }
+  ],
+  "reward": {
+   "ru": [
+    "Опыт: 5 500",
+    "Репутация, Механик: +0,02",
+    "Рубли: 15 000",
+    "Автомат АШ-12 12.7x55: 1",
+    "Объектив NIXXOR: 1"
+   ],
+   "en": [
+    "XP: 5,500",
+    "Reputation, Mechanic: +0.02",
+    "Roubles: 15,000",
+    "ASh-12 12.7x55 assault rifle: 1",
+    "NIXXOR lens: 1"
+   ]
+  },
+  "wiki": {
+   "ru": "https://escapefromtarkov.fandom.com/ru/wiki/%D0%A1%D0%B0%D0%B4%D0%BE%D0%B2%D0%BE%D0%B4%D1%81%D1%82%D0%B2%D0%BE._%D0%A7%D0%B0%D1%81%D1%82%D1%8C_2",
+   "en": "https://escapefromtarkov.fandom.com/wiki/Farming_-_Part_2"
+  }
+ },
+ {
+  "id": "5ac3479086f7742880308199",
+  "slug": "insider",
+  "ru": "Свой человек",
+  "en": "Insider",
+  "trader": "mechanic",
+  "gate": 12,
+  "level": 12,
+  "prev": [
+   [
+    "5ac3467986f7741d6224abc2",
+    [
+     "complete"
+    ]
+   ],
+   [
+    "5ac2428686f77412450b42bf",
+    [
+     "complete"
+    ]
+   ]
+  ],
+  "goals": [
+   {
+    "id": "5dbadfd186f77449467d1482",
+    "type": "traderLevel",
+    "ru": "Достичь 3-го уровня лояльности с Прапором",
+    "en": "Reach Loyalty Level 3 with Prapor"
+   }
+  ],
+  "reward": {
+   "ru": [
+    "Опыт: 6 700",
+    "Репутация, Механик: +0,02",
+    "Евро: 800",
+    "Глушитель SilencerCo \"Osprey 9\" 9x19: 2"
+   ],
+   "en": [
+    "XP: 6,700",
+    "Reputation, Mechanic: +0.02",
+    "Euros: 800",
+    "SilencerCo Osprey 9 9x19 sound suppressor: 2"
+   ]
+  },
+  "wiki": {
+   "ru": "https://escapefromtarkov.fandom.com/ru/wiki/%D0%A1%D0%B2%D0%BE%D0%B9_%D1%87%D0%B5%D0%BB%D0%BE%D0%B2%D0%B5%D0%BA",
+   "en": "https://escapefromtarkov.fandom.com/wiki/Insider"
+  }
+ },
+ {
+  "id": "5a03173786f77451cb427172",
+  "slug": "spa-tour-part-2",
+  "ru": "Путевка в Санаторий. Часть 2",
+  "en": "Spa Tour - Part 2",
+  "trader": "peacekeeper",
+  "gate": 12,
+  "level": 12,
+  "prev": [
+   [
+    "5a03153686f77442d90e2171",
+    [
+     "complete"
+    ]
+   ]
+  ],
+  "maps": [
+   "shoreline"
+  ],
+  "goals": [
+   {
+    "id": "5a0317da86f77451cb427295",
+    "type": "mark",
+    "ru": "Пометить вертолёт во дворе Санатория Маркером MS2000 на локации Берег",
+    "en": "Locate and mark the helicopter at the Health Resort with an MS2000 Marker on Shoreline",
+    "item": {
+     "ru": "Маркер MS2000",
+     "en": "MS2000 Marker"
+    },
+    "maps": [
+     "shoreline"
+    ],
+    "places": [
+     {
+      "m": "shoreline",
+      "p": [
+       -250.5,
+       -5.1,
+       -48.3
+      ],
+      "top": -1.6,
+      "bottom": -8.6,
+      "o": [
+       [
+        -258,
+        -55.8
+       ],
+       [
+        -258,
+        -40.8
+       ],
+       [
+        -243,
+        -40.8
+       ],
+       [
+        -243,
+        -55.8
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "id": "5a0325f286f7744384509230",
+    "type": "mark",
+    "ru": "Пометить безопасную дорогу рядом с вертолетом Маркером MS2000 на локации Берег",
+    "en": "Mark the safe passage to the helicopter with an MS2000 Marker on Shoreline",
+    "item": {
+     "ru": "Маркер MS2000",
+     "en": "MS2000 Marker"
+    },
+    "maps": [
+     "shoreline"
+    ],
+    "places": [
+     {
+      "m": "shoreline",
+      "p": [
+       -280.5,
+       -4.8,
+       -41.3
+      ],
+      "top": -3.3,
+      "bottom": -6.3,
+      "o": [
+       [
+        -289.5,
+        -50.3
+       ],
+       [
+        -289.5,
+        -32.3
+       ],
+       [
+        -271.5,
+        -32.3
+       ],
+       [
+        -271.5,
+        -50.3
+       ]
+      ]
+     }
+    ]
+   }
+  ],
+  "bring": [
+   {
+    "ru": "Маркер MS2000",
+    "en": "MS2000 Marker",
+    "n": 2
+   }
+  ],
+  "reward": {
+   "ru": [
+    "Опыт: 6 300",
+    "Репутация, Миротворец: +0,02",
+    "Доллары: 900",
+    "Монета Биткоина: 1",
+    "Открывается покупка у торговца Миротворец (уровень 3): Ручная граната M67"
+   ],
+   "en": [
+    "XP: 6,300",
+    "Reputation, Peacekeeper: +0.02",
+    "Dollars: 900",
+    "Physical Bitcoin: 1",
+    "Unlocks purchase from Peacekeeper (level 3): M67 hand grenade"
+   ]
+  },
+  "wiki": {
+   "ru": "https://escapefromtarkov.fandom.com/ru/wiki/%D0%9F%D1%83%D1%82%D0%B5%D0%B2%D0%BA%D0%B0_%D0%B2_%D0%A1%D0%B0%D0%BD%D0%B0%D1%82%D0%BE%D1%80%D0%B8%D0%B9._%D0%A7%D0%B0%D1%81%D1%82%D1%8C_2",
+   "en": "https://escapefromtarkov.fandom.com/wiki/Spa_Tour_-_Part_2"
+  }
+ },
+ {
+  "id": "5ae448a386f7744d3730fff0",
+  "slug": "only-business",
+  "ru": "Только бизнес",
+  "en": "Only Business",
+  "trader": "ragman",
+  "gate": 15,
+  "level": 15,
+  "prev": [],
+  "goals": [
+   {
+    "id": "5ae44c6886f7744f1a7eb2b8",
+    "type": "traderLevel",
+    "ru": "Достичь 2-го уровня лояльности с Барахольщиком",
+    "en": "Reach Loyalty Level 2 with Ragman"
+   }
+  ],
+  "reward": {
+   "ru": [
+    "Опыт: 6 700",
+    "Репутация, Барахольщик: +0,02",
+    "Рубли: 10 000",
+    "Разгрузочная нагрудная система BlackHawk! \"Commando\" (Desert Tan): 1"
+   ],
+   "en": [
+    "XP: 6,700",
+    "Reputation, Ragman: +0.02",
+    "Roubles: 10,000",
+    "BlackHawk! Commando chest harness (Desert Tan): 1"
+   ]
+  },
+  "wiki": {
+   "ru": "https://escapefromtarkov.fandom.com/ru/wiki/%D0%A2%D0%BE%D0%BB%D1%8C%D0%BA%D0%BE_%D0%B1%D0%B8%D0%B7%D0%BD%D0%B5%D1%81",
+   "en": "https://escapefromtarkov.fandom.com/wiki/Only_Business"
+  }
+ },
+ {
+  "id": "63ab180c87413d64ae0ac20a",
+  "slug": "dangerous-road",
+  "ru": "Опасная дорога",
+  "en": "Dangerous Road",
+  "trader": "therapist",
+  "gate": 15,
+  "level": 15,
+  "prev": [
+   [
+    "596a0e1686f7741ddf17dbee",
+    [
+     "complete",
+     "failed"
+    ]
+   ]
+  ],
+  "maps": [
+   "streets-of-tarkov"
+  ],
+  "goals": [
+   {
+    "id": "63ab184ff627f540861d1185",
+    "type": "extract",
+    "ru": "Выжить и покинуть локацию Улицы Таркова через А-выход Такси на Приморском",
+    "en": "Survive and extract from Streets of Tarkov through Primorsky Ave Taxi V-Ex",
+    "maps": [
+     "streets-of-tarkov"
+    ],
+    "places": [
+     {
+      "m": "streets-of-tarkov",
+      "p": [
+       -2.2,
+       3.2,
+       461.2
+      ],
+      "top": 4.77,
+      "bottom": 1.63,
+      "o": [
+       [
+        0.51,
+        457.37
+       ],
+       [
+        0.51,
+        465.09
+       ],
+       [
+        -4.89,
+        465.09
+       ],
+       [
+        -4.89,
+        457.37
+       ]
+      ]
+     }
+    ]
+   }
+  ],
+  "reward": {
+   "ru": [
+    "Опыт: 7 800",
+    "Репутация, Терапевт: +0,01",
+    "Рубли: 45 000",
+    "Алюминиевая шина для переломов: 2",
+    "Гемостатик CALOK-B: 2"
+   ],
+   "en": [
+    "XP: 7,800",
+    "Reputation, Therapist: +0.01",
+    "Roubles: 45,000",
+    "Aluminum splint: 2",
+    "CALOK-B hemostatic applicator: 2"
+   ]
+  },
+  "wiki": {
+   "ru": "https://escapefromtarkov.fandom.com/ru/wiki/%D0%9E%D0%BF%D0%B0%D1%81%D0%BD%D0%B0%D1%8F_%D0%B4%D0%BE%D1%80%D0%BE%D0%B3%D0%B0",
+   "en": "https://escapefromtarkov.fandom.com/wiki/Dangerous_Road"
+  }
+ },
+ {
+  "id": "5ac346cf86f7741d63233a02",
+  "slug": "signal-part-3",
+  "ru": "Сигнал. Часть 3",
+  "en": "Signal - Part 3",
+  "trader": "mechanic",
+  "gate": 15,
+  "level": 15,
+  "prev": [
+   [
+    "5ac346a886f7744e1b083d67",
+    [
+     "complete"
+    ]
+   ]
+  ],
+  "maps": [
+   "shoreline"
+  ],
+  "goals": [
+   {
+    "id": "5ac7a7bf86f774132252a524",
+    "type": "mark",
+    "ru": "Установить первый Подавитель сигналов в условленном месте на локации Берег",
+    "en": "Place the Signal jammer on the first specified place on Shoreline",
+    "maps": [
+     "shoreline"
+    ],
+    "places": [
+     {
+      "m": "shoreline",
+      "p": [
+       -483.8,
+       -24.5,
+       248.8
+      ],
+      "top": -23,
+      "bottom": -26,
+      "o": [
+       [
+        -492.7,
+        255.1
+       ],
+       [
+        -474.7,
+        254.6
+       ],
+       [
+        -475,
+        242.6
+       ],
+       [
+        -493,
+        243.1
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "id": "5ac7a83b86f774665012340b",
+    "type": "mark",
+    "ru": "Установить второй Подавитель сигналов в условленном месте на локации Берег",
+    "en": "Place the Signal jammer on the second specified place on Shoreline",
+    "maps": [
+     "shoreline"
+    ],
+    "places": [
+     {
+      "m": "shoreline",
+      "p": [
+       -230.5,
+       8.3,
+       -92.4
+      ],
+      "top": 9.8,
+      "bottom": 6.8,
+      "o": [
+       [
+        -234.5,
+        -99.4
+       ],
+       [
+        -234.5,
+        -85.4
+       ],
+       [
+        -226.5,
+        -85.4
+       ],
+       [
+        -226.5,
+        -99.4
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "id": "5ac7a8d386f7741321499e3c",
+    "type": "mark",
+    "ru": "Установить третий Подавитель сигналов в условленном месте на локации Берег",
+    "en": "Place the Signal jammer on the third specified place on Shoreline",
+    "maps": [
+     "shoreline"
+    ],
+    "places": [
+     {
+      "m": "shoreline",
+      "p": [
+       -708.7,
+       -26.2,
+       90.6
+      ],
+      "top": -24.7,
+      "bottom": -27.7,
+      "o": [
+       [
+        -712.7,
+        86.6
+       ],
+       [
+        -712.7,
+        94.6
+       ],
+       [
+        -704.7,
+        94.6
+       ],
+       [
+        -704.7,
+        86.6
+       ]
+      ]
+     }
+    ]
+   }
+  ],
+  "bring": [
+   {
+    "ru": "Подавитель сигналов",
+    "en": "Signal Jammer",
+    "n": 3
+   }
+  ],
+  "start": {
+   "ru": [
+    "Подавитель сигналов: 3",
+    "Открывается покупка у торговца Механик (уровень 1): Подавитель сигналов"
+   ],
+   "en": [
+    "Signal Jammer: 3",
+    "Unlocks purchase from Mechanic (level 1): Signal Jammer"
+   ]
+  },
+  "reward": {
+   "ru": [
+    "Опыт: 8 500",
+    "Репутация, Механик: +0,02",
+    "Рубли: 30 000",
+    "Ружье Benelli M3 Super 90 12к: 1",
+    "Пачка патронов 12/70 8.5мм картечь \"Магнум\" (25 штук): 2"
+   ],
+   "en": [
+    "XP: 8,500",
+    "Reputation, Mechanic: +0.02",
+    "Roubles: 30,000",
+    "Benelli M3 Super 90 12ga dual-mode shotgun: 1",
+    "12/70 8.5mm Magnum buckshot ammo pack (25 pcs): 2"
+   ]
+  },
+  "wiki": {
+   "ru": "https://escapefromtarkov.fandom.com/ru/wiki/%D0%A1%D0%B8%D0%B3%D0%BD%D0%B0%D0%BB._%D0%A7%D0%B0%D1%81%D1%82%D1%8C_3",
+   "en": "https://escapefromtarkov.fandom.com/wiki/Signal_-_Part_3"
+  }
+ },
+ {
+  "id": "5ac346e886f7741d6118b99b",
+  "slug": "signal-part-4",
+  "ru": "Сигнал. Часть 4",
+  "en": "Signal - Part 4",
+  "trader": "mechanic",
+  "gate": 15,
+  "level": 15,
+  "prev": [
+   [
+    "5ac346cf86f7741d63233a02",
+    [
+     "complete"
+    ]
+   ]
+  ],
+  "goals": [
+   {
+    "id": "5ac5eb3286f7746e7a509a09",
+    "type": "skill",
+    "ru": "Достичь нужного уровня навыка \"Внимательность\": 8",
+    "en": "Reach the required Attention skill level: 8"
+   }
+  ],
+  "reward": {
+   "ru": [
+    "Опыт: 8 600",
+    "Репутация, Механик: +0,01",
+    "Рубли: 150 000",
+    "Оптический прицел 30мм Vortex \"Razor HD Gen.2 1-6x24\": 1"
+   ],
+   "en": [
+    "XP: 8,600",
+    "Reputation, Mechanic: +0.01",
+    "Roubles: 150,000",
+    "Vortex Razor HD Gen.2 1-6x24 30mm riflescope: 1"
+   ]
+  },
+  "wiki": {
+   "ru": "https://escapefromtarkov.fandom.com/ru/wiki/%D0%A1%D0%B8%D0%B3%D0%BD%D0%B0%D0%BB._%D0%A7%D0%B0%D1%81%D1%82%D1%8C_4",
+   "en": "https://escapefromtarkov.fandom.com/wiki/Signal_-_Part_4"
+  }
+ },
+ {
+  "id": "639135b04ed9512be67647d7",
+  "slug": "glory-to-cpsu-part-1",
+  "ru": "Слава КПСС. Часть 1",
+  "en": "Glory to CPSU - Part 1",
+  "trader": "prapor",
+  "gate": 17,
+  "level": 17,
+  "prev": [
+   [
+    "6391359b9444fb141f4e6ee6",
+    [
+     "complete"
+    ]
+   ]
+  ],
+  "maps": [
+   "streets-of-tarkov"
+  ],
+  "goals": [
+   {
+    "id": "63a7db4a3e491955e65fb88b",
+    "type": "visit",
+    "ru": "Найти квартиру знакомого Прапора на локации Улицы Таркова",
+    "en": "Locate the apartment of Prapor's friend on Streets of Tarkov",
+    "maps": [
+     "streets-of-tarkov"
+    ],
+    "places": [
+     {
+      "m": "streets-of-tarkov",
+      "p": [
+       131.4,
+       7.6,
+       232.4
+      ],
+      "top": 8.6,
+      "bottom": 6.6,
+      "o": [
+       [
+        129.4,
+        229.4
+       ],
+       [
+        129.4,
+        235.4
+       ],
+       [
+        133.4,
+        235.4
+       ],
+       [
+        133.4,
+        229.4
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "id": "639c8c875573fd6cc27d99bb",
+    "type": "extract",
+    "ru": "Выжить и выйти с локации",
+    "en": "Survive and extract from the location",
+    "maps": [
+     "streets-of-tarkov"
+    ]
+   }
+  ],
+  "reward": {
+   "ru": [
+    "Опыт: 7 300",
+    "Репутация, Прапор: +0,02",
+    "Рубли: 42 000",
+    "Бутылка водки \"Тарковская\": 2"
+   ],
+   "en": [
+    "XP: 7,300",
+    "Reputation, Prapor: +0.02",
+    "Roubles: 42,000",
+    "Bottle of Tarkovskaya vodka: 2"
+   ]
+  },
+  "wiki": {
+   "ru": "https://escapefromtarkov.fandom.com/ru/wiki/%D0%A1%D0%BB%D0%B0%D0%B2%D0%B0_%D0%9A%D0%9F%D0%A1%D0%A1._%D0%A7%D0%B0%D1%81%D1%82%D1%8C_1",
+   "en": "https://escapefromtarkov.fandom.com/wiki/Glory_to_CPSU_-_Part_1"
+  }
+ },
+ {
+  "id": "5d25e2a986f77409dd5cdf2a",
+  "slug": "the-survivalist-path-combat-medic",
+  "ru": "Путь выживальщика. Боевой медик",
+  "en": "The Survivalist Path - Combat Medic",
+  "trader": "jaeger",
+  "gate": 17,
+  "level": 17,
+  "prev": [
+   [
+    "5d25e29d86f7740a22516326",
+    [
+     "complete"
+    ]
+   ]
+  ],
+  "goals": [
+   {
+    "id": "5d2605ef86f77469ef0f7622",
+    "type": "skill",
+    "ru": "Достичь нужного уровня навыка \"Жизнеспособность\": 5",
+    "en": "Reach the required Vitality skill level: 5"
+   }
+  ],
+  "reward": {
+   "ru": [
+    "Опыт: 5 900",
+    "Репутация, Егерь: +0,02",
+    "Рубли: 50 000",
+    "Навык «Хирургия»: +2"
+   ],
+   "en": [
+    "XP: 5,900",
+    "Reputation, Jaeger: +0.02",
+    "Roubles: 50,000",
+    "Surgery skill: +2"
+   ]
+  },
+  "wiki": {
+   "ru": "https://escapefromtarkov.fandom.com/ru/wiki/%D0%9F%D1%83%D1%82%D1%8C_%D0%B2%D1%8B%D0%B6%D0%B8%D0%B2%D0%B0%D0%BB%D1%8C%D1%89%D0%B8%D0%BA%D0%B0._%D0%91%D0%BE%D0%B5%D0%B2%D0%BE%D0%B9_%D0%BC%D0%B5%D0%B4%D0%B8%D0%BA",
+   "en": "https://escapefromtarkov.fandom.com/wiki/The_Survivalist_Path_-_Combat_Medic"
+  }
+ },
+ {
+  "id": "5d6fb2c086f77449da599c24",
+  "slug": "an-apple-a-day-keeps-the-doctor-away",
+  "ru": "В здоровом теле здоровый дух",
+  "en": "An Apple a Day Keeps the Doctor Away",
+  "trader": "therapist",
+  "gate": 18,
+  "level": 18,
+  "prev": [
+   [
+    "5a68667486f7742607157d28",
+    [
+     "active",
+     "complete"
+    ]
+   ]
+  ],
+  "goals": [
+   {
+    "id": "5d6fb8a886f77449db3db8b6",
+    "type": "giveItem",
+    "ru": "Передать рубли",
+    "en": "Hand over RUB",
+    "n": 400000
+   }
+  ],
+  "reward": {
+   "ru": [
+    "Навык «Здоровье»: +2"
+   ],
+   "en": [
+    "Health skill: +2"
+   ]
+  },
+  "wiki": {
+   "ru": "https://escapefromtarkov.fandom.com/ru/wiki/%D0%92_%D0%B7%D0%B4%D0%BE%D1%80%D0%BE%D0%B2%D0%BE%D0%BC_%D1%82%D0%B5%D0%BB%D0%B5_%D0%B7%D0%B4%D0%BE%D1%80%D0%BE%D0%B2%D1%8B%D0%B9_%D0%B4%D1%83%D1%85",
+   "en": "https://escapefromtarkov.fandom.com/wiki/An_Apple_a_Day_Keeps_the_Doctor_Away"
+  }
+ },
+ {
+  "id": "5a27bb5986f7741dfb660900",
+  "slug": "cargo-x-part-3",
+  "ru": "Груз X. Часть 3",
+  "en": "Cargo X - Part 3",
+  "trader": "peacekeeper",
+  "gate": 19,
+  "level": 19,
+  "prev": [
+   [
+    "5a27bb3d86f77411ea361a21",
+    [
+     "complete"
+    ]
+   ]
+  ],
+  "maps": [
+   "shoreline"
+  ],
+  "goals": [
+   {
+    "id": "5a3ba7db86f7744f0e568c9c",
+    "type": "visit",
+    "ru": "Найти спрятанный груз TerraGroup в Санатории на локации Берег",
+    "en": "Locate the TerraGroup cargo hidden inside the Health Resort on Shoreline",
+    "maps": [
+     "shoreline"
+    ],
+    "places": [
+     {
+      "m": "shoreline",
+      "p": [
+       -149.9,
+       -6.1,
+       -77
+      ],
+      "top": -5.1,
+      "bottom": -7.1,
+      "o": [
+       [
+        -154.9,
+        -78
+       ],
+       [
+        -154.9,
+        -76
+       ],
+       [
+        -144.9,
+        -76
+       ],
+       [
+        -144.9,
+        -78
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "id": "5a37de5486f7741535394d69",
+    "type": "extract",
+    "ru": "Выжить и выйти с локации",
+    "en": "Survive and extract from the location",
+    "maps": [
+     "shoreline"
+    ]
+   }
+  ],
+  "reward": {
+   "ru": [
+    "Опыт: 8 400",
+    "Репутация, Миротворец: +0,03",
+    "Доллары: 900",
+    "Пистолет-пулемет HK MP7A1 4.6x30: 1"
+   ],
+   "en": [
+    "XP: 8,400",
+    "Reputation, Peacekeeper: +0.03",
+    "Dollars: 900",
+    "HK MP7A1 4.6x30 submachine gun: 1"
+   ]
+  },
+  "wiki": {
+   "ru": "https://escapefromtarkov.fandom.com/ru/wiki/%D0%93%D1%80%D1%83%D0%B7_X._%D0%A7%D0%B0%D1%81%D1%82%D1%8C_3",
+   "en": "https://escapefromtarkov.fandom.com/wiki/Cargo_X_-_Part_3"
+  }
+ },
+ {
+  "id": "5d25e48d86f77408251c4bfb",
+  "slug": "shady-business",
+  "ru": "Мутное дело",
+  "en": "Shady Business",
+  "trader": "jaeger",
+  "gate": 20,
+  "level": 20,
+  "prev": [
+   [
+    "5979ed3886f77431307dc512",
+    [
+     "complete"
+    ]
+   ],
+   [
+    "5d24b81486f77439c92d6ba8",
+    [
+     "complete"
+    ]
+   ]
+  ],
+  "goals": [
+   {
+    "id": "5d6949e786f774238a38d9e0",
+    "type": "findItem",
+    "ru": "Найти в рейде Защищенные флеш-накопители",
+    "en": "Find Secure Flash drives in raid",
+    "item": {
+     "ru": "Защищенный флеш-накопитель",
+     "en": "Secure Flash drive"
+    },
+    "n": 3,
+    "fir": true,
+    "any": true
+   },
+   {
+    "id": "5d27491686f77475aa5cf5b9",
+    "type": "giveItem",
+    "ru": "Передать флеш-накопители",
+    "en": "Hand over the Flash drives",
+    "item": {
+     "ru": "Защищенный флеш-накопитель",
+     "en": "Secure Flash drive"
+    },
+    "n": 3,
+    "fir": true
+   }
+  ],
+  "reward": {
+   "ru": [
+    "Опыт: 11 400",
+    "Репутация, Егерь: +0,02",
+    "Рубли: 50 000",
+    "SSD диск: 1"
+   ],
+   "en": [
+    "XP: 11,400",
+    "Reputation, Jaeger: +0.02",
+    "Roubles: 50,000",
+    "SSD drive: 1"
+   ]
+  },
+  "wiki": {
+   "ru": "https://escapefromtarkov.fandom.com/ru/wiki/%D0%9C%D1%83%D1%82%D0%BD%D0%BE%D0%B5_%D0%B4%D0%B5%D0%BB%D0%BE",
+   "en": "https://escapefromtarkov.fandom.com/wiki/Shady_Business"
+  }
+ },
+ {
+  "id": "5ede567cfa6dc072ce15d6e3",
+  "slug": "the-bunker-part-2",
+  "ru": "Бункер. Часть 2",
+  "en": "The Bunker - Part 2",
+  "trader": "prapor",
+  "gate": 21,
+  "level": 21,
+  "prev": [
+   [
+    "5ede55112c95834b583f052a",
+    [
+     "complete"
+    ]
+   ]
+  ],
+  "maps": [
+   "reserve"
+  ],
+  "goals": [
+   {
+    "id": "5ee8ec5ed72d953f5d2aabd1",
+    "type": "visit",
+    "ru": "Найти гермозатвор, ведущий к госпиталю (белый слон) на локации Резерв",
+    "en": "Locate the hermetic door leading to the hospital (White Bishop) on Reserve",
+    "maps": [
+     "reserve"
+    ],
+    "places": [
+     {
+      "m": "reserve",
+      "p": [
+       -90.3,
+       -13.4,
+       -5.1
+      ],
+      "top": -12.2,
+      "bottom": -14.7,
+      "o": [
+       [
+        -92.8,
+        -5.9
+       ],
+       [
+        -92.1,
+        -3.2
+       ],
+       [
+        -87.8,
+        -4.4
+       ],
+       [
+        -88.5,
+        -7.1
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "id": "5ee8ecd75eb3205dae135d17",
+    "type": "visit",
+    "ru": "Найти один из двух гермозатворов, ведущих к учебному корпусу (черный слон)  на локации Резерв",
+    "en": "Locate one of the two hermetic doors leading to the academy building (Black Bishop) on Reserve",
+    "maps": [
+     "reserve"
+    ],
+    "places": [
+     {
+      "m": "reserve",
+      "p": [
+       -144.2,
+       -10,
+       6.2
+      ],
+      "top": -8.2,
+      "bottom": -11.7,
+      "o": [
+       [
+        -161.2,
+        8.4
+       ],
+       [
+        -160.1,
+        12.8
+       ],
+       [
+        -127.2,
+        4
+       ],
+       [
+        -128.4,
+        -0.4
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "id": "5ee8ed18d72d953f5d2aabd4",
+    "type": "visit",
+    "ru": "Найти один из двух гермозатворов, ведущих к казарме №1 (черная пешка) на локации Резерв",
+    "en": "Locate one of the two hermetic doors leading to barracks #1 (Black Pawn) on Reserve",
+    "maps": [
+     "reserve"
+    ],
+    "places": [
+     {
+      "m": "reserve",
+      "p": [
+       -149.4,
+       -9.3,
+       50
+      ],
+      "top": -8.1,
+      "bottom": -10.6,
+      "o": [
+       [
+        -155.7,
+        32.3
+       ],
+       [
+        -146,
+        68.5
+       ],
+       [
+        -143.1,
+        67.7
+       ],
+       [
+        -152.8,
+        31.5
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "id": "5ee8eddde932d53763761b2c",
+    "type": "visit",
+    "ru": "Найти один из двух гермозатворов, ведущих к казарме №2 (белая пешка) на локации Резерв",
+    "en": "Locate one of the two hermetic doors leading to barracks #2 (White Pawn) on Reserve",
+    "maps": [
+     "reserve"
+    ],
+    "places": [
+     {
+      "m": "reserve",
+      "p": [
+       -107,
+       -9.4,
+       77.5
+      ],
+      "top": -8.1,
+      "bottom": -10.6,
+      "o": [
+       [
+        -125.5,
+        80.9
+       ],
+       [
+        -124.7,
+        83.8
+       ],
+       [
+        -88.5,
+        74.1
+       ],
+       [
+        -89.3,
+        71.2
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "id": "5ee8edf1500391756d7498a7",
+    "type": "visit",
+    "ru": "Найти гермозатвор, ведущий к зданию ЦКВП \"Норвинский-2\" на локации Резерв",
+    "en": "Locate the hermetic door leading to the building of the air control center (King) on Reserve",
+    "maps": [
+     "reserve"
+    ],
+    "places": [
+     {
+      "m": "reserve",
+      "p": [
+       -73,
+       -9.6,
+       30
+      ],
+      "top": -8.4,
+      "bottom": -10.9,
+      "o": [
+       [
+        -74.5,
+        28.3
+       ],
+       [
+        -73.4,
+        32.2
+       ],
+       [
+        -71.5,
+        31.7
+       ],
+       [
+        -72.5,
+        27.8
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "id": "5ee0e722c321a77fc55084d5",
+    "type": "extract",
+    "ru": "Выжить и выйти с локации",
+    "en": "Survive and extract from the location",
+    "maps": [
+     "reserve"
+    ]
+   }
+  ],
+  "reward": {
+   "ru": [
+    "Опыт: 9 200",
+    "Репутация, Прапор: +0,03",
+    "Рубли: 25 000",
+    "Автомат Калашникова АКС-74УБ 5.45x39: 1",
+    "Пачка патронов 5.45x39мм БС гс (120 штук): 1",
+    "Цевье CAA \"RS47\" для АК: 1",
+    "Труба приклада CAA \"AKTS AK74\" для АК-74М: 1"
+   ],
+   "en": [
+    "XP: 9,200",
+    "Reputation, Prapor: +0.03",
+    "Roubles: 25,000",
+    "Kalashnikov AKS-74UB 5.45x39 assault rifle: 1",
+    "5.45x39mm BS gs ammo pack (120 pcs): 1",
+    "AK CAA RS47 handguard: 1",
+    "AK-74M CAA AKTS AK74 buffer tube: 1"
+   ]
+  },
+  "wiki": {
+   "ru": "https://escapefromtarkov.fandom.com/ru/wiki/%D0%91%D1%83%D0%BD%D0%BA%D0%B5%D1%80._%D0%A7%D0%B0%D1%81%D1%82%D1%8C_2",
+   "en": "https://escapefromtarkov.fandom.com/wiki/The_Bunker_-_Part_2"
+  }
+ },
+ {
+  "id": "6179acbdc760af5ad2053585",
+  "slug": "easy-job-part-2",
+  "ru": "Простая задача. Часть 2",
+  "en": "Easy Job - Part 2",
+  "trader": "prapor",
+  "gate": 21,
+  "level": 21,
+  "prev": [
+   [
+    "6179ac7511973d018217d0b9",
+    [
+     "complete"
+    ]
+   ]
+  ],
+  "maps": [
+   "lighthouse"
+  ],
+  "goals": [
+   {
+    "id": "617bd94c5a52d2390a2630c7",
+    "type": "shoot",
+    "ru": "Убить любую цель вокруг территории вертолета на водоочистной станции на локации Маяк",
+    "en": "Eliminate any target around the helicopter area at the water treatment plant on Lighthouse",
+    "n": 10,
+    "maps": [
+     "lighthouse"
+    ],
+    "places": [
+     {
+      "m": "lighthouse",
+      "p": [
+       -51.2,
+       14.5,
+       -573.2
+      ],
+      "top": 26.7,
+      "bottom": 2.4,
+      "o": [
+       [
+        -164.7,
+        -724.7
+       ],
+       [
+        -165.6,
+        -422.4
+       ],
+       [
+        62.4,
+        -421.7
+       ],
+       [
+        63.3,
+        -724
+       ]
+      ]
+     }
+    ]
+   }
+  ],
+  "reward": {
+   "ru": [
+    "Опыт: 18 000",
+    "Репутация, Прапор: +0,02",
+    "Рубли: 155 000",
+    "Открывается покупка у торговца Прапор (уровень 3): Магазин барабанный Молот на 75 патронов 7.62x39 для АК"
+   ],
+   "en": [
+    "XP: 18,000",
+    "Reputation, Prapor: +0.02",
+    "Roubles: 155,000",
+    "Unlocks purchase from Prapor (level 3): AK 7.62x39 Molot Arms 75-round drum magazine"
+   ]
+  },
+  "wiki": {
+   "ru": "https://escapefromtarkov.fandom.com/ru/wiki/%D0%9F%D1%80%D0%BE%D1%81%D1%82%D0%B0%D1%8F_%D0%B7%D0%B0%D0%B4%D0%B0%D1%87%D0%B0._%D0%A7%D0%B0%D1%81%D1%82%D1%8C_2",
+   "en": "https://escapefromtarkov.fandom.com/wiki/Easy_Job_-_Part_2"
+  }
+ },
+ {
+  "id": "5b47876e86f7744d1c353205",
+  "slug": "the-blood-of-war-part-2",
+  "ru": "Кровь войны. Часть 2",
+  "en": "The Blood of War - Part 2",
+  "trader": "ragman",
+  "gate": 23,
+  "level": 23,
+  "prev": [
+   [
+    "5ae448f286f77448d73c0131",
+    [
+     "complete"
+    ]
+   ],
+   [
+    "5ae4495086f77443c122bc40",
+    [
+     "complete"
+    ]
+   ]
+  ],
+  "goals": [
+   {
+    "id": "5b47884886f7744d1c35327d",
+    "type": "findItem",
+    "ru": "Найти в рейде Присадки для диз.топлива",
+    "en": "Find Fuel conditioners in raid",
+    "item": {
+     "ru": "Присадка для дизельного топлива",
+     "en": "Fuel conditioner"
+    },
+    "n": 4,
+    "fir": true,
+    "any": true
+   },
+   {
+    "id": "5b47886986f7744d1a393e65",
+    "type": "giveItem",
+    "ru": "Передать предметы",
+    "en": "Hand over the items",
+    "item": {
+     "ru": "Присадка для дизельного топлива",
+     "en": "Fuel conditioner"
+    },
+    "n": 4,
+    "fir": true
+   }
+  ],
+  "reward": {
+   "ru": [
+    "Опыт: 14 600",
+    "Репутация, Барахольщик: +0,03",
+    "Рубли: 20 000",
+    "Шлем HighCom \"Striker ACHHC IIIA\" (Черный): 1",
+    "Бронежилет НПП КлАСС \"Корунд-ВМ\" (Черный): 1",
+    "Открывается производство (Санузел, уровень 2): Чехол для бронеплит Ars Arma \"A18 Сканда\" (MultiCam)"
+   ],
+   "en": [
+    "XP: 14,600",
+    "Reputation, Ragman: +0.03",
+    "Roubles: 20,000",
+    "HighCom Striker ACHHC IIIA helmet (Black): 1",
+    "NPP KlASS Korund-VM body armor (Black): 1",
+    "Unlocks craft (Lavatory, level 2): Ars Arma A18 Skanda plate carrier (MultiCam)"
+   ]
+  },
+  "wiki": {
+   "ru": "https://escapefromtarkov.fandom.com/ru/wiki/%D0%9A%D1%80%D0%BE%D0%B2%D1%8C_%D0%B2%D0%BE%D0%B9%D0%BD%D1%8B._%D0%A7%D0%B0%D1%81%D1%82%D1%8C_2",
+   "en": "https://escapefromtarkov.fandom.com/wiki/The_Blood_of_War_-_Part_2"
+  }
+ },
+ {
+  "id": "5c0d0d5086f774363760aef2",
+  "slug": "athlete",
+  "ru": "Физкультурник",
+  "en": "Athlete",
+  "trader": "therapist",
+  "gate": 30,
+  "level": 30,
+  "prev": [
+   [
+    "5a68667486f7742607157d28",
+    [
+     "complete"
+    ]
+   ]
+  ],
+  "goals": [
+   {
+    "id": "5c0d0dfd86f7747f482a89a5",
+    "type": "skill",
+    "ru": "Достичь нужного уровня навыка \"Здоровье\": 10",
+    "en": "Reach the required Health skill level: 10"
+   }
+  ],
+  "reward": {
+   "ru": [
+    "Опыт: 3 500",
+    "Репутация, Терапевт: +0,04",
+    "Рубли: 110 000",
+    "Спортивные солнцезащитные очки Dundukk: 1",
+    "Гемостатическое средство Загустин: 3",
+    "Шприц с адреналином: 3",
+    "Открывается покупка у торговца Терапевт (уровень 4): Шприц с адреналином"
+   ],
+   "en": [
+    "XP: 3,500",
+    "Reputation, Therapist: +0.04",
+    "Roubles: 110,000",
+    "Dundukk sport sunglasses: 1",
+    "Zagustin hemostatic drug injector: 3",
+    "Adrenaline injector: 3",
+    "Unlocks purchase from Therapist (level 4): Adrenaline injector"
+   ]
+  },
+  "wiki": {
+   "ru": "https://escapefromtarkov.fandom.com/ru/wiki/%D0%A4%D0%B8%D0%B7%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%BD%D0%B8%D0%BA",
+   "en": "https://escapefromtarkov.fandom.com/wiki/Athlete"
+  }
+ },
+ {
+  "id": "639135cd8ba6894d155e77cb",
+  "slug": "house-arrest-part-2",
+  "ru": "Домашний арест. Часть 2",
+  "en": "House Arrest - Part 2",
+  "trader": "skier",
+  "gate": 33,
+  "level": 33,
+  "prev": [
+   [
+    "639135c3744e452011470807",
+    [
+     "complete"
+    ]
+   ]
+  ],
+  "maps": [
+   "streets-of-tarkov"
+  ],
+  "goals": [
+   {
+    "id": "63a7dbefee7b4d0d5507baf8",
+    "type": "visit",
+    "ru": "Выяснить, что случилось с комендантом",
+    "en": "Find out what happened to the warden",
+    "maps": [
+     "streets-of-tarkov"
+    ],
+    "places": [
+     {
+      "m": "streets-of-tarkov",
+      "p": [
+       106.8,
+       4.7,
+       222.5
+      ],
+      "top": 5.7,
+      "bottom": 3.7,
+      "o": [
+       [
+        106.3,
+        221.5
+       ],
+       [
+        106.3,
+        223.5
+       ],
+       [
+        107.3,
+        223.5
+       ],
+       [
+        107.3,
+        221.5
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "id": "63a7dbc31943b749b5021ec3",
+    "type": "visit",
+    "ru": "Найти квартиру коменданта частной тюрьмы на локации Улицы Таркова",
+    "en": "Locate the improvised jail warden's apartment on Streets of Tarkov",
+    "maps": [
+     "streets-of-tarkov"
+    ],
+    "places": [
+     {
+      "m": "streets-of-tarkov",
+      "p": [
+       107.9,
+       7.6,
+       232.2
+      ],
+      "top": 8.6,
+      "bottom": 6.6,
+      "o": [
+       [
+        105.9,
+        229.2
+       ],
+       [
+        105.9,
+        235.2
+       ],
+       [
+        109.9,
+        235.2
+       ],
+       [
+        109.9,
+        229.2
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "id": "63972db222ea23711e21aaaa",
+    "type": "extract",
+    "ru": "Выжить и выйти с локации",
+    "en": "Survive and extract from the location",
+    "maps": [
+     "streets-of-tarkov"
+    ]
+   }
+  ],
+  "keys": {
+   "ru": [
+    "Ключ от квартиры на Чеканной 15 (Улицы Таркова)"
+   ],
+   "en": [
+    "Chekannaya 15 apartment key (Streets of Tarkov)"
+   ]
+  },
+  "reward": {
+   "ru": [
+    "Опыт: 29 200",
+    "Репутация, Лыжник: +0,03",
+    "Рубли: 114 000",
+    "Пистолет-пулемет TDI KRISS Vector Gen.2 9x19: 1"
+   ],
+   "en": [
+    "XP: 29,200",
+    "Reputation, Skier: +0.03",
+    "Roubles: 114,000",
+    "TDI KRISS Vector Gen.2 9x19 submachine gun: 1"
+   ]
+  },
+  "wiki": {
+   "ru": "https://escapefromtarkov.fandom.com/ru/wiki/%D0%94%D0%BE%D0%BC%D0%B0%D1%88%D0%BD%D0%B8%D0%B9_%D0%B0%D1%80%D0%B5%D1%81%D1%82._%D0%A7%D0%B0%D1%81%D1%82%D1%8C_2",
+   "en": "https://escapefromtarkov.fandom.com/wiki/House_Arrest_-_Part_2"
+  }
+ },
+ {
+  "id": "5c12452c86f7744b83469073",
+  "slug": "perfect-mediator",
+  "ru": "Идеальный переговорщик",
+  "en": "Perfect Mediator",
+  "trader": "prapor",
+  "gate": 35,
+  "level": 35,
+  "prev": [
+   [
+    "5967725e86f774601a446662",
+    [
+     "complete"
+    ]
+   ]
+  ],
+  "goals": [
+   {
+    "id": "5c12470d86f77465ae27a8c0",
+    "type": "traderLevel",
+    "ru": "Достичь 4-го уровня лояльности с Барахольщиком",
+    "en": "Reach Loyalty Level 4 with Ragman"
+   },
+   {
+    "id": "5c1247f386f77452db1d2b03",
+    "type": "traderLevel",
+    "ru": "Достичь 4-го уровня лояльности с Лыжником",
+    "en": "Reach Loyalty Level 4 with Skier"
+   },
+   {
+    "id": "5c12484586f7744b83469074",
+    "type": "traderLevel",
+    "ru": "Достичь 4-го уровня лояльности с Механиком",
+    "en": "Reach Loyalty Level 4 with Mechanic"
+   },
+   {
+    "id": "5c12487386f7742a60324299",
+    "type": "traderLevel",
+    "ru": "Достичь 4-го уровня лояльности с Миротворцем",
+    "en": "Reach Loyalty Level 4 with Peacekeeper"
+   },
+   {
+    "id": "5c12489886f77452db1d2b05",
+    "type": "traderLevel",
+    "ru": "Достичь 4-го уровня лояльности с Прапором",
+    "en": "Reach Loyalty Level 4 with Prapor"
+   },
+   {
+    "id": "5c1248ef86f77428266184c2",
+    "type": "traderLevel",
+    "ru": "Достичь 4-го уровня лояльности с Терапевтом",
+    "en": "Reach Loyalty Level 4 with Therapist"
+   },
+   {
+    "id": "65e08db1a97b2cd4e452432d",
+    "type": "traderLevel",
+    "ru": "Достичь 4-го уровня лояльности с Егерем",
+    "en": "Reach Loyalty Level 4 with Jaeger"
+   }
+  ],
+  "reward": {
+   "ru": [
+    "Опыт: 12 000",
+    "Репутация, Прапор: +0,02",
+    "Рубли: 55 000",
+    "Оружейный кейс T H I C C: 1",
+    "Открывается покупка у торговца Прапор (уровень 4): Малогабаритный автомат СР-3М 9x39"
+   ],
+   "en": [
+    "XP: 12,000",
+    "Reputation, Prapor: +0.02",
+    "Roubles: 55,000",
+    "T H I C C Weapon case: 1",
+    "Unlocks purchase from Prapor (level 4): SR-3M 9x39 compact assault rifle"
+   ]
+  },
+  "wiki": {
+   "ru": "https://escapefromtarkov.fandom.com/ru/wiki/%D0%98%D0%B4%D0%B5%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9_%D0%BF%D0%B5%D1%80%D0%B5%D0%B3%D0%BE%D0%B2%D0%BE%D1%80%D1%89%D0%B8%D0%BA",
+   "en": "https://escapefromtarkov.fandom.com/wiki/Perfect_Mediator"
+  }
+ },
+ {
+  "id": "5c0bdb5286f774166e38eed4",
+  "slug": "flint",
+  "ru": "Кремень",
+  "en": "Flint",
+  "trader": "skier",
+  "gate": 35,
+  "level": 35,
+  "prev": [
+   [
+    "5b4795fb86f7745876267770",
+    [
+     "complete"
+    ]
+   ]
+  ],
+  "goals": [
+   {
+    "id": "5c0bdbb586f774166e38eed5",
+    "type": "skill",
+    "ru": "Достичь нужного уровня навыка \"Стрессоустойчивость\": 5",
+    "en": "Reach the required Stress Resistance skill level: 5"
+   }
+  ],
+  "reward": {
+   "ru": [
+    "Опыт: 25 100",
+    "Репутация, Лыжник: +0,05",
+    "Рубли: 150 000",
+    "Бутылка водки \"Тарковская\": 3",
+    "Бутылка пива \"Певко светлое\": 5",
+    "Открывается покупка у торговца Лыжник (уровень 4): Miller Bros. Blades M-2 Tactical Sword"
+   ],
+   "en": [
+    "XP: 25,100",
+    "Reputation, Skier: +0.05",
+    "Roubles: 150,000",
+    "Bottle of Tarkovskaya vodka: 3",
+    "Bottle of Pevko Light beer: 5",
+    "Unlocks purchase from Skier (level 4): Miller Bros. Blades M-2 Tactical Sword"
+   ]
+  },
+  "wiki": {
+   "ru": "https://escapefromtarkov.fandom.com/ru/wiki/%D0%9A%D1%80%D0%B5%D0%BC%D0%B5%D0%BD%D1%8C",
+   "en": "https://escapefromtarkov.fandom.com/wiki/Flint"
+  }
+ },
+ {
+  "id": "64e7b99017ab941a6f7bf9d7",
+  "slug": "gendarmerie-mall-cop",
+  "ru": "Городской жандарм. Охранник супермаркета",
+  "en": "Gendarmerie - Mall Cop",
+  "trader": "prapor",
+  "gate": 36,
+  "level": 36,
+  "prev": [
+   [
+    "59ca2eb686f77445a80ed049",
+    [
+     "complete"
+    ]
+   ]
+  ],
+  "maps": [
+   "streets-of-tarkov"
+  ],
+  "goals": [
+   {
+    "id": "64e7bc2c5e6d3e61ca2ca097",
+    "type": "shoot",
+    "ru": "Убить любую цель, используя Пистолеты в районе стилобата на локации Улицы Таркова",
+    "en": "Eliminate any target at the stylobate building while using Pistols on Streets of Tarkov",
+    "n": 15,
+    "maps": [
+     "streets-of-tarkov"
+    ],
+    "places": [
+     {
+      "m": "streets-of-tarkov",
+      "p": [
+       -97.2,
+       8.6,
+       -10.7
+      ],
+      "top": 23.6,
+      "bottom": -6.4,
+      "o": [
+       [
+        -234.5,
+        -56.9
+       ],
+       [
+        -213.1,
+        76.3
+       ],
+       [
+        40.1,
+        35.5
+       ],
+       [
+        18.7,
+        -97.7
+       ]
+      ]
+     }
+    ]
+   }
+  ],
+  "reward": {
+   "ru": [
+    "Опыт: 7 100",
+    "Репутация, Прапор: +0,02",
+    "Рубли: 120 000",
+    "Пистолет-пулемет СР-2М \"Вереск\" 9x21: 1",
+    "Магазин на 30 патронов 9x21 для СР-2М (СР2.110): 4",
+    "Пачка патронов 9x21мм ПС гж (30 штук): 5",
+    "Открывается покупка у торговца Прапор (уровень 4): Пистолет Сердюкова СР-1МП Гюрза 9x21 Тактический 2"
+   ],
+   "en": [
+    "XP: 7,100",
+    "Reputation, Prapor: +0.02",
+    "Roubles: 120,000",
+    "SR-2M Veresk 9x21 submachine gun: 1",
+    "SR-2M 9x21 30-round magazine: 4",
+    "9x21mm PS gzh ammo pack (30 pcs): 5",
+    "Unlocks purchase from Prapor (level 4): Serdyukov SR-1MP Gyurza 9x21 pistol Tactical 2"
+   ]
+  },
+  "wiki": {
+   "en": "https://escapefromtarkov.fandom.com/wiki/Gendarmerie_-_Mall_Cop"
+  }
+ },
+ {
+  "id": "64e7b9a4aac4cd0a726562cb",
+  "slug": "gendarmerie-tickets-please",
+  "ru": "Городской жандарм. Прерванный сеанс",
+  "en": "Gendarmerie - Tickets, Please",
+  "trader": "prapor",
+  "gate": 36,
+  "level": 36,
+  "prev": [
+   [
+    "64e7b99017ab941a6f7bf9d7",
+    [
+     "complete"
+    ]
+   ]
+  ],
+  "maps": [
+   "streets-of-tarkov"
+  ],
+  "goals": [
+   {
+    "id": "64e7bd0c6393886f74119f41",
+    "type": "shoot",
+    "ru": "Убить любую цель, используя Пистолеты-пулеметы в районе кинотеатра \"Родина\" на локации Улицы Таркова",
+    "en": "Eliminate any target at the Rodina cinema while using SMGs on Streets of Tarkov",
+    "n": 25,
+    "maps": [
+     "streets-of-tarkov"
+    ],
+    "places": [
+     {
+      "m": "streets-of-tarkov",
+      "p": [
+       -180.4,
+       16.5,
+       399.5
+      ],
+      "top": 31.5,
+      "bottom": 1.5,
+      "o": [
+       [
+        -238.6,
+        354.5
+       ],
+       [
+        -236.3,
+        447.3
+       ],
+       [
+        -122.2,
+        444.6
+       ],
+       [
+        -124.5,
+        351.7
+       ]
+      ]
+     }
+    ]
+   }
+  ],
+  "reward": {
+   "ru": [
+    "Опыт: 7 500",
+    "Репутация, Прапор: +0,03",
+    "Рубли: 150 000",
+    "Автомат Калашникова АК-103 7.62x39: 2",
+    "Магазин на 30 патронов 7.62x39 для АК-103: 4",
+    "Пачка патронов 7.62x39мм ПП гж (20 штук): 9",
+    "Открывается покупка у торговца Прапор (уровень 4): Пистолет-пулемет СР-2М \"Вереск\" 9x21 FSB"
+   ],
+   "en": [
+    "XP: 7,500",
+    "Reputation, Prapor: +0.03",
+    "Roubles: 150,000",
+    "Kalashnikov AK-103 7.62x39 assault rifle: 2",
+    "AK-103 7.62x39 30-round magazine: 4",
+    "7.62x39mm PP gzh ammo pack (20 pcs): 9",
+    "Unlocks purchase from Prapor (level 4): SR-2M Veresk 9x21 submachine gun FSB"
+   ]
+  },
+  "wiki": {
+   "en": "https://escapefromtarkov.fandom.com/wiki/Gendarmerie_-_Tickets%2C_Please"
+  }
+ },
+ {
+  "id": "5d6fbc2886f77449d825f9d3",
+  "slug": "mentor",
+  "ru": "Наставник",
+  "en": "Mentor",
+  "trader": "peacekeeper",
+  "gate": 37,
+  "level": 37,
+  "prev": [
+   [
+    "5a27bc6986f7741c7358402b",
+    [
+     "active",
+     "complete"
+    ]
+   ]
+  ],
+  "goals": [
+   {
+    "id": "5d6fbf0f86f77449d97f738e",
+    "type": "giveItem",
+    "ru": "Передать евро",
+    "en": "Hand over EUR",
+    "n": 50000
+   }
+  ],
+  "reward": {
+   "ru": [
+    "Навык «Снайперские винтовки»: +3"
+   ],
+   "en": [
+    "Sniper skill: +3"
+   ]
+  },
+  "wiki": {
+   "ru": "https://escapefromtarkov.fandom.com/ru/wiki/%D0%9D%D0%B0%D1%81%D1%82%D0%B0%D0%B2%D0%BD%D0%B8%D0%BA",
+   "en": "https://escapefromtarkov.fandom.com/wiki/Mentor"
+  }
+ },
+ {
+  "id": "5ae4499a86f77449783815db",
+  "slug": "charisma-brings-success",
+  "ru": "Харизма города берет",
+  "en": "Charisma Brings Success",
+  "trader": "ragman",
+  "gate": 1,
+  "prev": [
+   [
+    "5ae4497b86f7744cf402ed00",
+    [
+     "complete"
+    ]
+   ],
+   [
+    "5ae448f286f77448d73c0131",
+    [
+     "complete"
+    ]
+   ]
+  ],
+  "goals": [
+   {
+    "id": "5ae9c29386f77427153c7fb0",
+    "type": "skill",
+    "ru": "Достичь нужного уровня навыка \"Харизма\": 10",
+    "en": "Reach the required Charisma skill level: 10"
+   }
+  ],
+  "reward": {
+   "ru": [
+    "Опыт: 15 600",
+    "Репутация, Барахольщик: +0,03",
+    "Рубли: 60 000",
+    "Чехол для бронеплит Ars Arma \"A18 Сканда\" (MultiCam): 1",
+    "Открывается покупка у торговца Барахольщик (уровень 4): Бронежилет ФОРТ \"Редут-М\""
+   ],
+   "en": [
+    "XP: 15,600",
+    "Reputation, Ragman: +0.03",
+    "Roubles: 60,000",
+    "Ars Arma A18 Skanda plate carrier (MultiCam): 1",
+    "Unlocks purchase from Ragman (level 4): FORT Redut-M body armor"
+   ]
+  },
+  "wiki": {
+   "en": "https://escapefromtarkov.fandom.com/wiki/Charisma_Brings_Success"
+  }
+ },
+ {
+  "id": "5ae449a586f7744bde357696",
+  "slug": "no-fuss-needed",
+  "ru": "Борода не нужна",
+  "en": "No Fuss Needed",
+  "trader": "ragman",
+  "gate": 1,
+  "prev": [
+   [
+    "5ae4498786f7744bde357695",
+    [
+     "complete"
+    ]
+   ]
+  ],
+  "goals": [
+   {
+    "id": "5ae9c38e86f7743515398707",
+    "type": "traderLevel",
+    "ru": "Достичь 3-го уровня лояльности с Терапевтом",
+    "en": "Reach Loyalty Level 3 with Therapist"
+   }
+  ],
+  "reward": {
+   "ru": [
+    "Опыт: 15 800",
+    "Репутация, Барахольщик: +0,03",
+    "Рубли: 32 000",
+    "Бронешлем \"Алтын\" (Олива): 1"
+   ],
+   "en": [
+    "XP: 15,800",
+    "Reputation, Ragman: +0.03",
+    "Roubles: 32,000",
+    "Altyn assault helmet (Olive Drab): 1"
+   ]
+  },
+  "wiki": {
+   "ru": "https://escapefromtarkov.fandom.com/ru/wiki/%D0%91%D0%BE%D1%80%D0%BE%D0%B4%D0%B0_%D0%BD%D0%B5_%D0%BD%D1%83%D0%B6%D0%BD%D0%B0",
+   "en": "https://escapefromtarkov.fandom.com/wiki/No_Fuss_Needed"
+  }
+ },
+ {
+  "id": "61e6e5e0f5b9633f6719ed95",
+  "slug": "compensation-for-damage-trust",
+  "ru": "Возмещение ущерба. Доверие",
+  "en": "Compensation for Damage - Trust",
+  "trader": "fence",
+  "gate": 1,
+  "rep": {
+   "ru": "Скупщик < -1",
+   "en": "Fence < -1"
+  },
+  "prev": [],
+  "goals": [
+   {
+    "id": "61e6e679b350e406c823a205",
+    "type": "giveItem",
+    "ru": "Передать найденные в рейде жетоны ЧВК BEAR",
+    "en": "Hand over the found in raid BEAR PMC dogtags",
+    "item": {
+     "ru": "Армейский жетон BEAR",
+     "en": "Dogtag BEAR"
+    },
+    "n": 5,
+    "fir": true,
+    "any": true
+   },
+   {
+    "id": "61e6e68db2728a406f4ad009",
+    "type": "giveItem",
+    "ru": "Передать найденные в рейде жетоны ЧВК USEC",
+    "en": "Hand over the found in raid USEC PMC dogtags",
+    "item": {
+     "ru": "Армейский жетон USEC",
+     "en": "Dogtag USEC"
+    },
+    "n": 5,
+    "fir": true,
+    "any": true
+   }
+  ],
+  "reward": {
+   "ru": [
+    "Репутация, Скупщик: +1"
+   ],
+   "en": [
+    "Reputation, Fence: +1"
+   ]
+  },
+  "wiki": {
+   "ru": "https://escapefromtarkov.fandom.com/ru/wiki/%D0%92%D0%BE%D0%B7%D0%BC%D0%B5%D1%89%D0%B5%D0%BD%D0%B8%D0%B5_%D1%83%D1%89%D0%B5%D1%80%D0%B1%D0%B0._%D0%94%D0%BE%D0%B2%D0%B5%D1%80%D0%B8%D0%B5",
+   "en": "https://escapefromtarkov.fandom.com/wiki/Compensation_for_Damage_-_Trust"
+  }
+ },
+ {
+  "id": "61e6e60223374d168a4576a6",
+  "slug": "compensation-for-damage-wager",
+  "ru": "Возмещение ущерба. Ставка",
+  "en": "Compensation for Damage - Wager",
+  "trader": "fence",
+  "gate": 1,
+  "rep": {
+   "ru": "Скупщик ≤ -1",
+   "en": "Fence ≤ -1"
+  },
+  "prev": [],
+  "goals": [
+   {
+    "id": "61e6ed30d007ca50d54baae5",
+    "type": "shoot",
+    "ru": "Убить бойцов ЧВК, используя автоматы серии АК",
+    "en": "Eliminate PMC operatives while using any AK-series assault rifle",
+    "n": 7,
+    "any": true
+   }
+  ],
+  "reward": {
+   "ru": [
+    "Репутация, Скупщик: +1"
+   ],
+   "en": [
+    "Reputation, Fence: +1"
+   ]
+  },
+  "wiki": {
+   "ru": "https://escapefromtarkov.fandom.com/ru/wiki/%D0%92%D0%BE%D0%B7%D0%BC%D0%B5%D1%89%D0%B5%D0%BD%D0%B8%D0%B5_%D1%83%D1%89%D0%B5%D1%80%D0%B1%D0%B0._%D0%A1%D1%82%D0%B0%D0%B2%D0%BA%D0%B0",
+   "en": "https://escapefromtarkov.fandom.com/wiki/Compensation_for_Damage_-_Wager"
+  }
+ },
+ {
+  "id": "61e6e615eea2935bc018a2c5",
+  "slug": "compensation-for-damage-barkeep",
+  "ru": "Возмещение ущерба. Бармен",
+  "en": "Compensation for Damage - Barkeep",
+  "trader": "fence",
+  "gate": 1,
+  "rep": {
+   "ru": "Скупщик ≤ -1",
+   "en": "Fence ≤ -1"
+  },
+  "prev": [],
+  "goals": [
+   {
+    "id": "61e703205ca3b3783662be2b",
+    "type": "giveItem",
+    "ru": "Передать найденную в рейде Бутылку виски \"Dan Jackiel\"",
+    "en": "Hand over the found in raid Bottle of Dan Jackiel whiskey",
+    "item": {
+     "ru": "Бутылка виски Dan Jackiel",
+     "en": "Bottle of Dan Jackiel whiskey"
+    },
+    "fir": true,
+    "any": true
+   },
+   {
+    "id": "61e7034b95a8910716185486",
+    "type": "giveItem",
+    "ru": "Передать найденные в рейде Банки газировки \"TarCola\"",
+    "en": "Hand over the found in raid Cans of TarCola soda",
+    "item": {
+     "ru": "Банка газировки TarCola",
+     "en": "Can of TarCola soda"
+    },
+    "n": 3,
+    "fir": true,
+    "any": true
+   }
+  ],
+  "reward": {
+   "ru": [
+    "Репутация, Скупщик: +1"
+   ],
+   "en": [
+    "Reputation, Fence: +1"
+   ]
+  },
+  "wiki": {
+   "ru": "https://escapefromtarkov.fandom.com/ru/wiki/%D0%92%D0%BE%D0%B7%D0%BC%D0%B5%D1%89%D0%B5%D0%BD%D0%B8%D0%B5_%D1%83%D1%89%D0%B5%D1%80%D0%B1%D0%B0._%D0%91%D0%B0%D1%80%D0%BC%D0%B5%D0%BD",
+   "en": "https://escapefromtarkov.fandom.com/wiki/Compensation_for_Damage_-_Barkeep"
+  }
+ },
+ {
+  "id": "61e6e621bfeab00251576265",
+  "slug": "compensation-for-damage-collection",
+  "ru": "Возмещение ущерба. Коллекция",
+  "en": "Compensation for Damage - Collection",
+  "trader": "fence",
+  "gate": 1,
+  "rep": {
+   "ru": "Скупщик ≤ -1",
+   "en": "Fence ≤ -1"
+  },
+  "prev": [],
+  "goals": [
+   {
+    "id": "61e704a123374d168a4576a8",
+    "type": "giveItem",
+    "ru": "Передать найденные в рейде Штурмовые винтовки Colt M4A1",
+    "en": "Hand over the found in raid Colt M4A1 assault rifles",
+    "item": {
+     "ru": "Штурмовая винтовка Colt M4A1 5.56x45",
+     "en": "Colt M4A1 5.56x45 assault rifle"
+    },
+    "n": 2,
+    "fir": true,
+    "any": true
+   }
+  ],
+  "reward": {
+   "ru": [
+    "Репутация, Скупщик: +1"
+   ],
+   "en": [
+    "Reputation, Fence: +1"
+   ]
+  },
+  "wiki": {
+   "ru": "https://escapefromtarkov.fandom.com/ru/wiki/%D0%92%D0%BE%D0%B7%D0%BC%D0%B5%D1%89%D0%B5%D0%BD%D0%B8%D0%B5_%D1%83%D1%89%D0%B5%D1%80%D0%B1%D0%B0._%D0%9A%D0%BE%D0%BB%D0%BB%D0%B5%D0%BA%D1%86%D0%B8%D1%8F",
+   "en": "https://escapefromtarkov.fandom.com/wiki/Compensation_for_Damage_-_Collection"
+  }
+ },
+ {
+  "id": "6573387d0b26ed4fde798de3",
+  "slug": "pets-wont-need-it-part-2",
+  "ru": "Инвентаризация. Часть 2",
+  "en": "Pets Won't Need It - Part 2",
+  "trader": "therapist",
+  "gate": 1,
+  "prev": [
+   [
+    "64f731ab83cfca080a361e42",
+    [
+     "complete"
+    ]
+   ]
+  ],
+  "maps": [
+   "streets-of-tarkov"
+  ],
+  "goals": [
+   {
+    "id": "6573387d0b26ed4fde798de4",
+    "type": "visit",
+    "ru": "Найти первую аптеку на Приморском проспекте на локации Улицы Таркова",
+    "en": "Locate the first pharmacy on Primorsky Ave on Streets of Tarkov",
+    "maps": [
+     "streets-of-tarkov"
+    ],
+    "places": [
+     {
+      "m": "streets-of-tarkov",
+      "p": [
+       39.1,
+       3.7,
+       162.4
+      ],
+      "top": 4.7,
+      "bottom": 2.7,
+      "o": [
+       [
+        35.6,
+        153.4
+       ],
+       [
+        35.6,
+        171.4
+       ],
+       [
+        42.6,
+        171.4
+       ],
+       [
+        42.6,
+        153.4
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "id": "657338ded9b444e1fb07b1a8",
+    "type": "visit",
+    "ru": "Найти вторую аптеку на Приморском проспекте на локации Улицы Таркова",
+    "en": "Locate the second pharmacy on Primorsky Ave on Streets of Tarkov",
+    "maps": [
+     "streets-of-tarkov"
+    ],
+    "places": [
+     {
+      "m": "streets-of-tarkov",
+      "p": [
+       -44.6,
+       4.2,
+       336.1
+      ],
+      "top": 5.2,
+      "bottom": 3.2,
+      "o": [
+       [
+        -48.6,
+        330.6
+       ],
+       [
+        -48.6,
+        341.6
+       ],
+       [
+        -40.6,
+        341.6
+       ],
+       [
+        -40.6,
+        330.6
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "id": "657338ed8e8e3a05445b760d",
+    "type": "visit",
+    "ru": "Найти третью аптеку за ЖК Кардинал на локации Улицы Таркова",
+    "en": "Locate the third pharmacy at Cardinal apartment complex on Streets of Tarkov",
+    "maps": [
+     "streets-of-tarkov"
+    ],
+    "places": [
+     {
+      "m": "streets-of-tarkov",
+      "p": [
+       89.3,
+       5.1,
+       -275.3
+      ],
+      "top": 6.1,
+      "bottom": 4.1,
+      "o": [
+       [
+        83.3,
+        -280.3
+       ],
+       [
+        83.3,
+        -270.3
+       ],
+       [
+        95.3,
+        -270.3
+       ],
+       [
+        95.3,
+        -280.3
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "id": "658009db6b313a8a4ed58851",
+    "type": "extract",
+    "ru": "Выжить и выйти с локации",
+    "en": "Survive and extract from the location",
+    "any": true
+   }
+  ],
+  "reward": {
+   "ru": [
+    "Опыт: 9 000",
+    "Репутация, Терапевт: +0,02",
+    "Рубли: 55 000",
+    "Шприц в упаковке: 4",
+    "Набор медикаментов: 4",
+    "Шприц с морфием: 2",
+    "Шприц с L1 (Норадреналин): 2"
+   ],
+   "en": [
+    "XP: 9,000",
+    "Reputation, Therapist: +0.02",
+    "Roubles: 55,000",
+    "Disposable syringe: 4",
+    "Pile of meds: 4",
+    "Morphine injector: 2",
+    "L1 (Norepinephrine) injector: 2"
+   ]
+  },
+  "wiki": {
+   "ru": "https://escapefromtarkov.fandom.com/ru/wiki/%D0%98%D0%BD%D0%B2%D0%B5%D0%BD%D1%82%D0%B0%D1%80%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D1%8F._%D0%A7%D0%B0%D1%81%D1%82%D1%8C_2",
+   "en": "https://escapefromtarkov.fandom.com/wiki/Pets_Won't_Need_It_-_Part_2"
+  }
+ },
+ {
+  "id": "675c04f4db8807b75d0f38e8",
+  "slug": "closer-to-the-people",
+  "ru": "Ближе к народу",
+  "en": "Closer to the People",
+  "trader": "therapist",
+  "gate": 1,
+  "prev": [
+   [
+    "675c047fa46173572a0bd878",
+    [
+     "complete"
+    ]
+   ]
+  ],
+  "maps": [
+   "customs"
+  ],
+  "goals": [
+   {
+    "id": "675c04f4db8807b75d0f38eb",
+    "type": "findQuestItem",
+    "ru": "Найти записи грузчиков о перемещениях поставки на локации Таможня",
+    "en": "Locate and obtain the delivery crew's shipment notes on Customs",
+    "item": {
+     "ru": "Журнал записей грузчиков",
+     "en": "Delivery crew report"
+    },
+    "maps": [
+     "customs"
+    ],
+    "places": [
+     {
+      "m": "customs",
+      "p": [
+       93.3,
+       1.3,
+       -61.9
+      ],
+      "top": 1.3,
+      "bottom": 1.3
+     },
+     {
+      "m": "customs",
+      "p": [
+       90.4,
+       2.9,
+       -57.5
+      ],
+      "top": 2.9,
+      "bottom": 2.9
+     },
+     {
+      "m": "customs",
+      "p": [
+       96.9,
+       1.3,
+       -64.5
+      ],
+      "top": 1.3,
+      "bottom": 1.3
+     },
+     {
+      "m": "customs",
+      "p": [
+       95.3,
+       1.9,
+       -59
+      ],
+      "top": 1.9,
+      "bottom": 1.9
+     }
+    ]
+   },
+   {
+    "id": "675c04f4db8807b75d0f38ec",
+    "type": "giveQuestItem",
+    "ru": "Передать найденную информацию",
+    "en": "Hand over the found information",
+    "item": {
+     "ru": "Журнал записей грузчиков",
+     "en": "Delivery crew report"
+    }
+   }
+  ],
+  "reward": {
+   "ru": [
+    "Опыт: 10 300",
+    "Репутация, Терапевт: +0,02",
+    "Рубли: 10 300",
+    "Портативный дефибриллятор: 2"
+   ],
+   "en": [
+    "XP: 10,300",
+    "Reputation, Therapist: +0.02",
+    "Roubles: 10,300",
+    "Portable defibrillator: 2"
+   ]
+  },
+  "wiki": {
+   "ru": "https://escapefromtarkov.fandom.com/ru/wiki/%D0%91%D0%BB%D0%B8%D0%B6%D0%B5_%D0%BA_%D0%BD%D0%B0%D1%80%D0%BE%D0%B4%D1%83",
+   "en": "https://escapefromtarkov.fandom.com/wiki/Closer_to_the_People"
+  }
+ },
+ {
+  "id": "675c1ec7a46173572a0bf20a",
+  "slug": "rite-of-passage",
+  "ru": "Инициация",
+  "en": "Rite of Passage",
+  "trader": "jaeger",
+  "gate": 1,
+  "prev": [
+   [
+    "675c1cf4a757ddd00404f0a3",
+    [
+     "complete"
+    ]
+   ]
+  ],
+  "maps": [
+   "customs"
+  ],
+  "goals": [
+   {
+    "id": "675c1f040a1128e59422a876",
+    "type": "shoot",
+    "ru": "Убить Диких в районе старой заправки на локации Таможня",
+    "en": "Eliminate Scavs at the old gas station on Customs",
+    "n": 10,
+    "maps": [
+     "customs"
+    ],
+    "places": [
+     {
+      "m": "customs",
+      "p": [
+       307.9,
+       3.7,
+       -144.6
+      ],
+      "top": 7.4,
+      "bottom": 0,
+      "o": [
+       [
+        226.9,
+        -205.4
+       ],
+       [
+        237.3,
+        -72
+       ],
+       [
+        388.9,
+        -83.9
+       ],
+       [
+        378.5,
+        -217.3
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "id": "675c1f17cf59d5433be7ae77",
+    "type": "shoot",
+    "ru": "Убить Диких в районе новой заправки на локации Таможня",
+    "en": "Eliminate Scavs at the new gas station on Customs",
+    "n": 10,
+    "maps": [
+     "customs"
+    ],
+    "places": [
+     {
+      "m": "customs",
+      "p": [
+       417.4,
+       9.2,
+       35.9
+      ],
+      "top": 21.7,
+      "bottom": -3.3,
+      "o": [
+       [
+        352.7,
+        -13.7
+       ],
+       [
+        369.5,
+        101.8
+       ],
+       [
+        482,
+        85.4
+       ],
+       [
+        465.2,
+        -30.1
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "id": "675c1f311bd716cdb87947d1",
+    "type": "giveItem",
+    "ru": "Передать найденный в рейде предмет: Металлическая топливная канистра",
+    "en": "Hand over the found in raid item: Metal fuel tank",
+    "n": 2,
+    "fir": true,
+    "any": true
+   }
+  ],
+  "reward": {
+   "ru": [
+    "Опыт: 43 000",
+    "Репутация, Егерь: +0,03",
+    "Рубли: 202 000",
+    "Снайперская винтовка Remington Model 700 7.62x51 MRS: 1",
+    "Магазин Wyatt's Outdoor на 10 патронов 7.62x51 для M700: 3",
+    "Пачка патронов 7.62x51мм M80 (20 штук): 2"
+   ],
+   "en": [
+    "XP: 43,000",
+    "Reputation, Jaeger: +0.03",
+    "Roubles: 202,000",
+    "Remington Model 700 7.62x51 bolt-action sniper rifle MRS: 1",
+    "M700 7.62x51 Wyatt's Outdoor 10-round magazine: 3",
+    "7.62x51mm M80 ammo pack (20 pcs): 2"
+   ]
+  },
+  "wiki": {
+   "ru": "https://escapefromtarkov.fandom.com/ru/wiki/%D0%98%D0%BD%D0%B8%D1%86%D0%B8%D0%B0%D1%86%D0%B8%D1%8F",
+   "en": "https://escapefromtarkov.fandom.com/wiki/Rite_of_Passage"
+  }
+ },
+ {
+  "id": "61e6e60c5ca3b3783662be27",
+  "slug": "compensation-for-damage-wergild",
+  "ru": "Возмещение ущерба. Вира",
+  "en": "Compensation for Damage - Wergild",
+  "trader": "fence",
+  "gate": 1,
+  "rep": {
+   "ru": "Скупщик ≤ -3",
+   "en": "Fence ≤ -3"
+  },
+  "prev": [],
+  "goals": [
+   {
+    "id": "61e6f5a1eea2935bc018a2c7",
+    "type": "giveItem",
+    "ru": "Передать рубли",
+    "en": "Hand over RUB",
+    "n": 1000000
+   }
+  ],
+  "reward": {
+   "ru": [
+    "Репутация, Скупщик: +1"
+   ],
+   "en": [
+    "Reputation, Fence: +1"
+   ]
+  },
+  "wiki": {
+   "ru": "https://escapefromtarkov.fandom.com/ru/wiki/%D0%92%D0%BE%D0%B7%D0%BC%D0%B5%D1%89%D0%B5%D0%BD%D0%B8%D0%B5_%D1%83%D1%89%D0%B5%D1%80%D0%B1%D0%B0._%D0%92%D0%B8%D1%80%D0%B0",
+   "en": "https://escapefromtarkov.fandom.com/wiki/Compensation_for_Damage_-_Wergild"
+  }
+ }
+]

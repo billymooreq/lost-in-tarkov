@@ -1,0 +1,44 @@
+[
+ {
+  "map": "customs",
+  "name": "Dorms V-Ex",
+  "count": 5000,
+  "ru": "Обычно 5 000 ₽, каждый за себя",
+  "en": "Usually 5,000 ₽, each player for themselves"
+ },
+ {
+  "map": "woods",
+  "name": "Bridge V-Ex",
+  "count": 5000,
+  "ru": "Обычно 5 000 ₽, каждый за себя",
+  "en": "Usually 5,000 ₽, each player for themselves"
+ },
+ {
+  "map": "shoreline",
+  "name": "Road to North V-Ex",
+  "count": 5000,
+  "ru": "Обычно 5 000 ₽, каждый за себя",
+  "en": "Usually 5,000 ₽, each player for themselves"
+ },
+ {
+  "map": "interchange",
+  "name": "Power Station V-Ex",
+  "count": 5000,
+  "ru": "Обычно 5 000 ₽, каждый за себя",
+  "en": "Usually 5,000 ₽, each player for themselves"
+ },
+ {
+  "map": "streets-of-tarkov",
+  "name": "Primorsky Ave Taxi V-Ex",
+  "count": 5000,
+  "ru": "Обычно 5 000 ₽, каждый за себя",
+  "en": "Usually 5,000 ₽, each player for themselves"
+ },
+ {
+  "map": "ground-zero",
+  "name": "Police Cordon V-Ex",
+  "count": 5000,
+  "ru": "Обычно 5 000 ₽, каждый за себя",
+  "en": "Usually 5,000 ₽, each player for themselves"
+ }
+]

@@ -1,0 +1,106 @@
+:root {
+  --font: "Inter Variable", "Segoe UI", Roboto, Arial, sans-serif;
+  --top: #191919;
+  --pop: #2f2f2f;
+  --bg: #222;
+  --bar: #262626;
+  --panel: #2c2c2c;
+  --panel-2: #383838;
+  --line: #444;
+  --text: #e4e4e4;
+  --muted: #a8a8a8;
+  --green: #00b285;
+  --green-deep: #00855f;
+  --orange: #ffc165;
+  --sand: #cec7a6;
+  --red: #ef5b5b;
+  /* «делаю сейчас»: везде один и тот же жёлтый */
+  --now: #ffd83a;
+  color-scheme: dark;
+  font: 400 15px/1.4 var(--font);
+  color: var(--text);
+}
+/* Окно поверх игры: фона нет, панели полупрозрачные, текст плотный */
+html.glass, html.glass body { background: transparent; }
+.glass {
+  --top: rgb(25 25 25 / var(--see));
+  --pop: rgb(47 47 47 / max(var(--see), 0.9));
+  --bg: rgb(30 30 30 / var(--see));
+  --bar: rgb(34 34 34 / var(--see));
+  --panel: rgb(36 36 36 / var(--see));
+  --panel-2: rgb(78 78 78 / var(--see));
+  --line: rgb(120 120 120 / 0.55);
+  --text: #f2f2f2;
+  --muted: #cacaca;
+  /* то, что лежит поверх страницы, и врезки внутри неё */
+  --float: rgb(30 30 30 / max(var(--see), 0.9));
+  --inset: rgb(0 0 0 / 0.22);
+  --shade: rgb(11 13 15 / 0.35);
+}
+* { box-sizing: border-box; }
+#app { height: 100%; overflow: hidden; }
+button {
+  font: inherit;
+  color: inherit;
+  background: none;
+  border: 0;
+  padding: 0;
+  cursor: pointer;
+}
+input, select { font: inherit; color: inherit; }
+input[type="number"], input[type="search"], select {
+  background: var(--bg);
+  border: 1px solid var(--line);
+  border-radius: 4px;
+}
+select { padding: 4px 6px; }
+input[type="number"]:hover, input[type="search"]:hover, select:hover { border-color: var(--muted); }
+:focus-visible { outline: 2px solid var(--green); outline-offset: 2px; }
+.surface {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+}
+/* Карточка и окно настроек лежат на карте: чуть плотнее, чтобы подписи под ними не мешали читать */
+.glass .card.surface, .glass .dialog.surface, .glass .toast.surface { background: var(--float); }
+/* Поверх игры в виде «только карта»: еле заметно, пока не навели */
+.faint {
+  opacity: 0.72;
+  border: 1px solid transparent;
+  border-radius: 6px;
+}
+.faint button { color: #fff; -webkit-text-stroke: 3px #12161ac0; paint-order: stroke fill; }
+.faint:hover, .faint:focus-within {
+  opacity: 1;
+  background: var(--panel);
+  border-color: var(--line);
+}
+.link { color: inherit; text-decoration: underline; text-underline-offset: 3px; text-decoration-color: #ffffff50; }
+.link:hover { text-decoration-color: currentColor; }
+.primary {
+  background: var(--green-deep);
+  color: #fff;
+  font-weight: 600;
+  border-radius: 4px;
+  padding: 7px 14px;
+}
+.primary:hover { background: #00996d; }
+.action {
+  padding: 6px 13px;
+  border-radius: 3px;
+  background: var(--panel-2);
+}
+.action:hover { background: #454545; }
+.box {
+  margin-bottom: 24px;
+  padding: 24px;
+  background: var(--panel);
+  border-radius: 5px;
+}
+h2 {
+  margin: 0 0 10px;
+  font-size: 24px;
+  line-height: 36px;
+  font-weight: 600;
+  color: var(--green);
+}

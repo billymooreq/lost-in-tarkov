@@ -1,0 +1,1868 @@
+[
+  {
+    "map": "customs",
+    "kind": "extract",
+    "name": "Boiler Room Basement (Co-op)",
+    "steps": [
+      {
+        "icon": "coop",
+        "ru": "Выходите вдвоём: один ЧВК и один Дикий",
+        "en": "Leave together: one PMC and one Scav"
+      }
+    ],
+    "wiki": "https://escapefromtarkov.fandom.com/wiki/Customs",
+    "revid": 372703,
+    "checked": "2026-12-28"
+  },
+  {
+    "map": "customs",
+    "kind": "extract",
+    "name": "Dorms V-Ex",
+    "steps": [
+      {
+        "icon": "money",
+        "ru": "Заплатите рублями, каждый за себя",
+        "en": "Pay in roubles, each player for themselves"
+      }
+    ],
+    "facts": [
+      {
+        "ru": "Машина уезжает один раз за рейд, мест: 4.",
+        "en": "The car leaves once per raid and has 4 seats."
+      },
+      {
+        "ru": "Цена зависит от кармы Дикого. Машина бывает не в каждом рейде.",
+        "en": "The price depends on your Scav karma. The car is not there in every raid."
+      }
+    ],
+    "wiki": "https://escapefromtarkov.fandom.com/wiki/Customs",
+    "revid": 372703,
+    "checked": "2026-12-28"
+  },
+  {
+    "map": "customs",
+    "kind": "extract",
+    "name": "Old Gas Station",
+    "faction": "pmc",
+    "steps": [
+      {
+        "icon": "light",
+        "ru": "Открыт, только если на месте горит зелёный огонь",
+        "en": "Open only if a green flare is burning there"
+      }
+    ],
+    "wiki": "https://escapefromtarkov.fandom.com/wiki/Customs",
+    "revid": 372703,
+    "checked": "2026-12-28"
+  },
+  {
+    "map": "customs",
+    "kind": "extract",
+    "name": "Railroad Passage (Flare)",
+    "steps": [
+      {
+        "icon": "flare",
+        "ru": "Запустите зелёную ракету в небо в зоне сигнала",
+        "en": "Fire a green flare into the sky inside the signal area"
+      }
+    ],
+    "facts": [
+      {
+        "ru": "Подойдёт зелёная РСП-30 или зелёный патрон 26×75 мм из сигнального пистолета.",
+        "en": "Use a green RSP-30 or a green 26x75mm round from a signal pistol."
+      },
+      {
+        "ru": "В зоне сигнала внизу справа появится надпись. На собранную группу хватит одной ракеты.",
+        "en": "A note appears at the bottom right when you are inside the area. One flare is enough for a premade group."
+      }
+    ],
+    "wiki": "https://escapefromtarkov.fandom.com/wiki/Customs",
+    "revid": 372703,
+    "checked": "2026-12-28"
+  },
+  {
+    "map": "customs",
+    "kind": "extract",
+    "name": "Smugglers' Boat",
+    "secret": true,
+    "steps": [
+      {
+        "icon": "note",
+        "ru": "Нужна записка с кодовым словом «Ворон»",
+        "en": "You need the note with code word Voron"
+      }
+    ],
+    "wiki": "https://escapefromtarkov.fandom.com/wiki/Customs",
+    "revid": 372703,
+    "checked": "2026-12-28"
+  },
+  {
+    "map": "customs",
+    "kind": "extract",
+    "name": "Smugglers' Bunker (ZB-1012)",
+    "secret": true,
+    "steps": [
+      {
+        "icon": "note",
+        "ru": "Нужна записка с кодовым словом «Ворон»",
+        "en": "You need the note with code word Voron"
+      }
+    ],
+    "wiki": "https://escapefromtarkov.fandom.com/wiki/Customs",
+    "revid": 372703,
+    "checked": "2026-12-28"
+  },
+  {
+    "map": "customs",
+    "kind": "extract",
+    "name": "ZB-1013",
+    "steps": [
+      {
+        "icon": "lever",
+        "ru": "Включите рычаг на Складе 4 у крановой площадки",
+        "en": "Pull the lever in Warehouse 4 at the crane yard",
+        "at": [352.23, 2.61, -40.81]
+      },
+      {
+        "icon": "key",
+        "ru": "Откройте дверь ключом ЗБ-1013",
+        "en": "Unlock the door with the ZB-1013 key",
+        "at": [198.93, -1.78, -146.17]
+      }
+    ],
+    "wiki": "https://escapefromtarkov.fandom.com/wiki/Customs",
+    "revid": 372703,
+    "checked": "2026-12-28"
+  },
+  {
+    "map": "customs",
+    "kind": "extract",
+    "name": "Trailer Park",
+    "faction": "pmc",
+    "facts": [
+      {
+        "ru": "В сезонном PvP: нужен портативный GPS-навигатор.",
+        "en": "Seasonal PvP: requires the portable GPS navigator."
+      }
+    ],
+    "wiki": "https://escapefromtarkov.fandom.com/wiki/Customs",
+    "revid": 372703,
+    "checked": "2026-12-28"
+  },
+  {
+    "map": "customs",
+    "kind": "extract",
+    "name": "Railroad to Reserve",
+    "faction": "pmc",
+    "facts": [
+      {
+        "ru": "В сезонном PvP: открывается через 25 минут после начала рейда.",
+        "en": "Seasonal PvP: opens 25 minutes after the raid starts."
+      }
+    ],
+    "wiki": "https://escapefromtarkov.fandom.com/wiki/Customs",
+    "revid": 372703,
+    "checked": "2026-12-28"
+  },
+  {
+    "map": "customs",
+    "kind": "extract",
+    "name": "UN Checkpoint",
+    "faction": "pmc",
+    "facts": [
+      {
+        "ru": "В сезонном PvP: здесь бойцы ООН. Стали их врагом: не выпустят.",
+        "en": "Seasonal PvP: held by UNTAR soldiers. If you are their enemy, you cannot leave here."
+      }
+    ],
+    "wiki": "https://escapefromtarkov.fandom.com/wiki/Customs",
+    "revid": 372703,
+    "checked": "2026-12-28"
+  },
+  {
+    "map": "customs",
+    "kind": "extract",
+    "name": "UN Dorms V-Ex",
+    "faction": "pmc",
+    "steps": [
+      {
+        "icon": "money",
+        "ru": "Заплатите евро, каждый за себя",
+        "en": "Pay in euros, each player for themselves"
+      }
+    ],
+    "facts": [
+      {
+        "ru": "Только в сезонном PvP. Репутацию Скупщика не даёт.",
+        "en": "Seasonal PvP only. Gives no Fence reputation."
+      }
+    ],
+    "wiki": "https://escapefromtarkov.fandom.com/wiki/Customs",
+    "revid": 372703,
+    "checked": "2026-12-28"
+  },
+  {
+    "map": "factory",
+    "kind": "extract",
+    "name": "Cellars",
+    "steps": [
+      {
+        "icon": "key",
+        "ru": "Откройте дверь ключом от выхода с Завода",
+        "en": "Unlock the door with the Factory emergency exit key",
+        "at": [66.83, -1.61, -29.32]
+      }
+    ],
+    "wiki": "https://escapefromtarkov.fandom.com/wiki/Factory",
+    "revid": 372702,
+    "checked": "2026-12-28"
+  },
+  {
+    "map": "factory",
+    "kind": "extract",
+    "name": "Med Tent Gate",
+    "steps": [
+      {
+        "icon": "key",
+        "ru": "Откройте дверь ключом от выхода с Завода",
+        "en": "Unlock the door with the Factory emergency exit key",
+        "at": [-19.08, 1.45, -48.57]
+      }
+    ],
+    "wiki": "https://escapefromtarkov.fandom.com/wiki/Factory",
+    "revid": 372702,
+    "checked": "2026-12-28"
+  },
+  {
+    "map": "factory",
+    "kind": "extract",
+    "name": "Smugglers' Passage",
+    "secret": true,
+    "steps": [
+      {
+        "icon": "note",
+        "ru": "Нужна записка с кодовым словом «Ковчег»",
+        "en": "You need the note with code word Ark"
+      }
+    ],
+    "wiki": "https://escapefromtarkov.fandom.com/wiki/Factory",
+    "revid": 372702,
+    "checked": "2026-12-28"
+  },
+  {
+    "map": "factory",
+    "kind": "transit",
+    "name": "the-lab",
+    "steps": [
+      {
+        "icon": "card",
+        "ru": "Нужна ключ-карта TerraGroup Labs, каждому своя",
+        "en": "You need a TerraGroup Labs access keycard, one per player"
+      }
+    ],
+    "facts": [
+      {
+        "ru": "Только для ЧВК.",
+        "en": "PMC only."
+      }
+    ],
+    "wiki": "https://escapefromtarkov.fandom.com/wiki/Factory",
+    "revid": 372702,
+    "checked": "2026-12-28"
+  },
+  {
+    "map": "woods",
+    "kind": "extract",
+    "name": "Bridge V-Ex",
+    "steps": [
+      {
+        "icon": "money",
+        "ru": "Заплатите рублями, каждый за себя",
+        "en": "Pay in roubles, each player for themselves"
+      }
+    ],
+    "facts": [
+      {
+        "ru": "Машина уезжает один раз за рейд, мест: 4.",
+        "en": "The car leaves once per raid and has 4 seats."
+      },
+      {
+        "ru": "Цена зависит от кармы Дикого. Машина бывает не в каждом рейде.",
+        "en": "The price depends on your Scav karma. The car is not there in every raid."
+      },
+      {
+        "ru": "Дальше машины не ходите: стреляют снайперы.",
+        "en": "Do not go past the car: snipers will shoot."
+      }
+    ],
+    "wiki": "https://escapefromtarkov.fandom.com/wiki/Woods",
+    "revid": 373457,
+    "checked": "2026-12-28"
+  },
+  {
+    "map": "woods",
+    "kind": "extract",
+    "name": "Friendship Bridge (Co-Op)",
+    "steps": [
+      {
+        "icon": "coop",
+        "ru": "Выходите вдвоём: один ЧВК и один Дикий",
+        "en": "Leave together: one PMC and one Scav"
+      }
+    ],
+    "wiki": "https://escapefromtarkov.fandom.com/wiki/Woods",
+    "revid": 373457,
+    "checked": "2026-12-28"
+  },
+  {
+    "map": "woods",
+    "kind": "extract",
+    "name": "Power Line Passage (Flare)",
+    "steps": [
+      {
+        "icon": "flare",
+        "ru": "Запустите зелёную ракету в небо в зоне сигнала",
+        "en": "Fire a green flare into the sky inside the signal area"
+      }
+    ],
+    "facts": [
+      {
+        "ru": "Подойдёт зелёная РСП-30 или зелёный патрон 26×75 мм из сигнального пистолета.",
+        "en": "Use a green RSP-30 or a green 26x75mm round from a signal pistol."
+      },
+      {
+        "ru": "В зоне сигнала внизу справа появится надпись. На собранную группу хватит одной ракеты.",
+        "en": "A note appears at the bottom right when you are inside the area. One flare is enough for a premade group."
+      }
+    ],
+    "wiki": "https://escapefromtarkov.fandom.com/wiki/Woods",
+    "revid": 373457,
+    "checked": "2026-12-28"
+  },
+  {
+    "map": "woods",
+    "kind": "extract",
+    "name": "Railway Bridge to Tarkov",
+    "secret": true,
+    "steps": [
+      {
+        "icon": "note",
+        "ru": "Нужна карта минных полей (Лес)",
+        "en": "You need the Minefield map (Woods)"
+      }
+    ],
+    "wiki": "https://escapefromtarkov.fandom.com/wiki/Woods",
+    "revid": 373457,
+    "checked": "2026-12-28"
+  },
+  {
+    "map": "woods",
+    "kind": "extract",
+    "name": "RUAF Gate",
+    "faction": "pmc",
+    "steps": [
+      {
+        "icon": "light",
+        "ru": "Открыт, только если на месте горит зелёный огонь",
+        "en": "Open only if a green flare is burning there"
+      }
+    ],
+    "wiki": "https://escapefromtarkov.fandom.com/wiki/Woods",
+    "revid": 373457,
+    "checked": "2026-12-28"
+  },
+  {
+    "map": "woods",
+    "kind": "extract",
+    "name": "ZB-016",
+    "faction": "pmc",
+    "steps": [
+      {
+        "icon": "light",
+        "ru": "Открыт, только если на месте горит зелёный огонь",
+        "en": "Open only if a green flare is burning there"
+      }
+    ],
+    "facts": [
+      {
+        "ru": "В сезонном PvP: открывается через 20 минут после начала рейда.",
+        "en": "Seasonal PvP: opens 20 minutes after the raid starts."
+      }
+    ],
+    "wiki": "https://escapefromtarkov.fandom.com/wiki/Woods",
+    "revid": 373457,
+    "checked": "2026-12-28"
+  },
+  {
+    "map": "woods",
+    "kind": "extract",
+    "name": "ZB-014",
+    "faction": "pmc",
+    "steps": [
+      {
+        "icon": "light",
+        "ru": "Открыт, только если на месте горит зелёный огонь",
+        "en": "Open only if a green flare is burning there"
+      },
+      {
+        "icon": "key",
+        "ru": "Откройте дверь ключом ЗБ-014",
+        "en": "Unlock the door with the ZB-014 key",
+        "at": [448.62, -13.27, 65.58]
+      }
+    ],
+    "wiki": "https://escapefromtarkov.fandom.com/wiki/Woods",
+    "revid": 373457,
+    "checked": "2026-12-28"
+  },
+  {
+    "map": "woods",
+    "kind": "extract",
+    "name": "UN Roadblock North",
+    "facts": [
+      {
+        "ru": "За ворота не ходите: стреляют снайперы.",
+        "en": "Do not go past the gate: snipers will shoot."
+      }
+    ],
+    "wiki": "https://escapefromtarkov.fandom.com/wiki/Woods",
+    "revid": 373457,
+    "checked": "2026-12-28"
+  },
+  {
+    "map": "woods",
+    "kind": "extract",
+    "name": "UN Roadblock South",
+    "facts": [
+      {
+        "ru": "За контейнеры не ходите: стреляют снайперы.",
+        "en": "Do not go past the containers: snipers will shoot."
+      },
+      {
+        "ru": "В сезонном PvP: здесь бойцы ООН. Стали их врагом: не выпустят.",
+        "en": "Seasonal PvP: held by UNTAR soldiers. If you are their enemy, you cannot leave here."
+      }
+    ],
+    "wiki": "https://escapefromtarkov.fandom.com/wiki/Woods",
+    "revid": 373457,
+    "checked": "2026-12-28"
+  },
+  {
+    "map": "woods",
+    "kind": "extract",
+    "name": "Village Ford",
+    "facts": [
+      {
+        "ru": "В сезонном PvP: нужен навык «Выносливость» 7 уровня.",
+        "en": "Seasonal PvP: requires Endurance skill level 7."
+      }
+    ],
+    "wiki": "https://escapefromtarkov.fandom.com/wiki/Woods",
+    "revid": 373457,
+    "checked": "2026-12-28"
+  },
+  {
+    "map": "woods",
+    "kind": "extract",
+    "name": "Abandoned UN Post",
+    "facts": [
+      {
+        "ru": "В сезонном PvP: выпустят только без рюкзака.",
+        "en": "Seasonal PvP: only without a backpack."
+      }
+    ],
+    "wiki": "https://escapefromtarkov.fandom.com/wiki/Woods",
+    "revid": 373457,
+    "checked": "2026-12-28"
+  },
+  {
+    "map": "woods",
+    "kind": "extract",
+    "name": "Outskirts",
+    "faction": "pmc",
+    "facts": [
+      {
+        "ru": "В сезонном PvP: нужен портативный GPS-навигатор.",
+        "en": "Seasonal PvP: requires the portable GPS navigator."
+      }
+    ],
+    "wiki": "https://escapefromtarkov.fandom.com/wiki/Woods",
+    "revid": 373457,
+    "checked": "2026-12-28"
+  },
+  {
+    "map": "woods",
+    "kind": "extract",
+    "name": "UN Bridge V-Ex",
+    "faction": "pmc",
+    "steps": [
+      {
+        "icon": "money",
+        "ru": "Заплатите евро, каждый за себя",
+        "en": "Pay in euros, each player for themselves"
+      }
+    ],
+    "facts": [
+      {
+        "ru": "Только в сезонном PvP. Репутацию Скупщика не даёт.",
+        "en": "Seasonal PvP only. Gives no Fence reputation."
+      }
+    ],
+    "wiki": "https://escapefromtarkov.fandom.com/wiki/Woods",
+    "revid": 373457,
+    "checked": "2026-12-28"
+  },
+  {
+    "map": "woods",
+    "kind": "transit",
+    "name": "end-of-the-line",
+    "steps": [
+      {
+        "icon": "note",
+        "ru": "Выполните квест «На поводу. В волчьей шкуре»",
+        "en": "Complete the quest The Guiding Hand - In Beast's Skin"
+      }
+    ],
+    "facts": [
+      {
+        "ru": "В группе достаточно одного, у кого переход открыт.",
+        "en": "One person in the group with access is enough."
+      }
+    ],
+    "wiki": "https://escapefromtarkov.fandom.com/wiki/Woods",
+    "revid": 373457,
+    "checked": "2026-12-28"
+  },
+  {
+    "map": "shoreline",
+    "kind": "extract",
+    "name": "Climber's Trail",
+    "steps": [
+      {
+        "icon": "climb",
+        "ru": "Возьмите ледоруб Red Rebel и моток паракорда",
+        "en": "Bring the Red Rebel ice pick and Paracord"
+      },
+      {
+        "icon": "armor",
+        "ru": "Снимите бронежилет",
+        "en": "Take off your body armor"
+      }
+    ],
+    "wiki": "https://escapefromtarkov.fandom.com/wiki/Shoreline",
+    "revid": 372696,
+    "checked": "2026-12-28"
+  },
+  {
+    "map": "shoreline",
+    "kind": "extract",
+    "name": "Mountain Bunker",
+    "secret": true,
+    "steps": [
+      {
+        "icon": "note",
+        "ru": "Нужна записка с кодовым словом «Пульс»",
+        "en": "You need the note with code word Heartbeat"
+      }
+    ],
+    "wiki": "https://escapefromtarkov.fandom.com/wiki/Shoreline",
+    "revid": 372696,
+    "checked": "2026-12-28"
+  },
+  {
+    "map": "shoreline",
+    "kind": "extract",
+    "name": "Pier Boat",
+    "faction": "pmc",
+    "steps": [
+      {
+        "icon": "light",
+        "ru": "Открыт, только если на месте горит зелёный огонь",
+        "en": "Open only if a green flare is burning there"
+      }
+    ],
+    "wiki": "https://escapefromtarkov.fandom.com/wiki/Shoreline",
+    "revid": 372696,
+    "checked": "2026-12-28"
+  },
+  {
+    "map": "shoreline",
+    "kind": "extract",
+    "name": "Road to North V-Ex",
+    "steps": [
+      {
+        "icon": "money",
+        "ru": "Заплатите рублями, каждый за себя",
+        "en": "Pay in roubles, each player for themselves"
+      }
+    ],
+    "facts": [
+      {
+        "ru": "Машина уезжает один раз за рейд, мест: 4.",
+        "en": "The car leaves once per raid and has 4 seats."
+      },
+      {
+        "ru": "Цена зависит от кармы Дикого.",
+        "en": "The price depends on your Scav karma."
+      },
+      {
+        "ru": "Дальше машины не ходите: стреляют снайперы.",
+        "en": "Do not go past the car: snipers will shoot."
+      }
+    ],
+    "wiki": "https://escapefromtarkov.fandom.com/wiki/Shoreline",
+    "revid": 372696,
+    "checked": "2026-12-28"
+  },
+  {
+    "map": "shoreline",
+    "kind": "extract",
+    "name": "Smugglers' Path (Co-op)",
+    "steps": [
+      {
+        "icon": "coop",
+        "ru": "Выходите вдвоём: один ЧВК и один Дикий",
+        "en": "Leave together: one PMC and one Scav"
+      }
+    ],
+    "wiki": "https://escapefromtarkov.fandom.com/wiki/Shoreline",
+    "revid": 372696,
+    "checked": "2026-12-28"
+  },
+  {
+    "map": "shoreline",
+    "kind": "transit",
+    "name": "icebreaker",
+    "steps": [
+      {
+        "icon": "item",
+        "ru": "Нужен набор «Судак-Тудак», каждому свой",
+        "en": "You need a Sudak-Tudak marine repair kit, one per player"
+      }
+    ],
+    "facts": [
+      {
+        "ru": "Открывается по сюжету, глава «Борей». Только для ЧВК, не больше 3 человек.",
+        "en": "Unlocked in the Boreas story chapter. PMC only, up to 3 players."
+      }
+    ],
+    "wiki": "https://escapefromtarkov.fandom.com/wiki/Shoreline",
+    "revid": 372696,
+    "checked": "2026-12-28"
+  },
+  {
+    "map": "shoreline",
+    "kind": "transit",
+    "name": "the-labyrinth",
+    "steps": [
+      {
+        "icon": "key",
+        "ru": "Откройте дверь ключом от помещения «ООО КНОССОС»",
+        "en": "Unlock the door with the Knossos LLC facility key",
+        "at": [-197.04, -5.96, -79.97]
+      },
+      {
+        "icon": "card",
+        "ru": "Нужна ключ-карта Labrys, каждому своя",
+        "en": "You need a Labrys access keycard, one per player"
+      }
+    ],
+    "facts": [
+      {
+        "ru": "Подвал западного крыла санатория. Только для ЧВК.",
+        "en": "Basement of the resort's west wing. PMC only."
+      }
+    ],
+    "wiki": "https://escapefromtarkov.fandom.com/wiki/Shoreline",
+    "revid": 372696,
+    "checked": "2026-12-28"
+  },
+  {
+    "map": "shoreline",
+    "kind": "transit",
+    "name": "terminal",
+    "steps": [
+      {
+        "icon": "clock",
+        "ru": "Открыт с 21:00 до 6:00 по времени рейда",
+        "en": "Open from 21:00 to 6:00 raid time"
+      },
+      {
+        "icon": "card",
+        "ru": "Покажите пропуск у переговорного устройства, иначе застрелят",
+        "en": "Show your pass at the intercom or you will be shot"
+      }
+    ],
+    "facts": [
+      {
+        "ru": "Подойдёт одно из четырёх, каждому своё: письмо Прапора на КПП; RFID-карта на неизвестное имя; RFID-карта с хеш-кодами Прапора; RFID-карта с хеш-кодами Кермана вместе с контейнером «Альфа-1» с уликами.",
+        "en": "Any one of these works, one per player: Prapor's letter for the port checkpoint; RFID keycard with unknown name; RFID keycard with Prapor's hash codes; RFID keycard with Mr. Kerman's hash codes together with the Alpha-1 container with evidence."
+      },
+      {
+        "ru": "Только для ЧВК.",
+        "en": "PMC only."
+      }
+    ],
+    "wiki": "https://escapefromtarkov.fandom.com/wiki/Shoreline",
+    "revid": 372696,
+    "checked": "2026-12-28"
+  },
+  {
+    "map": "shoreline",
+    "kind": "extract",
+    "name": "Tunnel",
+    "facts": [
+      {
+        "ru": "В сезонном PvP: нужен навык «Интеллект» 7 уровня.",
+        "en": "Seasonal PvP: requires Intellect skill level 7."
+      }
+    ],
+    "wiki": "https://escapefromtarkov.fandom.com/wiki/Shoreline",
+    "revid": 372696,
+    "checked": "2026-12-28"
+  },
+  {
+    "map": "shoreline",
+    "kind": "extract",
+    "name": "Path to Lighthouse",
+    "facts": [
+      {
+        "ru": "В сезонном PvP: нужен портативный GPS-навигатор.",
+        "en": "Seasonal PvP: requires the portable GPS navigator."
+      }
+    ],
+    "wiki": "https://escapefromtarkov.fandom.com/wiki/Shoreline",
+    "revid": 372696,
+    "checked": "2026-12-28"
+  },
+  {
+    "map": "shoreline",
+    "kind": "extract",
+    "name": "Railway Bridge",
+    "facts": [
+      {
+        "ru": "В сезонном PvP: открывается через 35 минут после начала рейда.",
+        "en": "Seasonal PvP: opens 35 minutes after the raid starts."
+      }
+    ],
+    "wiki": "https://escapefromtarkov.fandom.com/wiki/Shoreline",
+    "revid": 372696,
+    "checked": "2026-12-28"
+  },
+  {
+    "map": "shoreline",
+    "kind": "extract",
+    "name": "UN Checkpoint",
+    "facts": [
+      {
+        "ru": "В сезонном PvP: здесь бойцы ООН. Стали их врагом: не выпустят.",
+        "en": "Seasonal PvP: held by UNTAR soldiers. If you are their enemy, you cannot leave here."
+      }
+    ],
+    "wiki": "https://escapefromtarkov.fandom.com/wiki/Shoreline",
+    "revid": 372696,
+    "checked": "2026-12-28"
+  },
+  {
+    "map": "shoreline",
+    "kind": "extract",
+    "name": "UN Road to North V-Ex",
+    "faction": "pmc",
+    "steps": [
+      {
+        "icon": "money",
+        "ru": "Заплатите евро, каждый за себя",
+        "en": "Pay in euros, each player for themselves"
+      }
+    ],
+    "facts": [
+      {
+        "ru": "Только в сезонном PvP. Репутацию Скупщика не даёт.",
+        "en": "Seasonal PvP only. Gives no Fence reputation."
+      }
+    ],
+    "wiki": "https://escapefromtarkov.fandom.com/wiki/Shoreline",
+    "revid": 372696,
+    "checked": "2026-12-28"
+  },
+  {
+    "map": "interchange",
+    "kind": "extract",
+    "name": "Path to River (Flare)",
+    "steps": [
+      {
+        "icon": "flare",
+        "ru": "Запустите зелёную ракету в небо в зоне сигнала",
+        "en": "Fire a green flare into the sky inside the signal area"
+      }
+    ],
+    "facts": [
+      {
+        "ru": "Подойдёт зелёная РСП-30 или зелёный патрон 26×75 мм из сигнального пистолета.",
+        "en": "Use a green RSP-30 or a green 26x75mm round from a signal pistol."
+      },
+      {
+        "ru": "В зоне сигнала внизу справа появится надпись. На собранную группу хватит одной ракеты.",
+        "en": "A note appears at the bottom right when you are inside the area. One flare is enough for a premade group."
+      }
+    ],
+    "wiki": "https://escapefromtarkov.fandom.com/wiki/Interchange",
+    "revid": 372699,
+    "checked": "2026-12-28"
+  },
+  {
+    "map": "interchange",
+    "kind": "extract",
+    "name": "Power Station V-Ex",
+    "steps": [
+      {
+        "icon": "money",
+        "ru": "Заплатите рублями, каждый за себя",
+        "en": "Pay in roubles, each player for themselves"
+      }
+    ],
+    "facts": [
+      {
+        "ru": "Машина уезжает один раз за рейд, мест: 4.",
+        "en": "The car leaves once per raid and has 4 seats."
+      },
+      {
+        "ru": "Цена зависит от кармы Дикого. Машина бывает не в каждом рейде.",
+        "en": "The price depends on your Scav karma. The car is not there in every raid."
+      },
+      {
+        "ru": "Дальше машины не ходите: стреляют снайперы.",
+        "en": "Do not go past the car: snipers will shoot."
+      }
+    ],
+    "wiki": "https://escapefromtarkov.fandom.com/wiki/Interchange",
+    "revid": 372699,
+    "checked": "2026-12-28"
+  },
+  {
+    "map": "interchange",
+    "kind": "extract",
+    "name": "Scav Camp (Co-Op)",
+    "steps": [
+      {
+        "icon": "coop",
+        "ru": "Выходите вдвоём: один ЧВК и один Дикий",
+        "en": "Leave together: one PMC and one Scav"
+      }
+    ],
+    "wiki": "https://escapefromtarkov.fandom.com/wiki/Interchange",
+    "revid": 372699,
+    "checked": "2026-12-28"
+  },
+  {
+    "map": "interchange",
+    "kind": "extract",
+    "name": "Saferoom Exfil",
+    "steps": [
+      {
+        "icon": "lever",
+        "ru": "Включите питание на электростанции",
+        "en": "Turn on the power at the power station",
+        "at": [-201.11, 23.19, -357.83]
+      },
+      {
+        "icon": "water",
+        "ru": "Смойте писсуар в Burger Spot",
+        "en": "Flush the urinal in Burger Spot",
+        "at": [-51.55, 36.86, -125.44]
+      },
+      {
+        "icon": "card",
+        "ru": "Откройте дверь ключ-картой Объекта #11SR",
+        "en": "Open the door with the Object #11SR keycard",
+        "at": [-51.91, 22.29, 45.84]
+      }
+    ],
+    "facts": [
+      {
+        "ru": "Внутри закройте дверь кнопкой рядом с ней. Выход срабатывает один раз за рейд.",
+        "en": "Close the door from the inside with the button next to it. Works once per raid."
+      }
+    ],
+    "wiki": "https://escapefromtarkov.fandom.com/wiki/Interchange",
+    "revid": 372699,
+    "checked": "2026-12-28"
+  },
+  {
+    "map": "interchange",
+    "kind": "extract",
+    "name": "Railway Exfil",
+    "faction": "pmc",
+    "facts": [
+      {
+        "ru": "В сезонном PvP: открывается через 25 минут после начала рейда.",
+        "en": "Seasonal PvP: opens 25 minutes after the raid starts."
+      }
+    ],
+    "wiki": "https://escapefromtarkov.fandom.com/wiki/Interchange",
+    "revid": 372699,
+    "checked": "2026-12-28"
+  },
+  {
+    "map": "interchange",
+    "kind": "extract",
+    "name": "Exit to Railway",
+    "facts": [
+      {
+        "ru": "В сезонном PvP: нужен навык «Сила» 7 уровня.",
+        "en": "Seasonal PvP: requires Strength skill level 7."
+      }
+    ],
+    "wiki": "https://escapefromtarkov.fandom.com/wiki/Interchange",
+    "revid": 372699,
+    "checked": "2026-12-28"
+  },
+  {
+    "map": "interchange",
+    "kind": "extract",
+    "name": "UN Checkpoint",
+    "facts": [
+      {
+        "ru": "В сезонном PvP: здесь бойцы ООН. Стали их врагом: не выпустят.",
+        "en": "Seasonal PvP: held by UNTAR soldiers. If you are their enemy, you cannot leave here."
+      }
+    ],
+    "wiki": "https://escapefromtarkov.fandom.com/wiki/Interchange",
+    "revid": 372699,
+    "checked": "2026-12-28"
+  },
+  {
+    "map": "interchange",
+    "kind": "extract",
+    "name": "UN Power Station V-Ex",
+    "faction": "pmc",
+    "steps": [
+      {
+        "icon": "money",
+        "ru": "Заплатите евро, каждый за себя",
+        "en": "Pay in euros, each player for themselves"
+      }
+    ],
+    "facts": [
+      {
+        "ru": "Только в сезонном PvP. Репутацию Скупщика не даёт.",
+        "en": "Seasonal PvP only. Gives no Fence reputation."
+      }
+    ],
+    "wiki": "https://escapefromtarkov.fandom.com/wiki/Interchange",
+    "revid": 372699,
+    "checked": "2026-12-28"
+  },
+  {
+    "map": "reserve",
+    "kind": "extract",
+    "name": "Armored Train",
+    "steps": [
+      {
+        "icon": "train",
+        "ru": "Приходит, когда до конца рейда 16–12 минут",
+        "en": "Arrives with 16–12 minutes left in the raid"
+      }
+    ],
+    "facts": [
+      {
+        "ru": "Стоит 7 минут и уезжает один раз. За минуту до отхода один гудок.",
+        "en": "Stays for 7 minutes and leaves once. One honk a minute before departure."
+      },
+      {
+        "ru": "К его приходу у путей могут появиться Рейдеры.",
+        "en": "Raiders may show up at the train yard around its arrival."
+      }
+    ],
+    "wiki": "https://escapefromtarkov.fandom.com/wiki/Reserve",
+    "revid": 372697,
+    "checked": "2026-12-28"
+  },
+  {
+    "map": "reserve",
+    "kind": "extract",
+    "name": "Bunker Hermetic Door",
+    "steps": [
+      {
+        "icon": "lever",
+        "ru": "Включите рычаг в будке к западу от казармы «Белая пешка»",
+        "en": "Pull the lever in the shack west of the white pawn barracks",
+        "at": [-60.76, -5.55, 78.23]
+      }
+    ],
+    "facts": [
+      {
+        "ru": "Дверь открыта 4 минуты, всё это время воет сирена. Могут прийти Рейдеры.",
+        "en": "The door stays open for 4 minutes while a siren wails. Raiders may come."
+      }
+    ],
+    "wiki": "https://escapefromtarkov.fandom.com/wiki/Reserve",
+    "revid": 372697,
+    "checked": "2026-12-28"
+  },
+  {
+    "map": "reserve",
+    "kind": "extract",
+    "name": "Cliff Descent",
+    "steps": [
+      {
+        "icon": "climb",
+        "ru": "Возьмите ледоруб Red Rebel и моток паракорда",
+        "en": "Bring the Red Rebel ice pick and Paracord"
+      },
+      {
+        "icon": "armor",
+        "ru": "Снимите бронежилет",
+        "en": "Take off your body armor"
+      }
+    ],
+    "wiki": "https://escapefromtarkov.fandom.com/wiki/Reserve",
+    "revid": 372697,
+    "checked": "2026-12-28"
+  },
+  {
+    "map": "reserve",
+    "kind": "extract",
+    "name": "D-2",
+    "steps": [
+      {
+        "icon": "lever",
+        "ru": "Включите питание рычагом в бункере",
+        "en": "Turn on the power with the lever in the bunker",
+        "at": [-117.18, -12.95, 22.67]
+      },
+      {
+        "icon": "button",
+        "ru": "Нажмите кнопку на стене у двери",
+        "en": "Press the button on the wall next to the door",
+        "at": [-117.45, -16.98, 168.55]
+      }
+    ],
+    "facts": [
+      {
+        "ru": "После рычага в бункере могут появиться Рейдеры.",
+        "en": "Raiders may appear in the bunker after you pull the lever."
+      }
+    ],
+    "wiki": "https://escapefromtarkov.fandom.com/wiki/Reserve",
+    "revid": 372697,
+    "checked": "2026-12-28"
+  },
+  {
+    "map": "reserve",
+    "kind": "extract",
+    "name": "Exit to Woods",
+    "secret": true,
+    "steps": [
+      {
+        "icon": "note",
+        "ru": "Нужна карта минных полей (Резерв)",
+        "en": "You need the Minefield map (Reserve)"
+      }
+    ],
+    "wiki": "https://escapefromtarkov.fandom.com/wiki/Reserve",
+    "revid": 372697,
+    "checked": "2026-12-28"
+  },
+  {
+    "map": "reserve",
+    "kind": "extract",
+    "name": "Scav Lands (Co-Op)",
+    "steps": [
+      {
+        "icon": "coop",
+        "ru": "Выходите вдвоём: один ЧВК и один Дикий",
+        "en": "Leave together: one PMC and one Scav"
+      }
+    ],
+    "wiki": "https://escapefromtarkov.fandom.com/wiki/Reserve",
+    "revid": 372697,
+    "checked": "2026-12-28"
+  },
+  {
+    "map": "reserve",
+    "kind": "extract",
+    "name": "Sewer Manhole",
+    "steps": [
+      {
+        "icon": "backpack",
+        "ru": "Снимите рюкзак",
+        "en": "Take off your backpack"
+      }
+    ],
+    "wiki": "https://escapefromtarkov.fandom.com/wiki/Reserve",
+    "revid": 372697,
+    "checked": "2026-12-28"
+  },
+  {
+    "map": "lighthouse",
+    "kind": "extract",
+    "name": "Armored Train",
+    "steps": [
+      {
+        "icon": "train",
+        "ru": "Приходит ближе к концу рейда",
+        "en": "Arrives towards the end of the raid"
+      }
+    ],
+    "facts": [
+      {
+        "ru": "Стоит 7 минут. Два гудка: пришёл, один: уедет через минуту.",
+        "en": "Stays for 7 minutes. Two honks: it is here, one honk: it leaves in a minute."
+      }
+    ],
+    "wiki": "https://escapefromtarkov.fandom.com/wiki/Lighthouse",
+    "revid": 372698,
+    "checked": "2026-12-28"
+  },
+  {
+    "map": "lighthouse",
+    "kind": "extract",
+    "name": "Mountain Pass",
+    "steps": [
+      {
+        "icon": "climb",
+        "ru": "Возьмите ледоруб Red Rebel и моток паракорда",
+        "en": "Bring the Red Rebel ice pick and Paracord"
+      },
+      {
+        "icon": "armor",
+        "ru": "Снимите бронежилет",
+        "en": "Take off your body armor"
+      }
+    ],
+    "wiki": "https://escapefromtarkov.fandom.com/wiki/Lighthouse",
+    "revid": 372698,
+    "checked": "2026-12-28"
+  },
+  {
+    "map": "lighthouse",
+    "kind": "extract",
+    "name": "Passage by the Lake",
+    "secret": true,
+    "steps": [
+      {
+        "icon": "note",
+        "ru": "Нужна карта минных полей (Маяк)",
+        "en": "You need the Minefield map (Lighthouse)"
+      }
+    ],
+    "wiki": "https://escapefromtarkov.fandom.com/wiki/Lighthouse",
+    "revid": 372698,
+    "checked": "2026-12-28"
+  },
+  {
+    "map": "lighthouse",
+    "kind": "extract",
+    "name": "Side Tunnel (Co-Op)",
+    "steps": [
+      {
+        "icon": "coop",
+        "ru": "Выходите вдвоём: один ЧВК и один Дикий",
+        "en": "Leave together: one PMC and one Scav"
+      }
+    ],
+    "facts": [
+      {
+        "ru": "Выход в комнате слева сразу после входа в тоннель.",
+        "en": "The exit is in the room on the left right after you enter the tunnel."
+      }
+    ],
+    "wiki": "https://escapefromtarkov.fandom.com/wiki/Lighthouse",
+    "revid": 372698,
+    "checked": "2026-12-28"
+  },
+  {
+    "map": "lighthouse",
+    "kind": "transit",
+    "name": "icebreaker",
+    "steps": [
+      {
+        "icon": "item",
+        "ru": "Нужен набор «Судак-Тудак», каждому свой",
+        "en": "You need a Sudak-Tudak marine repair kit, one per player"
+      }
+    ],
+    "facts": [
+      {
+        "ru": "Открывается по сюжету, глава «Борей». Только для ЧВК, не больше 3 человек.",
+        "en": "Unlocked in the Boreas story chapter. PMC only, up to 3 players."
+      }
+    ],
+    "wiki": "https://escapefromtarkov.fandom.com/wiki/Lighthouse",
+    "revid": 372698,
+    "checked": "2026-12-28"
+  },
+  {
+    "map": "lighthouse",
+    "kind": "extract",
+    "name": "Path to Shoreline",
+    "faction": "pmc",
+    "facts": [
+      {
+        "ru": "В сезонном PvP: выпустят только без рюкзака.",
+        "en": "Seasonal PvP: only without a backpack."
+      }
+    ],
+    "wiki": "https://escapefromtarkov.fandom.com/wiki/Lighthouse",
+    "revid": 372698,
+    "checked": "2026-12-28"
+  },
+  {
+    "map": "lighthouse",
+    "kind": "extract",
+    "name": "Passage to Shoreline",
+    "facts": [
+      {
+        "ru": "В сезонном PvP: выпустят только без рюкзака.",
+        "en": "Seasonal PvP: only without a backpack."
+      }
+    ],
+    "wiki": "https://escapefromtarkov.fandom.com/wiki/Lighthouse",
+    "revid": 372698,
+    "checked": "2026-12-28"
+  },
+  {
+    "map": "streets-of-tarkov",
+    "kind": "extract",
+    "name": "Courtyard",
+    "faction": "pmc",
+    "steps": [
+      {
+        "icon": "light",
+        "ru": "Открыт, только если на месте горит зелёный огонь",
+        "en": "Open only if a green flare is burning there"
+      }
+    ],
+    "wiki": "https://escapefromtarkov.fandom.com/wiki/Streets_of_Tarkov",
+    "revid": 372695,
+    "checked": "2026-12-28"
+  },
+  {
+    "map": "streets-of-tarkov",
+    "kind": "extract",
+    "name": "Klimov Street (Flare)",
+    "steps": [
+      {
+        "icon": "flare",
+        "ru": "Запустите зелёную ракету в небо в зоне сигнала",
+        "en": "Fire a green flare into the sky inside the signal area"
+      }
+    ],
+    "facts": [
+      {
+        "ru": "Подойдёт зелёная РСП-30 или зелёный патрон 26×75 мм из сигнального пистолета.",
+        "en": "Use a green RSP-30 or a green 26x75mm round from a signal pistol."
+      },
+      {
+        "ru": "В зоне сигнала внизу справа появится надпись. На собранную группу хватит одной ракеты.",
+        "en": "A note appears at the bottom right when you are inside the area. One flare is enough for a premade group."
+      }
+    ],
+    "wiki": "https://escapefromtarkov.fandom.com/wiki/Streets_of_Tarkov",
+    "revid": 372695,
+    "checked": "2026-12-28"
+  },
+  {
+    "map": "streets-of-tarkov",
+    "kind": "extract",
+    "name": "Pinewood Basement (Co-Op)",
+    "steps": [
+      {
+        "icon": "coop",
+        "ru": "Выходите вдвоём: один ЧВК и один Дикий",
+        "en": "Leave together: one PMC and one Scav"
+      }
+    ],
+    "wiki": "https://escapefromtarkov.fandom.com/wiki/Streets_of_Tarkov",
+    "revid": 372695,
+    "checked": "2026-12-28"
+  },
+  {
+    "map": "streets-of-tarkov",
+    "kind": "extract",
+    "name": "Primorsky Ave Taxi V-Ex",
+    "steps": [
+      {
+        "icon": "money",
+        "ru": "Заплатите рублями, каждый за себя",
+        "en": "Pay in roubles, each player for themselves"
+      }
+    ],
+    "facts": [
+      {
+        "ru": "Машина уезжает один раз за рейд, мест: 4.",
+        "en": "The car leaves once per raid and has 4 seats."
+      },
+      {
+        "ru": "Цена зависит от кармы Дикого. Машина бывает не в каждом рейде.",
+        "en": "The price depends on your Scav karma. The car is not there in every raid."
+      },
+      {
+        "ru": "Дальше машины не ходите: стреляют снайперы.",
+        "en": "Do not go past the car: snipers will shoot."
+      }
+    ],
+    "wiki": "https://escapefromtarkov.fandom.com/wiki/Streets_of_Tarkov",
+    "revid": 372695,
+    "checked": "2026-12-28"
+  },
+  {
+    "map": "streets-of-tarkov",
+    "kind": "extract",
+    "name": "Smugglers' Basement",
+    "secret": true,
+    "steps": [
+      {
+        "icon": "note",
+        "ru": "Нужна записка с кодовым словом «Оникс»",
+        "en": "You need the note with code word Onyx"
+      }
+    ],
+    "wiki": "https://escapefromtarkov.fandom.com/wiki/Streets_of_Tarkov",
+    "revid": 372695,
+    "checked": "2026-12-28"
+  },
+  {
+    "map": "streets-of-tarkov",
+    "kind": "extract",
+    "name": "Stylobate Building Elevator",
+    "facts": [
+      {
+        "ru": "Третий этаж ресторана Beluga, за баром.",
+        "en": "Third floor of the Beluga restaurant, behind the bar."
+      }
+    ],
+    "wiki": "https://escapefromtarkov.fandom.com/wiki/Streets_of_Tarkov",
+    "revid": 372695,
+    "checked": "2026-12-28"
+  },
+  {
+    "map": "streets-of-tarkov",
+    "kind": "transit",
+    "name": "the-lab",
+    "steps": [
+      {
+        "icon": "card",
+        "ru": "Нужна ключ-карта TerraGroup Labs, каждому своя",
+        "en": "You need a TerraGroup Labs access keycard, one per player"
+      }
+    ],
+    "facts": [
+      {
+        "ru": "Только для ЧВК.",
+        "en": "PMC only."
+      }
+    ],
+    "wiki": "https://escapefromtarkov.fandom.com/wiki/Streets_of_Tarkov",
+    "revid": 372695,
+    "checked": "2026-12-28"
+  },
+  {
+    "map": "streets-of-tarkov",
+    "kind": "extract",
+    "name": "UN Expo Checkpoint",
+    "facts": [
+      {
+        "ru": "В сезонном PvP: здесь бойцы ООН. Стали их врагом: не выпустят.",
+        "en": "Seasonal PvP: held by UNTAR soldiers. If you are their enemy, you cannot leave here."
+      }
+    ],
+    "wiki": "https://escapefromtarkov.fandom.com/wiki/Streets_of_Tarkov",
+    "revid": 372695,
+    "checked": "2026-12-28"
+  },
+  {
+    "map": "streets-of-tarkov",
+    "kind": "extract",
+    "name": "Crash Site",
+    "facts": [
+      {
+        "ru": "В сезонном PvP: открывается через 25 минут после начала рейда.",
+        "en": "Seasonal PvP: opens 25 minutes after the raid starts."
+      }
+    ],
+    "wiki": "https://escapefromtarkov.fandom.com/wiki/Streets_of_Tarkov",
+    "revid": 372695,
+    "checked": "2026-12-28"
+  },
+  {
+    "map": "streets-of-tarkov",
+    "kind": "extract",
+    "name": "Sewer River",
+    "facts": [
+      {
+        "ru": "В сезонном PvP: выпустят только без рюкзака.",
+        "en": "Seasonal PvP: only without a backpack."
+      }
+    ],
+    "wiki": "https://escapefromtarkov.fandom.com/wiki/Streets_of_Tarkov",
+    "revid": 372695,
+    "checked": "2026-12-28"
+  },
+  {
+    "map": "streets-of-tarkov",
+    "kind": "extract",
+    "name": "UN Primorsky V-Ex",
+    "faction": "pmc",
+    "steps": [
+      {
+        "icon": "money",
+        "ru": "Заплатите евро, каждый за себя",
+        "en": "Pay in euros, each player for themselves"
+      }
+    ],
+    "facts": [
+      {
+        "ru": "Только в сезонном PvP. Репутацию Скупщика не даёт.",
+        "en": "Seasonal PvP only. Gives no Fence reputation."
+      }
+    ],
+    "wiki": "https://escapefromtarkov.fandom.com/wiki/Streets_of_Tarkov",
+    "revid": 372695,
+    "checked": "2026-12-28"
+  },
+  {
+    "map": "ground-zero",
+    "kind": "extract",
+    "name": "Mira Ave (Flare)",
+    "steps": [
+      {
+        "icon": "flare",
+        "ru": "Запустите зелёную ракету в небо в зоне сигнала",
+        "en": "Fire a green flare into the sky inside the signal area"
+      }
+    ],
+    "facts": [
+      {
+        "ru": "Подойдёт зелёная РСП-30 или зелёный патрон 26×75 мм из сигнального пистолета.",
+        "en": "Use a green RSP-30 or a green 26x75mm round from a signal pistol."
+      },
+      {
+        "ru": "В зоне сигнала внизу справа появится надпись. На собранную группу хватит одной ракеты.",
+        "en": "A note appears at the bottom right when you are inside the area. One flare is enough for a premade group."
+      },
+      {
+        "ru": "Одна ракета всегда есть у тела Дикого рядом с жёлтым автобусом у выхода.",
+        "en": "There is always one flare on the dead Scav by the yellow bus near the exit."
+      }
+    ],
+    "wiki": "https://escapefromtarkov.fandom.com/wiki/Ground_Zero",
+    "revid": 372701,
+    "checked": "2026-12-28"
+  },
+  {
+    "map": "ground-zero",
+    "kind": "extract",
+    "name": "Police Cordon V-Ex",
+    "steps": [
+      {
+        "icon": "money",
+        "ru": "Заплатите рублями, каждый за себя",
+        "en": "Pay in roubles, each player for themselves"
+      }
+    ],
+    "facts": [
+      {
+        "ru": "Машина уезжает один раз за рейд, мест: 4.",
+        "en": "The car leaves once per raid and has 4 seats."
+      },
+      {
+        "ru": "Цена зависит от кармы Дикого.",
+        "en": "The price depends on your Scav karma."
+      },
+      {
+        "ru": "Дальше машины не ходите: стреляют снайперы.",
+        "en": "Do not go past the car: snipers will shoot."
+      }
+    ],
+    "wiki": "https://escapefromtarkov.fandom.com/wiki/Ground_Zero",
+    "revid": 372701,
+    "checked": "2026-12-28"
+  },
+  {
+    "map": "ground-zero",
+    "kind": "extract",
+    "name": "Scav Checkpoint (Co-op)",
+    "steps": [
+      {
+        "icon": "coop",
+        "ru": "Выходите вдвоём: один ЧВК и один Дикий",
+        "en": "Leave together: one PMC and one Scav"
+      }
+    ],
+    "wiki": "https://escapefromtarkov.fandom.com/wiki/Ground_Zero",
+    "revid": 372701,
+    "checked": "2026-12-28"
+  },
+  {
+    "map": "ground-zero",
+    "kind": "extract",
+    "name": "Tartowers Sales Office",
+    "secret": true,
+    "steps": [
+      {
+        "icon": "note",
+        "ru": "Нужна записка с кодовым словом «Адаптация»",
+        "en": "You need the note with code word Adaptation"
+      }
+    ],
+    "wiki": "https://escapefromtarkov.fandom.com/wiki/Ground_Zero",
+    "revid": 372701,
+    "checked": "2026-12-28"
+  },
+  {
+    "map": "ground-zero",
+    "kind": "extract",
+    "name": "Emercom Checkpoint",
+    "facts": [
+      {
+        "ru": "В сезонном PvP: открывается через 15 минут после начала рейда.",
+        "en": "Seasonal PvP: opens 15 minutes after the raid starts."
+      }
+    ],
+    "wiki": "https://escapefromtarkov.fandom.com/wiki/Ground_Zero",
+    "revid": 372701,
+    "checked": "2026-12-28"
+  },
+  {
+    "map": "ground-zero",
+    "kind": "extract",
+    "name": "Meat Truck Hatch",
+    "facts": [
+      {
+        "ru": "В сезонном PvP: выпустят только без рюкзака.",
+        "en": "Seasonal PvP: only without a backpack."
+      }
+    ],
+    "wiki": "https://escapefromtarkov.fandom.com/wiki/Ground_Zero",
+    "revid": 372701,
+    "checked": "2026-12-28"
+  },
+  {
+    "map": "ground-zero",
+    "kind": "extract",
+    "name": "UN Police Cordon V-Ex",
+    "faction": "pmc",
+    "steps": [
+      {
+        "icon": "money",
+        "ru": "Заплатите евро, каждый за себя",
+        "en": "Pay in euros, each player for themselves"
+      }
+    ],
+    "facts": [
+      {
+        "ru": "Только в сезонном PvP. Репутацию Скупщика не даёт.",
+        "en": "Seasonal PvP only. Gives no Fence reputation."
+      }
+    ],
+    "wiki": "https://escapefromtarkov.fandom.com/wiki/Ground_Zero",
+    "revid": 372701,
+    "checked": "2026-12-28"
+  },
+  {
+    "map": "the-lab",
+    "kind": "extract",
+    "name": "Cargo Elevator",
+    "steps": [
+      {
+        "icon": "lever",
+        "ru": "Включите питание в подвале, комната G1",
+        "en": "Restore the power in the basement, room G1",
+        "at": [-121.01, -2.84, -353.55]
+      }
+    ],
+    "facts": [
+      {
+        "ru": "Срабатывает один раз за рейд.",
+        "en": "Works once per raid."
+      },
+      {
+        "ru": "Могут прийти Рейдеры.",
+        "en": "Raiders may come."
+      }
+    ],
+    "wiki": "https://escapefromtarkov.fandom.com/wiki/The_Lab",
+    "revid": 372694,
+    "checked": "2026-12-28"
+  },
+  {
+    "map": "the-lab",
+    "kind": "extract",
+    "name": "Main Elevator",
+    "steps": [
+      {
+        "icon": "lever",
+        "ru": "Включите питание в подвале напротив комнаты R4",
+        "en": "Restore the power in the basement, opposite room R4",
+        "at": [-271.44, -2.38, -366.1]
+      }
+    ],
+    "facts": [
+      {
+        "ru": "Могут прийти Рейдеры.",
+        "en": "Raiders may come."
+      }
+    ],
+    "wiki": "https://escapefromtarkov.fandom.com/wiki/The_Lab",
+    "revid": 372694,
+    "checked": "2026-12-28"
+  },
+  {
+    "map": "the-lab",
+    "kind": "extract",
+    "name": "Medical Block Elevator",
+    "steps": [
+      {
+        "icon": "lever",
+        "ru": "Включите питание в подвале, комната G6",
+        "en": "Restore the power in the basement, room G6",
+        "at": [-124.76, -2.32, -313.81]
+      }
+    ],
+    "facts": [
+      {
+        "ru": "Могут прийти Рейдеры.",
+        "en": "Raiders may come."
+      }
+    ],
+    "wiki": "https://escapefromtarkov.fandom.com/wiki/The_Lab",
+    "revid": 372694,
+    "checked": "2026-12-28"
+  },
+  {
+    "map": "the-lab",
+    "kind": "extract",
+    "name": "Hangar Gate",
+    "steps": [
+      {
+        "icon": "button",
+        "ru": "Откройте ворота из кабины B24, второй этаж ангара",
+        "en": "Open the gate from cabin B24, second floor of the hangar",
+        "at": [-170.18, 5.19, -281.51]
+      }
+    ],
+    "facts": [
+      {
+        "ru": "Могут прийти Рейдеры.",
+        "en": "Raiders may come."
+      }
+    ],
+    "wiki": "https://escapefromtarkov.fandom.com/wiki/The_Lab",
+    "revid": 372694,
+    "checked": "2026-12-28"
+  },
+  {
+    "map": "the-lab",
+    "kind": "extract",
+    "name": "Parking Gate",
+    "steps": [
+      {
+        "icon": "button",
+        "ru": "Откройте ворота из комнаты Y21 на втором этаже, рядом с R22",
+        "en": "Open the gate from room Y21 on the second floor, next to R22",
+        "at": [-243.44, 5.08, -382.51]
+      }
+    ],
+    "facts": [
+      {
+        "ru": "Могут прийти Рейдеры.",
+        "en": "Raiders may come."
+      }
+    ],
+    "wiki": "https://escapefromtarkov.fandom.com/wiki/The_Lab",
+    "revid": 372694,
+    "checked": "2026-12-28"
+  },
+  {
+    "map": "the-lab",
+    "kind": "extract",
+    "name": "Sewage Conduit",
+    "steps": [
+      {
+        "icon": "water",
+        "ru": "Спустите воду: рычаг в этой же комнате B1",
+        "en": "Drain the water: the switch is in the same room, B1",
+        "at": [-136.76, -2.83, -254.51]
+      }
+    ],
+    "facts": [
+      {
+        "ru": "Вода уходит не сразу, подождите.",
+        "en": "The water takes a while to drain."
+      }
+    ],
+    "wiki": "https://escapefromtarkov.fandom.com/wiki/The_Lab",
+    "revid": 372694,
+    "checked": "2026-12-28"
+  },
+  {
+    "map": "the-lab",
+    "kind": "extract",
+    "name": "Ventilation Shaft",
+    "steps": [
+      {
+        "icon": "backpack",
+        "ru": "Снимите рюкзак",
+        "en": "Take off your backpack"
+      }
+    ],
+    "wiki": "https://escapefromtarkov.fandom.com/wiki/The_Lab",
+    "revid": 372694,
+    "checked": "2026-12-28"
+  },
+  {
+    "map": "the-labyrinth",
+    "kind": "extract",
+    "name": "The Way Up",
+    "steps": [
+      {
+        "icon": "clock",
+        "ru": "Откроется через 15 минут после начала рейда",
+        "en": "Opens 15 minutes after the raid starts"
+      }
+    ],
+    "facts": [
+      {
+        "ru": "Когда откроется, будет слышно дверь.",
+        "en": "You will hear a door when it opens."
+      }
+    ],
+    "wiki": "https://escapefromtarkov.fandom.com/wiki/The_Labyrinth",
+    "revid": 372693,
+    "checked": "2026-12-28"
+  },
+  {
+    "map": "the-labyrinth",
+    "kind": "extract",
+    "name": "Ariadne's Path",
+    "steps": [
+      {
+        "icon": "key",
+        "ru": "Нужен ключ с меткой Ариадны",
+        "en": "You need the Ariadne symbol key"
+      }
+    ],
+    "wiki": "https://escapefromtarkov.fandom.com/wiki/The_Labyrinth",
+    "revid": 372693,
+    "checked": "2026-12-28"
+  },
+  {
+    "map": "icebreaker",
+    "kind": "extract",
+    "name": "Helicopter",
+    "facts": [
+      {
+        "ru": "Подойдёт зелёная РСП-30 или зелёный патрон 26×75 мм из сигнального пистолета.",
+        "en": "Use a green RSP-30 or a green 26x75mm round from a signal pistol."
+      },
+      {
+        "ru": "В зоне сигнала внизу справа появится надпись. Вертолёт прилетит не сразу.",
+        "en": "A note appears at the bottom right when you are inside the area. The helicopter takes a while to arrive."
+      }
+    ],
+    "steps": [
+      {
+        "icon": "flare",
+        "ru": "Запустите зелёную ракету в небо в зоне сигнала",
+        "en": "Fire a green flare into the sky inside the signal area"
+      },
+      {
+        "icon": "money",
+        "ru": "Заплатите 2400 евро, каждый за себя",
+        "en": "Pay 2,400 euros, each player for themselves"
+      }
+    ],
+    "wiki": "https://escapefromtarkov.fandom.com/wiki/Icebreaker",
+    "revid": 372700,
+    "checked": "2026-12-28"
+  },
+  {
+    "map": "terminal",
+    "kind": "map",
+    "name": "Zubr Boat",
+    "steps": [
+      {
+        "icon": "boat",
+        "ru": "Выход один: катер «Зубр» в конце пирса",
+        "en": "There is one exit: the Zubr boat at the end of the pier"
+      },
+      {
+        "icon": "key",
+        "ru": "Нужен ключ от двери к пирсу",
+        "en": "You need the Pier door key"
+      }
+    ],
+    "facts": [
+      {
+        "ru": "После открытия двери к пирсу у всех в рейде есть 3 минуты, потом выход закрывается. Только для ЧВК.",
+        "en": "Once the door to the pier opens, everyone in the raid has 3 minutes, then the exit closes. PMC only."
+      }
+    ],
+    "wiki": "https://escapefromtarkov.fandom.com/wiki/Terminal",
+    "revid": 372218,
+    "checked": "2026-12-28"
+  },
+  {
+    "map": "*",
+    "kind": "transit",
+    "name": "*",
+    "facts": [
+      {
+        "ru": "Переход открывается через минуту после начала рейда.",
+        "en": "The transit opens one minute after the raid starts."
+      }
+    ],
+    "wiki": "https://escapefromtarkov.fandom.com/wiki/Transits",
+    "revid": 357992,
+    "checked": "2026-12-24"
+  },
+  {
+    "map": "end-of-the-line",
+    "kind": "extract",
+    "name": "Flooded Basement",
+    "steps": [
+      {
+        "icon": "lever",
+        "ru": "Откачайте воду в рубке управления станцией",
+        "en": "Drain the water in the train station control room"
+      },
+      {
+        "icon": "backpack",
+        "ru": "Выходите без рюкзака",
+        "en": "Leave without a backpack"
+      }
+    ],
+    "facts": [
+      {
+        "ru": "Внизу лестницы в маленьком тоннеле, вход из угла грузовой зоны.",
+        "en": "At the bottom of the stairs in a small tunnel, entered from a corner of the truck area."
+      }
+    ],
+    "wiki": "https://escapefromtarkov.fandom.com/wiki/End_of_the_Line",
+    "revid": 373456,
+    "checked": "2026-12-28"
+  },
+  {
+    "map": "end-of-the-line",
+    "kind": "extract",
+    "name": "Povodyr's Path",
+    "steps": [
+      {
+        "icon": "note",
+        "ru": "Нужна Схема Поводыря",
+        "en": "You need Povodyr's map"
+      }
+    ],
+    "facts": [
+      {
+        "ru": "Наверху средней лестницы, у приставной лестницы.",
+        "en": "At the top of the middle staircase, by the ladder."
+      }
+    ],
+    "wiki": "https://escapefromtarkov.fandom.com/wiki/End_of_the_Line",
+    "revid": 373456,
+    "checked": "2026-12-28"
+  }
+]

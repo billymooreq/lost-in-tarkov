@@ -1,0 +1,114 @@
+{
+ "sections": [
+  { "id": "loot", "ru": "Лут", "en": "Loot", "kinds": [
+   { "id": "top", "ru": "Топ лут", "en": "Top loot", "sign": "various-loot", "cats": ["s17", "s36", "s47", "s48", "s50", "s62", "s66", "s72", "s83", "s84", "s86", "s87", "s88", "s91", "s92", "s95", "s127", "s129", "s135", "s145"] },
+   { "id": "marked", "ru": "Меченые комнаты", "en": "Marked rooms", "sign": "marked-room", "cats": ["s53", "s85", "s89", "s90", "s99", "s100", "s101"] },
+   { "id": "figures", "ru": "Фигурки", "en": "Figurines", "sign": "tarko-fig", "cats": ["s118", "s147", "s159", "s160", "s161", "s162", "s163", "s164", "s165", "s168", "s169", "s170", "s171", "s173"] },
+   { "id": "rare", "ru": "Редкое оружие и броня", "en": "Rare weapons and armor", "sign": "dvl", "cats": ["s40", "s44", "s45", "s77", "s96", "s109", "s134"] },
+   { "id": "s3" }, { "id": "s71", "ru": "Ценности в камерах хранения" }, { "id": "s4" }, { "id": "s15" }, { "id": "s14" }, { "id": "s102" }, { "id": "s35", "ru": "LEDX", "en": "LEDX" }, { "id": "s24", "ru": "Флешки" },
+   { "id": "s18", "ru": "Медикаменты" }, { "id": "s67" }, { "id": "s16" }, { "id": "s20" }, { "id": "s19" }, { "id": "s28" }, { "id": "s25", "ru": "Горюче-смазочные" }, { "id": "s26" }, { "id": "s38", "ru": "Присадка к топливу" },
+   { "id": "s11" }, { "id": "s60", "ru": "Танковые аккумуляторы", "en": "Tank batteries" }, { "id": "s61" }, { "id": "s37" }, { "id": "s58", "ru": "ФАР", "en": "Phased array elements" }, { "id": "s59", "ru": "Снаряды ОФЗ", "en": "OFZ shells" },
+   { "id": "s30" }, { "id": "s64", "ru": "Оружие АК" }, { "id": "s46" }, { "id": "s39", "ru": "Броня Модуль-3М" }, { "id": "s31" }, { "id": "s42", "ru": "Коробки с патронами" }, { "id": "s43" }, { "id": "s73", "ru": "Ремкомплекты" }, { "id": "s27" }
+  ] },
+  { "id": "keys", "ru": "Ключи и ключ-карты", "en": "Keys and keycards", "kinds": [{ "id": "s33" }, { "id": "s34" }] },
+  { "id": "boxes", "ru": "Контейнеры", "en": "Containers", "kinds": [
+   { "id": "c15", "ru": "Сейфы", "en": "Safes" }, { "id": "c1", "ru": "Выдвижные ящики", "en": "Drawers" }, { "id": "c16", "ru": "Системные блоки", "en": "PC blocks" }, { "id": "c5", "ru": "Кассовые аппараты", "en": "Cash registers" }, { "id": "c6", "ru": "Кассовые аппараты TAR2-2", "en": "Cash registers TAR2-2" },
+   { "id": "c7", "ru": "Куртки", "en": "Jackets" }, { "id": "c17", "ru": "Спортивные сумки", "en": "Duffle bags" }, { "id": "c14", "ru": "Пластиковые чемоданы", "en": "Plastic suitcases" },
+   { "id": "c8", "ru": "Медсумки СМУ06", "en": "Medbags SMU06" }, { "id": "c9", "ru": "Медукладки", "en": "Medcases" }, { "id": "c19", "ru": "Ящики медобеспечения", "en": "Medical supply crates" },
+   { "id": "c12", "ru": "Малые оружейные ящики", "en": "Small weapon boxes" }, { "id": "c26", "ru": "Плоские оружейные ящики", "en": "Flat weapon boxes" }, { "id": "c24", "ru": "Большие чёрные оружейные ящики", "en": "Large black weapon boxes" }, { "id": "c25", "ru": "Большие зелёные оружейные ящики", "en": "Large green weapon boxes" },
+   { "id": "c2", "ru": "Гранатные ящики", "en": "Grenade boxes" }, { "id": "c13", "ru": "Патронные ящики", "en": "Ammo boxes" },
+   { "id": "c20", "ru": "Ящики с инструментами", "en": "Toolboxes" }, { "id": "c28", "ru": "Деревянные ящики с инструментами", "en": "Wooden toolboxes" }, { "id": "c22", "ru": "Ящики технического снабжения", "en": "Technical supply crates" }, { "id": "c21", "ru": "Ящики с продовольствием", "en": "Ration supply crates" }, { "id": "c3", "ru": "Деревянные ящики", "en": "Wooden crates" },
+   { "id": "c4", "ru": "Закопанные бочки", "en": "Buried barrels" }, { "id": "c18", "ru": "Схроны в земле", "en": "Ground caches" }, { "id": "c11", "ru": "Общак", "en": "Common fund stash" },
+   { "id": "c10", "ru": "Трупы Диких", "en": "Dead Scavs" }, { "id": "c40", "ru": "Трупы ЧВК", "en": "Dead PMCs" }, { "id": "c41", "ru": "Трупы гражданских", "en": "Dead civilians" }, { "id": "c42", "ru": "Трупы лаборантов", "en": "Dead lab technicians" }
+  ] },
+  { "id": "doors", "ru": "Двери и замки", "en": "Doors and locks", "kinds": [
+   { "id": "s5", "ru": "Двери под ключ", "en": "Key doors" }, { "id": "s57", "ru": "Двери под ключ-карту", "en": "Keycard doors" }, { "id": "s124", "ru": "Двери с кодом", "en": "Code doors" }, { "id": "s125", "ru": "Подсказки к кодам", "en": "Door code hints" }
+  ] },
+  { "id": "switches", "ru": "Рычаги и кнопки", "en": "Levers and buttons", "kinds": [{ "id": "s65", "ru": "Рычаги и кнопки", "en": "Levers and buttons" }] },
+  { "id": "season", "ru": "Сезон 2", "en": "Season 2", "kinds": [
+   { "id": "s175", "ru": "Двери под ключ ООН", "en": "UN key doors" },
+   { "id": "s178", "ru": "Двери ООН с тревогой", "en": "UN doors with an alarm" },
+   { "id": "s146", "ru": "Отряды и заставы ООН", "en": "UN squads and outposts" },
+   { "id": "s176", "ru": "Плакаты", "en": "Posters" },
+   { "id": "s177", "ru": "Монеты TarCoin", "en": "TarCoin tokens" }
+  ] }
+ ],
+ "skip": { "s49": "переходы между местами и просто фото, это не лут", "s74": "стационарное оружие, позже", "s75": "стационарное оружие, позже" },
+ "names": {
+  "s36": "Дефибриллятор", "s66": "Лут Лаборатории", "s62": "Место с редким лутом", "s17": "Топ лут Берега", "s95": "Медицина", "s96": "Оружие и гранаты", "s60": "Танковый аккумулятор", "s64": "Оружие АК", "s35": "LEDX", "s134": "Топ броня", "s77": "СВДС", "s145": "Смазка АМГ-10", "s28": "Инструменты", "s124": "Дверь с кодом", "s125": "Подсказка к коду двери", "s5": "Дверь под ключ", "s57": "Дверь под ключ-карту", "s24": "Флешка", "s163": "Фигурка Elvisvista", "c20": "Ящик с инструментами", "c28": "Деревянный ящик с инструментами", "c24": "Большой чёрный оружейный ящик", "c25": "Большой зелёный оружейный ящик", "s65": "Рычаг или кнопка"
+ },
+ "english": {
+  "c1": "Drawer", "c2": "Grenade box", "c3": "Wooden crate", "c4": "Buried barrel cache", "c5": "Cash register", "c6": "Cash register TAR2-2", "c7": "Jacket", "c8": "Medbag SMU06", "c9": "Medcase", "c10": "Dead Scav", "c11": "Common fund stash", "c12": "Small weapon box", "c13": "Wooden ammo box", "c14": "Plastic suitcase", "c15": "Safe", "c16": "PC block", "c17": "Duffle bag", "c18": "Ground cache", "c19": "Medical supply crate", "c20": "Toolbox", "c21": "Ration supply crate", "c22": "Technical supply crate", "c24": "Large black weapon box", "c25": "Large green weapon box", "c26": "Flat weapon box", "c28": "Wooden toolbox", "c40": "Dead PMC", "c41": "Dead civilian", "c42": "Dead lab technician",
+  "s5": "Key door", "s57": "Keycard door", "s65": "Lever or button",
+  "s175": "UN key door",
+  "s178": "UN door with an alarm",
+  "s146": "UN squad",
+  "s176": "Poster",
+  "s177": "TarCoin token"
+ },
+ "fresh": {
+  "s175": { "ru": "Дверь под ключ ООН", "group": "Двери", "icon": "un-door.svg" },
+  "s178": { "ru": "Дверь ООН с тревогой", "group": "Двери", "icon": "un-alarm.svg" },
+  "s146": { "ru": "Отряд ООН", "group": "ООН", "icon": "un-post.svg" },
+  "s176": { "ru": "Плакат", "group": "Лут", "icon": "poster.svg" },
+  "s177": { "ru": "Монета TarCoin", "group": "Лут", "icon": "tarcoin.svg" }
+ },
+ "more": [
+  { "id": 16694, "m": "woods", "c": "s173", "p": [80.1, null, -41.5] },
+  { "id": 16697, "m": "woods", "c": "s173", "p": [16.9, null, -328.7] },
+  { "id": 16707, "m": "customs", "c": "s159", "p": [-204.7, null, -98.6] },
+  { "id": 16659, "m": "lighthouse", "c": "s147", "p": [-131.9, null, 101.3] },
+  { "id": 16695, "m": "lighthouse", "c": "s147", "p": [-68.1, null, -699.1] },
+  { "id": 16715, "m": "customs", "c": "s175", "p": [233.7,0.9,159.9], "keyId": "6b1bdbf9af61112ed80abe09", "trust": 1, "extra": {"ru": "Комната 114 общежития. Откроете: прибежит сильный отряд ООН (только в сезонном PvP)", "en": "Dorm room 114. Opening it calls in a strong UN squad (seasonal PvP only)"} },
+  { "id": 16723, "m": "customs", "c": "s175", "p": [194.5,3.8,174.7], "keyId": "6b1bdbf9af61112ed80abe09", "trust": 1, "extra": {"ru": "Комната 220 общежития. Откроете: прибежит сильный отряд ООН (только в сезонном PvP)", "en": "Dorm room 220. Opening it calls in a strong UN squad (seasonal PvP only)"} },
+  { "id": 16724, "m": "streets-of-tarkov", "c": "s175", "p": [199.4,null,125], "keyId": "6b1bdbf9af61112ed80abe09", "extra": {"ru": "Двор у Змейского. Откроете: прибежит сильный отряд ООН (только в сезонном PvP)", "en": "Courtyard near Zmeisky. Opening it calls in a strong UN squad (seasonal PvP only)"} },
+  { "id": 16722, "m": "streets-of-tarkov", "c": "s178", "p": [139.5,4.1,-54.2], "trust": 1, "extra": {"ru": "ЖК «Кардинал», блок А, второй этаж. Ключ не нужен, но сработает тревога и придёт отряд ООН (только в сезонном PvP)", "en": "Cardinal apartments, block A, second floor. No key needed, but the alarm calls in a UN squad (seasonal PvP only)"} },
+  { "id": 16727, "m": "streets-of-tarkov", "c": "c15", "p": [129.6,4.1,-57.3], "trust": 1 },
+  { "id": 16725, "m": "streets-of-tarkov", "c": "s3", "p": [116.7,14.3,144.1], "trust": 1, "extra": {"ru": "На кровати в квартире 20, Змейский 5", "en": "On the bed in apartment 20, Zmeisky 5"} },
+  { "id": 16726, "m": "streets-of-tarkov", "c": "s3", "p": [118,14.2,135.4], "extra": {"ru": "В квартире 20, Змейский 5", "en": "In apartment 20, Zmeisky 5"} },
+  { "id": 16717, "m": "customs", "c": "s176", "p": [168.8,6.9,155.8], "trust": 1, "extra": {"ru": "Общежитие, третий этаж, у комнаты 306", "en": "Dorms, third floor, near room 306"} },
+  { "id": 16718, "m": "woods", "c": "s176", "p": [413.8,-12.6,243.5], "trust": 1, "extra": {"ru": "Изба Диких", "en": "Scav House"} },
+  { "id": 16719, "m": "factory", "c": "s176", "p": [23.7,8.5,37.2], "trust": 1, "extra": {"ru": "Офисы", "en": "Offices"} },
+  { "id": 16720, "m": "streets-of-tarkov", "c": "s177", "p": [76.8,1,-28.7], "trust": 1, "extra": {"ru": "В монетоприёмнике, банк Unity", "en": "In the coin slot, Unity bank"} },
+  { "id": 16721, "m": "streets-of-tarkov", "c": "s177", "p": [103.8,1,-24.8], "trust": 1, "extra": {"ru": "В монетоприёмнике, банк Unity", "en": "In the coin slot, Unity bank"} },
+  { "id": 16664, "m": "interchange", "c": "s146", "p": [-209,null,-254], "extra": {"ru": "Отряд ООН (только в сезонном PvP)", "en": "UN squad (seasonal PvP only)"} },
+  { "id": 16680, "m": "interchange", "c": "s146", "p": [266,null,-79], "extra": {"ru": "Отряд ООН (только в сезонном PvP)", "en": "UN squad (seasonal PvP only)"} },
+  { "id": 16682, "m": "interchange", "c": "s146", "p": [-124,null,209], "extra": {"ru": "Застава ООН рядом с лагерем (только в сезонном PvP)", "en": "UN outpost next to the camp (seasonal PvP only)"} },
+  { "id": 16665, "m": "ground-zero", "c": "s146", "p": [54,null,150], "extra": {"ru": "Небольшая группа ООН охраняет ящик. Эпицентр для уровня 21 и выше (только в сезонном PvP)", "en": "A small UN group guards a crate. Ground Zero for level 21 and above (seasonal PvP only)"} },
+  { "id": 16688, "m": "woods", "c": "s146", "p": [-274,null,185], "extra": {"ru": "Застава ООН: много техники и бойцов (только в сезонном PvP)", "en": "UN outpost with many vehicles and soldiers (seasonal PvP only)"} }
+ ],
+ "switches": {
+  "1725": { "at": [352.23, 2.61, -40.81], "ru": "Рычаг в подвале стройки у Склада 4. Включает питание, для выхода нужен ещё ключ", "en": "Lever in the construction basement near Warehouse 4. Turns the power on, the exit also needs a key", "exit": "ЗБ-1013" },
+  "3234": { "ru": "Включает электричество в торговом центре. Открывает медсклад ULTRA, объекты #11SR и #21WS и магазин KIBA", "en": "Turns on the mall power. Opens ULTRA medical storage, objects #11SR and #21WS and the KIBA store", "exit": "Безопасная комната" },
+  "3722": { "ru": "Открывает контейнер TerraGroup «Объект 14»", "en": "Opens the TerraGroup container “Object 14”", "exit": "Безопасная комната" },
+  "4198": { "ru": "Отключает сигнализацию в Techlight, Avokado и Telespot", "en": "Turns off the alarm in Techlight, Avokado and Telespot" },
+  "4554": { "ru": "Отключает сигнализацию в KIBA, Techlight, Avokado и Telespot", "en": "Turns off the alarm in KIBA, Techlight, Avokado and Telespot" },
+  "7064": { "ru": "Открывает выход. Прозвучит сирена, у депо появятся три Рейдера. Через 4 минуты выход закроется", "en": "Opens the exit. The siren sounds and three Raiders spawn near the depot. The exit closes in 4 minutes", "exit": "Гермозатвор бункера" },
+  "8895": { "ru": "Включает питание в бункере. Без него не нажать кнопку у выхода. В бункере могут появиться Рейдеры", "en": "Turns on the bunker power. The button at the exit does not work without it. Raiders may spawn in the bunker", "exit": "Д-2" },
+  "8978": { "at": [-117.45, -16.98, 168.55], "ru": "Открывает дверь к выходу. Сперва включите питание в бункере рядом с комнатой управления", "en": "Opens the door to the exit. First turn on the power in the bunker near the control room", "exit": "Д-2" },
+  "14595": { "ru": "Интерком: пускает в Терминал", "en": "Intercom: lets you into the Terminal", "key": "RFID-карта на имя Круглова" },
+  "663": { "ru": "Включает лифт. После нажатия снова появятся Рейдеры", "en": "Turns on the elevator. Raiders spawn again after you press it", "exit": "Центральный лифт" },
+  "690": { "ru": "Включает лифт. После нажатия снова появятся Рейдеры", "en": "Turns on the elevator. Raiders spawn again after you press it", "exit": "Грузовой лифт" },
+  "697": { "ru": "Включает лифт. После нажатия снова появятся Рейдеры", "en": "Turns on the elevator. Raiders spawn again after you press it", "exit": "Лифт медблока" },
+  "716": { "ru": "Включает насос и спускает воду", "en": "Starts the pump and drains the water", "exit": "Накопительный коллектор" },
+  "1013": { "ru": "Открывает ворота в ангаре. После нажатия снова появятся Рейдеры", "en": "Opens the hangar gate. Raiders spawn again after you press it", "exit": "Ангар" },
+  "1125": { "ru": "Отключает звук тревоги у выхода. Рейдеры всё равно появятся, когда откроете ворота на парковке", "en": "Turns off the alarm sound at the exit. Raiders still spawn when you open the parking gate", "exit": "Парковка" },
+  "1134": { "ru": "Открывает ворота на парковке. После нажатия снова появятся Рейдеры", "en": "Opens the parking gate. Raiders spawn again after you press it", "exit": "Парковка" },
+  "13903": { "ru": "Включает свет и открывает дверь", "en": "Turns on the light and opens the door" },
+  "15583": { "ru": "Выключает свет на всей карте", "en": "Turns off the light on the whole map" },
+  "14132": { "ru": "Отключает горячий пар", "en": "Turns off the hot steam" },
+  "14140": { "ru": "Отключает ловушку", "en": "Turns off the trap" },
+  "14144": { "ru": "Сюда ставят вентиль", "en": "The valve goes here" },
+  "14148": { "ru": "За дверью переключатель для воздуха и слива", "en": "The switch for air and drain is behind the door" },
+  "14163": { "ru": "Отключает сирену", "en": "Turns off the siren" },
+  "14164": { "ru": "Отключает ловушки-обрезы. Откройте ключом дверь перед ловушкой, поверните направо и проползите до конца. Дёрните рычаг и выбейте дверь ногой", "en": "Turns off the shotgun traps. Unlock the door before the trap, turn right and crawl to the end. Pull the lever and kick the door open" },
+  "14199": { "ru": "Отключает сирену", "en": "Turns off the siren" },
+  "14200": { "ru": "Отключает сирену", "en": "Turns off the siren" },
+  "14201": { "ru": "Отключает сирену", "en": "Turns off the siren" }
+ },
+ "moreSwitches": [
+  { "m": "interchange", "at": [-51.55, 36.86, -125.44], "ru": "Писсуар в Burger Spot: смойте его, это часть условия выхода", "en": "Urinal in Burger Spot: flush it, the exit needs it", "exit": "Безопасная комната" }
+ ],
+ "as": { "14617": "s5" },
+ "codes": { "15207": "312220", "15208": "312220" }
+}
